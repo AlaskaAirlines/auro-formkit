@@ -82,7 +82,11 @@ export class AuroCounterGroup extends AuroElement {
 
     /** @type {'default' | 'inverse'} */
     this.appearance = "default";
+
+    /** @type {number | `${number}` | undefined} */
     this.max = undefined;
+
+    /** @type {number | `${number}` | undefined} */
     this.min = undefined;
     this.onDark = false;
 
@@ -290,6 +294,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the highest total allowed across all counters. When the total reaches it, every counter's plus button turns off.
+       * @type {number | `${number}`}
        * @category behavior
        */
       max: {
@@ -299,6 +304,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the lowest total allowed across all counters. When the total is at or below it, every counter's minus button turns off.
+       * @type {number | `${number}`}
        * @category behavior
        */
       min: {
@@ -340,6 +346,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the gap in pixels between the trigger and the open dropdown, such as `20`. Uses `0` when not set. Applies only when `isDropdown` is set.
+       * @type {number | `${number}`}
        * @relevantWhen isDropdown
        * @category ui
        */
@@ -374,6 +381,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Gets the sum of every counter's value, such as `3` for 2 adults and 1 child.
+       * @type {number | `${number}`}
        * @readonly
        * @category behavior
        */

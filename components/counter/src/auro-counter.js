@@ -92,11 +92,17 @@ export class AuroCounter extends LitElement {
     this.disabled = false;
     this.disableMax = false;
     this.disableMin = false;
+
+    /** @type {number | `${number}` | undefined} */
     this.max = 9;
+
+    /** @type {number | `${number}` | undefined} */
     this.min = 0;
     this.name = undefined;
     this.onDark = false;
     this.validity = undefined;
+
+    /** @type {number | `${number}` | undefined} */
     this.value = undefined;
 
     /**
@@ -230,6 +236,7 @@ export class AuroCounter extends LitElement {
 
       /**
        * Sets the highest value the counter allows. The plus button turns off at this value.
+       * @type {number | `${number}`}
        * @minimum 0
        * @maximum 9
        * @default 9
@@ -242,6 +249,7 @@ export class AuroCounter extends LitElement {
 
       /**
        * Sets the lowest value the counter allows. The counter starts at this value, and the minus button turns off at it.
+       * @type {number | `${number}`}
        * @minimum 0
        * @maximum 9
        * @default 0
@@ -285,6 +293,7 @@ export class AuroCounter extends LitElement {
 
       /**
        * Sets the counter's number, such as `2`. Starts at `min` when not set.
+       * @type {number | `${number}`}
        * @category behavior
        */
       value: {

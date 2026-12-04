@@ -118,6 +118,7 @@ export class AuroCalendar extends RangeDatepicker {
 
     /**
      * @private
+     * @type {number | `${number}` | undefined}
      */
     this.numCalendars = undefined;
 
@@ -288,6 +289,7 @@ export class AuroCalendar extends RangeDatepicker {
 
       /**
        * Sets the window width, in pixels, below which `scrollMonthIntoView()` scrolls to a month. The datepicker doesn't currently set it.
+       * @type {number | `${number}`}
        * @private
        */
       mobileBreakpoint: {
@@ -308,6 +310,7 @@ export class AuroCalendar extends RangeDatepicker {
 
       /**
        * Number of calendars to render.
+       * @type {number | `${number}`}
        * @private
        */
       numCalendars: {
