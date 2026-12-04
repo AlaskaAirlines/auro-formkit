@@ -25,6 +25,7 @@ import AuroLibraryRuntimeUtils from '@aurodesignsystem/auro-library/scripts/util
  * ```
  *
  * @summary Help text or an error message shown below an Auro form element, with error and dark-background styles.
+ * @internal
  *
  * @slot default - The help text or error message to show. The element stays hidden while this slot has no text.
  */
