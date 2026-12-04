@@ -155,6 +155,8 @@ export class AuroDropdown extends AuroElement {
 
     // floaterConfig
     this.placement = 'bottom-start';
+
+    /** @type {number | `${number}` | undefined} */
     this.offset = 0;
     this.noFlip = false;
     this.shift = false;
@@ -215,7 +217,7 @@ export class AuroDropdown extends AuroElement {
       flip: !this.noFlip,
       shift: this.shift,
       autoPlacement: this.autoPlacement,
-      offset: this.offset,
+      offset: Number(this.offset) || 0,
     };
   }
 
@@ -440,6 +442,7 @@ export class AuroDropdown extends AuroElement {
       /**
        * Sets the width of the bib in pixels.
        * The dropdown doesn't currently apply this value to the bib itself.
+       * @type {number | `${number}`}
        * @category ui
        */
       dropdownWidth: {
@@ -645,6 +648,7 @@ export class AuroDropdown extends AuroElement {
 
       /**
        * Sets the gap between the trigger and the bib in pixels, such as `8`.
+       * @type {number | `${number}`}
        * @default 0
        * @category ui
        */
@@ -691,6 +695,7 @@ export class AuroDropdown extends AuroElement {
       /**
        * Sets the trigger's position in the keyboard tab order (the trigger's `tabindex`).
        * Applies only when the `trigger` slot content isn't focusable.
+       * @type {number | `${number}`}
        * @default 0
        * @category a11y
        */

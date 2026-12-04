@@ -149,6 +149,7 @@ export class AuroMenuOption extends AuroElement {
 
       /**
        * Sets the option's position in the keyboard tab order. Leave it at `-1` (the default) so options stay out of the tab order, because the arrow keys move between options instead.
+       * @type {number | `${number}`}
        * @category a11y
        */
       tabIndex: {

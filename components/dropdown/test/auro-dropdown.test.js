@@ -1439,6 +1439,18 @@ function runFullTest(mobileView) {
         const el = await fixture(html`<auro-dropdown offset="10"><div slot="trigger">Trigger</div></auro-dropdown>`);
         await expect(el.offset).to.equal(10);
       });
+
+      it('should pass a numeric string set as a property to the floater as a number', async () => {
+        const el = await fixture(html`<auro-dropdown><div slot="trigger">Trigger</div></auro-dropdown>`);
+        el.offset = '8';
+        await expect(el.floaterConfig.offset).to.equal(8);
+      });
+
+      it('should pass 0 to the floater when offset is not a number', async () => {
+        const el = await fixture(html`<auro-dropdown><div slot="trigger">Trigger</div></auro-dropdown>`);
+        el.offset = undefined;
+        await expect(el.floaterConfig.offset).to.equal(0);
+      });
     });
 
     describe('onDark', () => {
