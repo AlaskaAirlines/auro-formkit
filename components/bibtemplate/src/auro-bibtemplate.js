@@ -44,6 +44,7 @@ import headerVersion from './headerVersion.js';
  * ```
  * @summary A layout for dropdown bib content that adds a headline, close button, and footer when the bib is fullscreen.
  * @customElement auro-bibtemplate
+ * @internal
  *
  * @slot default - Main content of the bib, such as a menu or calendar. {@requiredWhen always} {@category ui}
  * @slot header - Headline text shown at the top of the fullscreen layout, next to the close button. {@relevantWhen isFullscreen} {@requiredWhen isFullscreen} {@category ui}
