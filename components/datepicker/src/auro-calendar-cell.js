@@ -35,11 +35,7 @@ export class AuroCalendarCell extends LitElement {
     this.dateTo = null;
     this.dateFrom = null;
     this.month = null;
-
-    /** @type {number | `${number}` | null} */
     this.min = null;
-
-    /** @type {number | `${number}` | null} */
     this.max = null;
     this.disabled = false;
 
@@ -107,13 +103,11 @@ export class AuroCalendarCell extends LitElement {
 
       /**
        * Sets the earliest date people can choose, as a Unix timestamp in seconds. When the cell's date is earlier, its button is turned off.
-       * @type {number | `${number}`}
        */
       min:           { type: Number },
 
       /**
        * Sets the latest date people can choose, as a Unix timestamp in seconds. When the cell's date is later, its button is turned off.
-       * @type {number | `${number}`}
        */
       max:           { type: Number },
 

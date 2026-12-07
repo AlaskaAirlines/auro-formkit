@@ -115,7 +115,7 @@ export class AuroDropdown extends AuroElement {
     /** @private */
     this.bibElement = createRef();
 
-    this._intializeDefaults();
+    this._initializeDefaults();
   }
 
   /**
@@ -138,7 +138,7 @@ export class AuroDropdown extends AuroElement {
    * @private
    * @returns {void}
    */
-  _intializeDefaults() {
+  _initializeDefaults() {
     this.appearance = 'default';
     this.chevron = false;
     this.desktopModal = false;
@@ -153,10 +153,13 @@ export class AuroDropdown extends AuroElement {
     this.triggerContentFocusable = false;
     this.simple = false;
 
+    /** @type {number | `${number}` | undefined} */
+    this.dropdownWidth = undefined;
+
     // floaterConfig
     this.placement = 'bottom-start';
 
-    /** @type {number | `${number}` | undefined} */
+    /** @type {number | `${number}`} */
     this.offset = 0;
     this.noFlip = false;
     this.shift = false;
@@ -695,7 +698,6 @@ export class AuroDropdown extends AuroElement {
       /**
        * Sets the trigger's position in the keyboard tab order (the trigger's `tabindex`).
        * Applies only when the `trigger` slot content isn't focusable.
-       * @type {number | `${number}`}
        * @default 0
        * @category a11y
        */

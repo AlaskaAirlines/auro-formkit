@@ -203,7 +203,6 @@ export class AuroMenu extends AuroElement {
 
       /**
        * Holds how deeply a nested menu is indented, which sets how many spacers its options get.
-       * @type {number | `${number}`}
        * @private
        */
       level: {

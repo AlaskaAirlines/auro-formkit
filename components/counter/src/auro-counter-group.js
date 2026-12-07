@@ -112,6 +112,9 @@ export class AuroCounterGroup extends AuroElement {
     /** @type {'top' | 'right' | 'bottom' | 'left' | 'bottom-start' | 'top-start' | 'top-end' | 'right-start' | 'right-end' | 'bottom-end' | 'left-start' | 'left-end'} */
     this.placement = 'bottom-start';
 
+    /** @type {number | `${number}` | undefined} */
+    this.offset = undefined;
+
     /**
      * @private
      */
@@ -381,7 +384,6 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Gets the sum of every counter's value, such as `3` for 2 adults and 1 child.
-       * @type {number | `${number}`}
        * @readonly
        * @category behavior
        */

@@ -195,7 +195,6 @@ export class AuroCheckbox extends LitElement {
 
       /**
        * The checkbox's `tabindex` attribute.
-       * @type {number | `${number}`}
        * @private
        */
       tabIndex: {

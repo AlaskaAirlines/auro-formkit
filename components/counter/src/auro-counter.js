@@ -93,10 +93,10 @@ export class AuroCounter extends LitElement {
     this.disableMax = false;
     this.disableMin = false;
 
-    /** @type {number | `${number}` | undefined} */
+    /** @type {number | `${number}`} */
     this.max = 9;
 
-    /** @type {number | `${number}` | undefined} */
+    /** @type {number | `${number}`} */
     this.min = 0;
     this.name = undefined;
     this.onDark = false;

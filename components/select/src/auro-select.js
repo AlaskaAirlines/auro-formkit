@@ -95,7 +95,7 @@ export class AuroSelect extends AuroElement {
     // floaterConfig
     this.placement = 'bottom-start';
 
-    /** @type {number | `${number}` | undefined} */
+    /** @type {number | `${number}`} */
     this.offset = 0;
     this.noFlip = false;
     this.shift = false;
@@ -178,7 +178,7 @@ export class AuroSelect extends AuroElement {
     this.onDark = false;
     this.isPopoverVisible = false;
 
-    /** @type {number | `${number}` | undefined} */
+    /** @type {number | `${number}`} */
     this.typeaheadTimeoutMs = 500;
 
     // Layout Config
