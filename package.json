@@ -231,7 +231,11 @@
   ],
   "exports": {
     "./readme.md": "./README.md",
-    "./auro-checkbox": "./components/checkbox/dist/registered.js",
+    "./auro-checkbox": {
+      "module": "./components/checkbox/dist/registered.js",
+      "types": "./components/checkbox/dist/index.d.ts",
+      "default": "./components/checkbox/dist/registered.js"
+    },
     "./auro-checkbox/readme.md": "./components/checkbox/README.md",
     "./auro-checkbox/demo/*.md": "./components/checkbox/demo/*.md",
     "./auro-checkbox/demo/*.js": "./components/checkbox/demo/*.min.js",
@@ -240,7 +244,11 @@
       "types": "./components/checkbox/dist/index.d.ts",
       "default": "./components/checkbox/dist/index.js"
     },
-    "./auro-combobox": "./components/combobox/dist/registered.js",
+    "./auro-combobox": {
+      "module": "./components/combobox/dist/registered.js",
+      "types": "./components/combobox/dist/index.d.ts",
+      "default": "./components/combobox/dist/registered.js"
+    },
     "./auro-combobox/readme.md": "./components/combobox/README.md",
     "./auro-combobox/demo/*.md": "./components/combobox/demo/*.md",
     "./auro-combobox/demo/*.js": "./components/combobox/demo/*.min.js",
@@ -249,7 +257,11 @@
       "types": "./components/combobox/dist/index.d.ts",
       "default": "./components/combobox/dist/index.js"
     },
-    "./auro-counter": "./components/counter/dist/registered.js",
+    "./auro-counter": {
+      "module": "./components/counter/dist/registered.js",
+      "types": "./components/counter/dist/index.d.ts",
+      "default": "./components/counter/dist/registered.js"
+    },
     "./auro-counter/readme.md": "./components/counter/README.md",
     "./auro-counter/demo/*.md": "./components/counter/demo/*.md",
     "./auro-counter/demo/*.js": "./components/counter/demo/*.min.js",
@@ -258,7 +270,11 @@
       "types": "./components/counter/dist/index.d.ts",
       "default": "./components/counter/dist/index.js"
     },
-    "./auro-datepicker": "./components/datepicker/dist/registered.js",
+    "./auro-datepicker": {
+      "module": "./components/datepicker/dist/registered.js",
+      "types": "./components/datepicker/dist/index.d.ts",
+      "default": "./components/datepicker/dist/registered.js"
+    },
     "./auro-datepicker/readme.md": "./components/datepicker/README.md",
     "./auro-datepicker/demo/*.md": "./components/datepicker/demo/*.md",
     "./auro-datepicker/demo/*.js": "./components/datepicker/demo/*.min.js",
@@ -267,7 +283,11 @@
       "types": "./components/datepicker/dist/index.d.ts",
       "default": "./components/datepicker/dist/index.js"
     },
-    "./auro-dropdown": "./components/dropdown/dist/registered.js",
+    "./auro-dropdown": {
+      "module": "./components/dropdown/dist/registered.js",
+      "types": "./components/dropdown/dist/index.d.ts",
+      "default": "./components/dropdown/dist/registered.js"
+    },
     "./auro-dropdown/readme.md": "./components/dropdown/README.md",
     "./auro-dropdown/demo/*.md": "./components/dropdown/demo/*.md",
     "./auro-dropdown/demo/*.js": "./components/dropdown/demo/*.min.js",
@@ -276,7 +296,11 @@
       "types": "./components/dropdown/dist/index.d.ts",
       "default": "./components/dropdown/dist/index.js"
     },
-    "./auro-form": "./components/form/dist/registered.js",
+    "./auro-form": {
+      "module": "./components/form/dist/registered.js",
+      "types": "./components/form/dist/index.d.ts",
+      "default": "./components/form/dist/registered.js"
+    },
     "./auro-form/readme.md": "./components/form/README.md",
     "./auro-form/demo/*.md": "./components/form/demo/*.md",
     "./auro-form/demo/*.js": "./components/form/demo/*.min.js",
@@ -285,7 +309,11 @@
       "types": "./components/form/dist/index.d.ts",
       "default": "./components/form/dist/index.js"
     },
-    "./auro-input": "./components/input/dist/registered.js",
+    "./auro-input": {
+      "module": "./components/input/dist/registered.js",
+      "types": "./components/input/dist/index.d.ts",
+      "default": "./components/input/dist/registered.js"
+    },
     "./auro-input/readme.md": "./components/input/README.md",
     "./auro-input/demo/*.md": "./components/input/demo/*.md",
     "./auro-input/demo/*.js": "./components/input/demo/*.min.js",
@@ -294,7 +322,11 @@
       "types": "./components/input/dist/index.d.ts",
       "default": "./components/input/dist/index.js"
     },
-    "./auro-menu": "./components/menu/dist/registered.js",
+    "./auro-menu": {
+      "module": "./components/menu/dist/registered.js",
+      "types": "./components/menu/dist/index.d.ts",
+      "default": "./components/menu/dist/registered.js"
+    },
     "./auro-menu/readme.md": "./components/menu/README.md",
     "./auro-menu/demo/*.md": "./components/menu/demo/*.md",
     "./auro-menu/demo/*.js": "./components/menu/demo/*.min.js",
@@ -303,7 +335,11 @@
       "types": "./components/menu/dist/index.d.ts",
       "default": "./components/menu/dist/index.js"
     },
-    "./auro-radio": "./components/radio/dist/registered.js",
+    "./auro-radio": {
+      "module": "./components/radio/dist/registered.js",
+      "types": "./components/radio/dist/index.d.ts",
+      "default": "./components/radio/dist/registered.js"
+    },
     "./auro-radio/readme.md": "./components/radio/README.md",
     "./auro-radio/demo/*.md": "./components/radio/demo/*.md",
     "./auro-radio/demo/*.js": "./components/radio/demo/*.min.js",
@@ -312,7 +348,11 @@
       "types": "./components/radio/dist/index.d.ts",
       "default": "./components/radio/dist/index.js"
     },
-    "./auro-select": "./components/select/dist/registered.js",
+    "./auro-select": {
+      "module": "./components/select/dist/registered.js",
+      "types": "./components/select/dist/index.d.ts",
+      "default": "./components/select/dist/registered.js"
+    },
     "./auro-select/readme.md": "./components/select/README.md",
     "./auro-select/demo/*.md": "./components/select/demo/*.md",
     "./auro-select/demo/*.js": "./components/select/demo/*.min.js",
