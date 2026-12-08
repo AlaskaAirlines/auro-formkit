@@ -82,7 +82,11 @@ export class AuroCounterGroup extends AuroElement {
 
     /** @type {'default' | 'inverse'} */
     this.appearance = "default";
+
+    /** @type {number | `${number}` | undefined} */
     this.max = undefined;
+
+    /** @type {number | `${number}` | undefined} */
     this.min = undefined;
     this.onDark = false;
 
@@ -107,6 +111,9 @@ export class AuroCounterGroup extends AuroElement {
 
     /** @type {'top' | 'right' | 'bottom' | 'left' | 'bottom-start' | 'top-start' | 'top-end' | 'right-start' | 'right-end' | 'bottom-end' | 'left-start' | 'left-end'} */
     this.placement = 'bottom-start';
+
+    /** @type {number | `${number}` | undefined} */
+    this.offset = undefined;
 
     /**
      * @private
@@ -290,6 +297,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the highest total allowed across all counters. When the total reaches it, every counter's plus button turns off.
+       * @type {number | `${number}`}
        * @category behavior
        */
       max: {
@@ -299,6 +307,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the lowest total allowed across all counters. When the total is at or below it, every counter's minus button turns off.
+       * @type {number | `${number}`}
        * @category behavior
        */
       min: {
@@ -340,6 +349,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the gap in pixels between the trigger and the open dropdown, such as `20`. Uses `0` when not set. Applies only when `isDropdown` is set.
+       * @type {number | `${number}`}
        * @relevantWhen isDropdown
        * @category ui
        */

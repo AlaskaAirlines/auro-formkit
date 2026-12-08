@@ -112,8 +112,12 @@ export default class BaseInput extends AuroElement {
     /** @private */
     this._userSetFormat = false;
     this.max = undefined;
+
+    /** @type {number | `${number}` | undefined} */
     this.maxLength = undefined;
     this.min = undefined;
+
+    /** @type {number | `${number}` | undefined} */
     this.minLength = undefined;
     this.noValidate = false;
     this.onDark = false;
@@ -482,6 +486,7 @@ export default class BaseInput extends AuroElement {
       /**
        * Sets the most characters the user can enter, as a whole number `0` or higher.
        * Don't set it when `type` is `credit-card`, `tel`, or `date`, because those types set their own length.
+       * @type {number | `${number}`}
        * @category behavior
        */
       maxLength: {
@@ -502,6 +507,7 @@ export default class BaseInput extends AuroElement {
       /**
        * Sets the fewest characters the value needs to be valid, as a whole number no larger than `maxlength`.
        * An empty value isn't checked against it; use `required` for that.
+       * @type {number | `${number}`}
        * @category behavior
        */
       minLength: {

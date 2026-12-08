@@ -115,7 +115,7 @@ export class AuroDropdown extends AuroElement {
     /** @private */
     this.bibElement = createRef();
 
-    this._intializeDefaults();
+    this._initializeDefaults();
   }
 
   /**
@@ -138,7 +138,7 @@ export class AuroDropdown extends AuroElement {
    * @private
    * @returns {void}
    */
-  _intializeDefaults() {
+  _initializeDefaults() {
     this.appearance = 'default';
     this.chevron = false;
     this.desktopModal = false;
@@ -153,8 +153,13 @@ export class AuroDropdown extends AuroElement {
     this.triggerContentFocusable = false;
     this.simple = false;
 
+    /** @type {number | `${number}` | undefined} */
+    this.dropdownWidth = undefined;
+
     // floaterConfig
     this.placement = 'bottom-start';
+
+    /** @type {number | `${number}`} */
     this.offset = 0;
     this.noFlip = false;
     this.shift = false;
@@ -215,7 +220,7 @@ export class AuroDropdown extends AuroElement {
       flip: !this.noFlip,
       shift: this.shift,
       autoPlacement: this.autoPlacement,
-      offset: this.offset,
+      offset: Number(this.offset) || 0,
     };
   }
 
@@ -440,6 +445,7 @@ export class AuroDropdown extends AuroElement {
       /**
        * Sets the width of the bib in pixels.
        * The dropdown doesn't currently apply this value to the bib itself.
+       * @type {number | `${number}`}
        * @category ui
        */
       dropdownWidth: {
@@ -645,6 +651,7 @@ export class AuroDropdown extends AuroElement {
 
       /**
        * Sets the gap between the trigger and the bib in pixels, such as `8`.
+       * @type {number | `${number}`}
        * @default 0
        * @category ui
        */

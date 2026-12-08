@@ -173,6 +173,8 @@ export class AuroCombobox extends AuroElement {
     // Defaults that effect the dropdown
     /** @type {'top' | 'right' | 'bottom' | 'left' | 'bottom-start' | 'top-start' | 'top-end' | 'right-start' | 'right-end' | 'bottom-end' | 'left-start' | 'left-end'} */
     this.placement = 'bottom-start';
+
+    /** @type {number | `${number}`} */
     this.offset = 0;
     this.noFlip = false;
     this.shift = false;
@@ -479,6 +481,7 @@ export class AuroCombobox extends AuroElement {
 
       /**
        * Sets the gap between the trigger and the bib in pixels, such as `8`.
+       * @type {number | `${number}`}
        * @default 0
        * @category ui
        */

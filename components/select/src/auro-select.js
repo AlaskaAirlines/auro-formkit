@@ -94,6 +94,8 @@ export class AuroSelect extends AuroElement {
 
     // floaterConfig
     this.placement = 'bottom-start';
+
+    /** @type {number | `${number}`} */
     this.offset = 0;
     this.noFlip = false;
     this.shift = false;
@@ -175,6 +177,8 @@ export class AuroSelect extends AuroElement {
     this.fullscreenBreakpoint = 'sm';
     this.onDark = false;
     this.isPopoverVisible = false;
+
+    /** @type {number | `${number}`} */
     this.typeaheadTimeoutMs = 500;
 
     // Layout Config
@@ -405,6 +409,7 @@ export class AuroSelect extends AuroElement {
 
       /**
        * Sets the gap between the trigger and the bib, in pixels, such as `8`.
+       * @type {number | `${number}`}
        * @default 0
        * @category ui
        */
@@ -544,6 +549,7 @@ export class AuroSelect extends AuroElement {
       /**
        * Sets how long, in milliseconds, typed characters keep adding to the type-ahead search before it starts over.
        * Increase it, for example to `1000`, for people who type slowly.
+       * @type {number | `${number}`}
        * @default 500
        * @category behavior
        */
