@@ -2,4 +2,4 @@ import { AuroCombobox } from './auro-combobox.js';
 
 AuroCombobox.register();
 
-export { AuroCombobox };
+export * from './index.js';
