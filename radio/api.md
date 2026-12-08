@@ -115,10 +115,16 @@ A group of radio buttons with a shared label that lets people choose exactly one
 
 ### Events
 
-| Name                      | Description                                                                                                       |
-| ------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| auroFormElement-validated | Fires each time the group runs validation, with the result in `event.detail.validity` and `event.detail.message`. |
-| input                     | Fires whenever the group's `value` changes, including when it's set in code or cleared by `reset()`.              |
+| Name                      | Description                                                                                                                                                                                                                                 |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| auroFormElement-validated | Fires each time the group runs validation, with the result in `event.detail.validity` and `event.detail.message`.                                                                                                                           |
+| auroRadio-blur            | Bubbles up from an `<auro-radio>` when it loses focus.                                                                                                                                                                                      |
+| auroRadio-selected        | Bubbles up from an `<auro-radio>` when it becomes checked, whether someone selects it or `checked` is set in code.                                                                                                                          |
+| focusSelected             | Bubbles up from an `<auro-radio>` when it gets focus.                                                                                                                                                                                       |
+| input                     | Fires whenever the group's `value` changes, including when it's set in code or cleared by `reset()`. Each radio button's own `input` event also bubbles through the group, so check whether `event.target` is the group to tell them apart. |
+| resetRadio                | Bubbles up from an `<auro-radio>` whenever its `checked` state changes, including on first render.                                                                                                                                          |
+| toggleSelected            | Bubbles up from an `<auro-radio>` when someone selects it. The group listens for it to update its selection.                                                                                                                                |
+| change                    | Deprecated: Use the `input` event instead. Bubbles up from an `<auro-radio>` when someone selects it.                                                                                                                                       |
 
 ### Slots
 

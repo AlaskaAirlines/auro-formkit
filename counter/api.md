@@ -134,10 +134,12 @@ Groups related counters, such as passenger types, so they share one total and on
 
 ### Events
 
-| Name                      | Description                                                                                                                                             |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| auroFormElement-validated | Fires each time the group is validated, with the result in `event.detail.validity` and `event.detail.message`.                                          |
-| input                     | Fires when any counter's value changes, with the new `total` and `value` in `event.detail`. It doesn't currently bubble, so listen on the group itself. |
+| Name                      | Description                                                                                                                                                                                                                                                                                                   |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| auroDropdown-toggled      | Fires when the dropdown opens or closes, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the group, so listen on the group itself. Applies only when `isDropdown` is set.                                                                                                   |
+| auroDropdown-triggerClick | Fires when the dropdown's trigger is clicked, or activated with Enter or Space. A click currently fires it twice: first with `event.detail.expanded`, which doesn't bubble past the group, then again without a detail, bubbling. Enter and Space fire only the first. Applies only when `isDropdown` is set. |
+| auroFormElement-validated | Fires each time the group is validated, with the result in `event.detail.validity` and `event.detail.message`. Each counter's own `auroFormElement-validated` event also bubbles through the group, so check whether `event.target` is the group to tell them apart.                                          |
+| input                     | Fires when any counter's value changes, with the new `total` and `value` in `event.detail`. It doesn't currently bubble, so listen on the group itself.                                                                                                                                                       |
 
 ### Slots
 
