@@ -12,7 +12,7 @@ Collects the values and validity of the Auro form elements inside it, and handle
 - **Submits on Enter**: Pressing Enter in a named, enabled form element runs `submit()`, except on the clear button in `auro-input` or `auro-combobox`.
 - **Skips disabled fields**: The form always leaves fields with the `disabled` attribute out of `value`, validation, and the `submit` event.
 
-Events that bubble from the form elements inside the form, such as `auroInput-validityChange` from `auro-input` or `auroMenu-selectedOption` from the `auro-menu` in an `auro-select`, also bubble through the form, so you can listen for them on the form. Only the most common ones are listed under Events; see each form element's events for the rest.
+Events that bubble from the form elements inside the form, such as `auroInput-validityChange` from `auro-input` or `auroMenu-selectedOption` from the `auro-menu` in an `auro-select`, also bubble through the form, so a listener on the form receives them. Of these, the form's Events list includes only `input` and `auroFormElement-validated`; see each form element's events for the rest.
 
 **Example**
 <pre class="language-html"><code class="language-html">&lt;auro-form&gt;
