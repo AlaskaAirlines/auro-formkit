@@ -126,7 +126,7 @@ function getOptionLabel(option) {
  * @event {CustomEvent<globalThis.HTMLElement>} auroMenuOption-mouseover - Bubbles up from an `<auro-menuoption>` when the pointer moves over it. The option is in `event.detail`.
  * @event {CustomEvent<{ expanded: boolean; eventType: string; }>} auroDropdown-toggled - Fires when the list of options opens or closes, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the combobox, so listen on the combobox itself.
  * @event {CustomEvent} auroDropdown-triggerClick - Bubbles up from the combobox's dropdown when its trigger is clicked.
- * @event {CustomEvent} auroInput-validityChange - Bubbles up from the combobox's input when the input's `validity` changes.
+ * @event {CustomEvent} auroInput-validityChange - Bubbles up from one of the combobox's inputs when that input's `validity` changes. The combobox has two: the one in the trigger, and the one shown in the fullscreen bib.
  */
 export class AuroCombobox extends AuroElement {
 
