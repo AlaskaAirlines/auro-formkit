@@ -73,7 +73,7 @@ import { ifDefined } from "lit-html/directives/if-defined.js";
  * @event {CustomEvent<globalThis.HTMLElement>} auroMenu-activatedOption - Bubbles up from the `<auro-menu>` when an option becomes the active (highlighted) option. The option is in `event.detail`.
  * @event {CustomEvent<{ option: HTMLElement }>} auroMenu-customEventFired - Bubbles up from the `<auro-menu>` right after it fires the event named in an option's `event` attribute. The option is in `event.detail.option`.
  * @event {CustomEvent<{ loading: boolean; hasLoadingPlaceholder: boolean; }>} auroMenu-loadingChange - Bubbles up from the `<auro-menu>` when its `loading` changes, and once when it first renders.
- * @event {CustomEvent} auroMenu-selectValueFailure - Bubbles up from the `<auro-menu>` when a value doesn't match any option that can be selected.
+ * @event {CustomEvent} auroMenu-selectValueFailure - Bubbles up from the `<auro-menu>` when a value doesn't match any option that can be selected, or, with `multiSelect` set, when someone chooses an option with no `value`.
  * @event {CustomEvent} auroMenu-selectValueReset - Bubbles up from the `<auro-menu>` when its `reset()` clears the selection.
  * @event {CustomEvent<{ source: any }>} auroMenu-selectedOption - Bubbles up from the `<auro-menu>` when its selection changes. To get the select's new `value`, listen for `input` instead.
  * @event {CustomEvent<globalThis.HTMLElement>} auroMenuOption-click - Bubbles up from an `<auro-menuoption>` when it's clicked. The option is in `event.detail`.

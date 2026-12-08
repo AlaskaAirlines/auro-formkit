@@ -54,7 +54,7 @@ import AuroLibraryRuntimeUtils from '@aurodesignsystem/auro-library/scripts/util
  * @event change - Fires when a child form element's value changes, and when the form rebuilds its state, such as after its content changes or a reset.
  * @event reset - Fires after the form resets. The event's `detail.previousValue` holds the form's values from just before the reset.
  * @event submit - Fires when the form is submitted and no enabled field is invalid or required but empty. The event's `detail.value` holds the form's current values.
- * @event {CustomEvent<{ validity: string; message: string; }>} auroFormElement-validated - Bubbles up from a child form element each time it validates, with the result in `event.detail.validity` and `event.detail.message`; the form doesn't fire it itself. `event.target` is the form element that validated.
+ * @event {CustomEvent<{ validity: string; message: string; }>} auroFormElement-validated - Bubbles up from a child form element each time it validates, with the result in `event.detail.validity` and `event.detail.message`; the form doesn't fire it itself. `event.target` is the form element that validated. An `auro-combobox` also passes on this event from each input inside it, with the combobox as `event.target` but the input's own result in `event.detail`.
  */
 export class AuroForm extends LitElement {
   static get properties() {

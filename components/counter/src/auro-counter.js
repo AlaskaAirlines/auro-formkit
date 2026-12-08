@@ -66,7 +66,7 @@ import { keyboardStrategy } from './keyboardStrategy.js';
 export class AuroCounter extends LitElement {
 
   /**
-   * Lit's options for creating the shadow root.
+   * Gets the options Lit uses to create the shadow root.
    * @internal
    * @returns {globalThis.ShadowRootInit} The base options with `delegatesFocus` turned on.
    */
