@@ -31,6 +31,7 @@ export default class BaseInput extends AuroElement {
   /**
    * Gets the options Lit uses to create the shadow root.
    * @internal
+   * @returns {globalThis.ShadowRootInit} The base options with `delegatesFocus` turned on.
    */
   static get shadowRootOptions() {
     return {

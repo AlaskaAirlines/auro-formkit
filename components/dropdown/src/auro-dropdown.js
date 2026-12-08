@@ -77,6 +77,7 @@ export class AuroDropdown extends AuroElement {
   /**
    * Lit's options for creating the shadow root.
    * @internal
+   * @returns {globalThis.ShadowRootInit} A copy of the base options.
    */
   static get shadowRootOptions() {
     return {

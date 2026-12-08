@@ -115,6 +115,7 @@ export class AuroDatePicker extends AuroElement {
   /**
    * Lit's options for creating the shadow root.
    * @internal
+   * @returns {globalThis.ShadowRootInit} The base options with `delegatesFocus` turned on.
    */
   static get shadowRootOptions() {
     return {
