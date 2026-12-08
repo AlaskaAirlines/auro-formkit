@@ -9,6 +9,8 @@ Collects the values and validity of the Auro form elements inside it, and handle
 - **Submits on Enter**: Pressing Enter in a named, enabled form element runs `submit()`, except on the clear button in `auro-input` or `auro-combobox`.
 - **Skips disabled fields**: The form always leaves fields with the `disabled` attribute out of `value`, validation, and the `submit` event.
 
+Events that bubble from the form elements inside the form, such as `auroInput-validityChange` from `auro-input` or `auroMenu-selectedOption` from the `auro-menu` in an `auro-select`, also bubble through the form, so a listener on the form receives them. Of these, the form's Events list includes only `input` and `auroFormElement-validated`; see each form element's events for the rest.
+
 **Example**
 ```html
 <auro-form>
@@ -39,12 +41,13 @@ Collects the values and validity of the Auro form elements inside it, and handle
 
 ### Events
 
-| Name   | Description                                                                                                                                                                                                           |
-| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| change | Fires when a child form element's value changes, and when the form rebuilds its state, such as after its content changes or a reset.                                                                                  |
-| input  | Bubbles up from a child form element when it receives user input; the form doesn't fire `input` itself. `auro-counter-group` doesn't currently bubble its `input` event, so listen for `change` to catch every field. |
-| reset  | Fires after the form resets. The event's `detail.previousValue` holds the form's values from just before the reset.                                                                                                   |
-| submit | Fires when the form is submitted and no enabled field is invalid or required but empty. The event's `detail.value` holds the form's current values.                                                                   |
+| Name                      | Description                                                                                                                                                                                                             |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| auroFormElement-validated | Bubbles up from a child form element each time it validates, with the result in `event.detail.validity` and `event.detail.message`; the form doesn't fire it itself. `event.target` is the form element that validated. |
+| change                    | Fires when a child form element's value changes, and when the form rebuilds its state, such as after its content changes or a reset.                                                                                    |
+| input                     | Bubbles up from a child form element when it receives user input; the form doesn't fire `input` itself. `auro-counter-group` doesn't currently bubble its `input` event, so listen for `change` to catch every field.   |
+| reset                     | Fires after the form resets. The event's `detail.previousValue` holds the form's values from just before the reset.                                                                                                     |
+| submit                    | Fires when the form is submitted and no enabled field is invalid or required but empty. The event's `detail.value` holds the form's current values.                                                                     |
 
 ### Slots
 

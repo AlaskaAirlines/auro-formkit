@@ -85,12 +85,23 @@ A text field with a list of options that narrows as people type, so they can cho
 
 ### Events
 
-| Name                      | Description                                                                                                   |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| auroFormElement-validated | Fires each time the combobox validates, with the current `validity` and error `message` in `event.detail`.    |
-| input                     | Fires whenever `value` changes, with the new `value` and `optionSelected` in `event.detail`.                  |
-| inputValue                | Fires when the text in the input changes, with the new text in `event.detail.value`.                          |
-| auroCombobox-valueSet     | Deprecated: Use the `input` event instead, which also includes the new value. Fires whenever `value` changes. |
+| Name                        | Description                                                                                                                                                                       |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| auroDropdown-toggled        | Fires when the list of options opens or closes, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the combobox, so listen on the combobox itself. |
+| auroDropdown-triggerClick   | Bubbles up from the combobox's dropdown when its trigger is clicked.                                                                                                              |
+| auroFormElement-validated   | Fires each time the combobox validates, with the current `validity` and error `message` in `event.detail`.                                                                        |
+| auroInput-validityChange    | Bubbles up from the combobox's input when the input's `validity` changes.                                                                                                         |
+| auroMenu-activatedOption    | Bubbles up from the `<auro-menu>` when an option becomes the active (highlighted) option. The option is in `event.detail`.                                                        |
+| auroMenu-customEventFired   | Bubbles up from the `<auro-menu>` right after it fires the event named in an option's `event` attribute. The option is in `event.detail.option`.                                  |
+| auroMenu-loadingChange      | Bubbles up from the `<auro-menu>` when its `loading` changes, and once when it first renders.                                                                                     |
+| auroMenu-selectedOption     | Bubbles up from the `<auro-menu>` when its selection changes. To get the combobox's new `value`, listen for `input` instead.                                                      |
+| auroMenu-selectValueFailure | Bubbles up from the `<auro-menu>` when a value doesn't match any option that can be selected.                                                                                     |
+| auroMenu-selectValueReset   | Bubbles up from the `<auro-menu>` when its `reset()` clears the selection.                                                                                                        |
+| auroMenuOption-click        | Bubbles up from an `<auro-menuoption>` when it's clicked. The option is in `event.detail`.                                                                                        |
+| auroMenuOption-mouseover    | Bubbles up from an `<auro-menuoption>` when the pointer moves over it. The option is in `event.detail`.                                                                           |
+| input                       | Fires whenever `value` changes, with the new `value` and `optionSelected` in `event.detail`.                                                                                      |
+| inputValue                  | Fires when the text in the input changes, with the new text in `event.detail.value`.                                                                                              |
+| auroCombobox-valueSet       | Deprecated: Use the `input` event instead, which also includes the new value. Fires whenever `value` changes.                                                                     |
 
 ### Slots
 
