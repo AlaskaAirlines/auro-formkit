@@ -116,6 +116,17 @@ function getOptionLabel(option) {
  * @event input - Fires whenever `value` changes, with the new `value` and `optionSelected` in `event.detail`.
  * @event inputValue - Fires when the text in the input changes, with the new text in `event.detail.value`.
  * @event auroFormElement-validated - Fires each time the combobox validates, with the current `validity` and error `message` in `event.detail`.
+ * @event {CustomEvent<globalThis.HTMLElement>} auroMenu-activatedOption - Bubbles up from the `<auro-menu>` when an option becomes the active (highlighted) option. The option is in `event.detail`.
+ * @event {CustomEvent<{ option: HTMLElement }>} auroMenu-customEventFired - Bubbles up from the `<auro-menu>` right after it fires the event named in an option's `event` attribute. The option is in `event.detail.option`.
+ * @event {CustomEvent<{ loading: boolean; hasLoadingPlaceholder: boolean; }>} auroMenu-loadingChange - Bubbles up from the `<auro-menu>` when its `loading` changes, and once when it first renders.
+ * @event {CustomEvent} auroMenu-selectValueFailure - Bubbles up from the `<auro-menu>` when a value doesn't match any option that can be selected.
+ * @event {CustomEvent} auroMenu-selectValueReset - Bubbles up from the `<auro-menu>` when its `reset()` clears the selection.
+ * @event {CustomEvent<{ source: any }>} auroMenu-selectedOption - Bubbles up from the `<auro-menu>` when its selection changes. To get the combobox's new `value`, listen for `input` instead.
+ * @event {CustomEvent<globalThis.HTMLElement>} auroMenuOption-click - Bubbles up from an `<auro-menuoption>` when it's clicked. The option is in `event.detail`.
+ * @event {CustomEvent<globalThis.HTMLElement>} auroMenuOption-mouseover - Bubbles up from an `<auro-menuoption>` when the pointer moves over it. The option is in `event.detail`.
+ * @event {CustomEvent<{ expanded: boolean; eventType: string; }>} auroDropdown-toggled - Fires when the list of options opens or closes, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the combobox, so listen on the combobox itself.
+ * @event {CustomEvent} auroDropdown-triggerClick - Bubbles up from the combobox's dropdown when its trigger is clicked.
+ * @event {CustomEvent} auroInput-validityChange - Bubbles up from the combobox's input when the input's `validity` changes.
  */
 export class AuroCombobox extends AuroElement {
 

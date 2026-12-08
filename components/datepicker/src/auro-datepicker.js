@@ -106,6 +106,9 @@ import { datepickerKeyboardStrategy } from './datepickerKeyboardStrategy.js';
  * @event auroFormElement-validated - Notifies each time the datepicker validates, with the result in `event.detail.validity` and `event.detail.message`.
  * @event auroDatePicker-newSlotContent - Notifies the calendar's day cells to copy their `date_YYYY_MM_DD` and `popover_YYYY_MM_DD` slot content again, such as after `blackoutDates` or `referenceDates` changes. The datepicker doesn't currently fire it on its own when slot content is added.
  * @event input - Notifies that the datepicker's value has changed.
+ * @event {CustomEvent<{ expanded: boolean; eventType: string; }>} auroDropdown-toggled - Notifies that the calendar dropdown opened or closed, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the datepicker, so listen on the datepicker itself. `auroDatePicker-toggled` also reports `event.detail.expanded` and bubbles, but doesn't include `eventType`.
+ * @event {CustomEvent} auroDropdown-triggerClick - Bubbles up from the datepicker's dropdown when its trigger is clicked.
+ * @event {CustomEvent} auroInput-validityChange - Bubbles up from one of the datepicker's inputs when that input's `validity` changes. In range mode, it fires for both inputs.
  */
 export class AuroDatePicker extends AuroElement {
 

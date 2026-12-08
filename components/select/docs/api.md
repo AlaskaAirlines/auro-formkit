@@ -75,11 +75,21 @@ A form control that lets people choose one option, or several, from a list, such
 
 ### Events
 
-| Name                      | Description                                                                                              |
-| ------------------------- | -------------------------------------------------------------------------------------------------------- |
-| auroFormElement-validated | Fires each time the select validates, with the current `validity` and error `message` in `event.detail`. |
-| auroSelect-valueSet       | Fires whenever `value` changes. Use `input` in new code, which also includes the new value.              |
-| input                     | Fires whenever `value` changes, with the new `value` and `optionSelected` in `event.detail`.             |
+| Name                        | Description                                                                                                                                                                                                                   |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| auroDropdown-toggled        | Fires when the list of options opens or closes, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the select, so listen on the select itself.                                                 |
+| auroDropdown-triggerClick   | Fires when the select's trigger is clicked. A click currently fires it twice: first with `event.detail.expanded`, which doesn't bubble past the select, then again without a detail, bubbling. Enter and Space don't fire it. |
+| auroFormElement-validated   | Fires each time the select validates, with the current `validity` and error `message` in `event.detail`.                                                                                                                      |
+| auroMenu-activatedOption    | Bubbles up from the `<auro-menu>` when an option becomes the active (highlighted) option. The option is in `event.detail`.                                                                                                    |
+| auroMenu-customEventFired   | Bubbles up from the `<auro-menu>` right after it fires the event named in an option's `event` attribute. The option is in `event.detail.option`.                                                                              |
+| auroMenu-loadingChange      | Bubbles up from the `<auro-menu>` when its `loading` changes, and once when it first renders.                                                                                                                                 |
+| auroMenu-selectedOption     | Bubbles up from the `<auro-menu>` when its selection changes. To get the select's new `value`, listen for `input` instead.                                                                                                    |
+| auroMenu-selectValueFailure | Bubbles up from the `<auro-menu>` when a value doesn't match any option that can be selected.                                                                                                                                 |
+| auroMenu-selectValueReset   | Bubbles up from the `<auro-menu>` when its `reset()` clears the selection.                                                                                                                                                    |
+| auroMenuOption-click        | Bubbles up from an `<auro-menuoption>` when it's clicked. The option is in `event.detail`.                                                                                                                                    |
+| auroMenuOption-mouseover    | Bubbles up from an `<auro-menuoption>` when the pointer moves over it. The option is in `event.detail`.                                                                                                                       |
+| auroSelect-valueSet         | Fires whenever `value` changes. Use `input` in new code, which also includes the new value.                                                                                                                                   |
+| input                       | Fires whenever `value` changes, with the new `value` and `optionSelected` in `event.detail`.                                                                                                                                  |
 
 ### Slots
 
