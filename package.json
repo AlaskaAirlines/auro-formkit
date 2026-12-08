@@ -76,7 +76,7 @@
     "test:watch": "turbo run test:watch",
     "test:wtr": "turbo run test --concurrency=3 --continue",
     "test:wtr:force": "npm run test:wtr -- --force",
-    "test:dist": "node ./test/check-bundled-imports.mjs",
+    "test:dist": "node ./test/check-bundled-imports.mjs && node ./test/check-published-types.mjs",
     "update-stories": "node ./packages/utils/update-stories.js",
     "test:global": "wtr --config \"./packages/config/src/web-test-runner.config-global.mjs\" --coverage --port 7725",
     "test:global:watch": "wtr --config \"./packages/config/src/web-test-runner.config-global.mjs\" --watch --port 7725"

@@ -135,6 +135,10 @@ export class AuroCheckboxGroup extends LitElement {
     ];
   }
 
+  /**
+   * Gets the component's reactive properties.
+   * @returns {import('lit').PropertyDeclarations} The property configuration.
+   */
   static get properties() {
     return {
       ...super.properties,

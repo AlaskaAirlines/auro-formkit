@@ -89,7 +89,10 @@ export class AuroRadio extends LitElement {
     ];
   }
 
-  // function to define props used within the scope of this component
+  /**
+   * Gets the component's reactive properties.
+   * @returns {import('lit').PropertyDeclarations} The property configuration.
+   */
   static get properties() {
     return {
 

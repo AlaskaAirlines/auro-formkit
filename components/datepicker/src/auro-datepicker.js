@@ -40,7 +40,7 @@ import { AuroHelpText } from "@aurodesignsystem/auro-helptext";
 import formkitVersion from '@aurodesignsystem/version';
 
 import { ifDefined } from "lit/directives/if-defined.js";
-import {AuroElement} from "@aurodesignsystem/auro-layout-element";
+import { AuroElement } from "../../layoutElement/src/auroElement.js";
 import i18n from "@aurodesignsystem/auro-input/src/i18n.js";
 
 import { AuroIcon } from '@aurodesignsystem/auro-icon/class';
@@ -1058,7 +1058,7 @@ export class AuroDatePicker extends AuroElement {
 
   /**
    * Moves keyboard focus to the start date input, or to the end date input of a range.
-   * @param {String} [focusInput=''] - The input to focus. Use `endDate` for the end date input of a range, or leave it out for the start date input.
+   * @param {string | FocusOptions} [focusInput=''] - The input to focus. Use `endDate` for the end date input of a range, or leave it out for the start date input. A `FocusOptions` object, as accepted by `HTMLElement.focus()`, is allowed but ignored.
    * @returns {void}
    */
   focus(focusInput = '') {
@@ -1655,8 +1655,7 @@ export class AuroDatePicker extends AuroElement {
   }
 
   /**
-   * Blurs the datepicker and hides the dropdown as part of blur action.
-   * @private
+   * Removes keyboard focus from the datepicker and closes the calendar if it's open.
    * @returns {void}
    */
   blur() {

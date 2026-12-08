@@ -88,7 +88,10 @@ export class AuroCheckbox extends LitElement {
     ];
   }
 
-  // function to define props used within the scope of this component
+  /**
+   * Gets the component's reactive properties.
+   * @returns {import('lit').PropertyDeclarations} The property configuration.
+   */
   static get properties() {
     return {
       ...super.properties,
@@ -383,7 +386,6 @@ export class AuroCheckbox extends LitElement {
   /**
    * Called after each update.
    * Keeps `aria-checked` and `aria-disabled` in sync with `checked` and `disabled`.
-   * @private
    * @param {Map} changedProperties - The properties that changed in this update.
    * @returns {void}
    */
@@ -415,7 +417,6 @@ export class AuroCheckbox extends LitElement {
   }
 
   /**
-   * @private
    * @returns {import('lit').TemplateResult} The checkbox's rendered template.
    */
   render() {

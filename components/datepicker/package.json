@@ -51,7 +51,7 @@
     "test:london": "cross-env TZ=Europe/London npm run test:default",
     "test:tokyo": "cross-env TZ=Asia/Tokyo npm run test:default",
     "test:watch": "npm run test:default -- --watch",
-    "types": "tsc --project tsconfig.json",
+    "types": "tsc --project tsconfig.json && node ../../packages/build-tools/src/rewriteDeclarationImports.mjs",
     "lint": "echo \"restore linter rules\"",
     "scssLint": "stylelint \"./src/**/*.scss\"",
     "esLint": "eslint \"./src/**/*.js\""
