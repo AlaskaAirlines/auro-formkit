@@ -152,6 +152,12 @@ export default class BaseInput extends AuroElement {
     /** @private */
     this.validation = new AuroFormValidation();
 
+    /**
+     * The IMask instance that formats the value for the current `type` and `format`.
+     * @private
+     */
+    this.maskInstance = undefined;
+
     /** @private */
     this.validationCCLength = undefined;
     this.value = undefined;

@@ -210,6 +210,10 @@ export class AuroCombobox extends AuroElement {
     this.optionSelected = undefined;
     this.runtimeUtils = new AuroLibraryRuntimeUtils();
     this.touched = false;
+
+    /**
+     * @private
+     */
     this.validation = new AuroFormValidation();
     this.validity = undefined;
     this._userTyped = false;
