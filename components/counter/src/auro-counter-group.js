@@ -73,8 +73,10 @@ import iconVersion from "./iconVersion.js";
  * @csspart dropdown - The dropdown element, rendered when `isDropdown` is set.
  * @csspart helpText - The paragraph that shows the help text, or the combined error message while a counter is invalid. Rendered only when `isDropdown` is set.
  *
- * @event auroFormElement-validated - Fires each time the group is validated, with the result in `event.detail.validity` and `event.detail.message`.
+ * @event auroFormElement-validated - Fires each time the group is validated, with the result in `event.detail.validity` and `event.detail.message`. Each counter's own `auroFormElement-validated` event also bubbles through the group, so check whether `event.target` is the group to tell them apart.
  * @event input - Fires when any counter's value changes, with the new `total` and `value` in `event.detail`. It doesn't currently bubble, so listen on the group itself.
+ * @event {CustomEvent<{ expanded: boolean; eventType: string; }>} auroDropdown-toggled - Fires when the dropdown opens or closes, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the group, so listen on the group itself. Applies only when `isDropdown` is set.
+ * @event {CustomEvent<{ expanded: boolean; } | null>} auroDropdown-triggerClick - Fires when the dropdown's trigger is clicked, or activated with Enter or Space. A click currently fires it twice: first with `event.detail.expanded`, which doesn't bubble past the group, then again without a detail, bubbling. Enter and Space fire only the first. Applies only when `isDropdown` is set.
  */
 export class AuroCounterGroup extends AuroElement {
   constructor() {
@@ -82,7 +84,11 @@ export class AuroCounterGroup extends AuroElement {
 
     /** @type {'default' | 'inverse'} */
     this.appearance = "default";
+
+    /** @type {number | `${number}` | undefined} */
     this.max = undefined;
+
+    /** @type {number | `${number}` | undefined} */
     this.min = undefined;
     this.onDark = false;
 
@@ -107,6 +113,9 @@ export class AuroCounterGroup extends AuroElement {
 
     /** @type {'top' | 'right' | 'bottom' | 'left' | 'bottom-start' | 'top-start' | 'top-end' | 'right-start' | 'right-end' | 'bottom-end' | 'left-start' | 'left-end'} */
     this.placement = 'bottom-start';
+
+    /** @type {number | `${number}` | undefined} */
+    this.offset = undefined;
 
     /**
      * @private
@@ -290,6 +299,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the highest total allowed across all counters. When the total reaches it, every counter's plus button turns off.
+       * @type {number | `${number}`}
        * @category behavior
        */
       max: {
@@ -299,6 +309,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the lowest total allowed across all counters. When the total is at or below it, every counter's minus button turns off.
+       * @type {number | `${number}`}
        * @category behavior
        */
       min: {
@@ -340,6 +351,7 @@ export class AuroCounterGroup extends AuroElement {
 
       /**
        * Sets the gap in pixels between the trigger and the open dropdown, such as `20`. Uses `0` when not set. Applies only when `isDropdown` is set.
+       * @type {number | `${number}`}
        * @relevantWhen isDropdown
        * @category ui
        */

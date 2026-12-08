@@ -66,8 +66,9 @@ import { keyboardStrategy } from './keyboardStrategy.js';
 export class AuroCounter extends LitElement {
 
   /**
-   * Lit's options for creating the shadow root.
+   * Gets the options Lit uses to create the shadow root.
    * @internal
+   * @returns {globalThis.ShadowRootInit} The base options with `delegatesFocus` turned on.
    */
   static get shadowRootOptions() {
     return {
@@ -92,11 +93,17 @@ export class AuroCounter extends LitElement {
     this.disabled = false;
     this.disableMax = false;
     this.disableMin = false;
+
+    /** @type {number | `${number}`} */
     this.max = 9;
+
+    /** @type {number | `${number}`} */
     this.min = 0;
     this.name = undefined;
     this.onDark = false;
     this.validity = undefined;
+
+    /** @type {number | `${number}` | undefined} */
     this.value = undefined;
 
     /**
@@ -230,6 +237,7 @@ export class AuroCounter extends LitElement {
 
       /**
        * Sets the highest value the counter allows. The plus button turns off at this value.
+       * @type {number | `${number}`}
        * @minimum 0
        * @maximum 9
        * @default 9
@@ -242,6 +250,7 @@ export class AuroCounter extends LitElement {
 
       /**
        * Sets the lowest value the counter allows. The counter starts at this value, and the minus button turns off at it.
+       * @type {number | `${number}`}
        * @minimum 0
        * @maximum 9
        * @default 0
@@ -285,6 +294,7 @@ export class AuroCounter extends LitElement {
 
       /**
        * Sets the counter's number, such as `2`. Starts at `min` when not set.
+       * @type {number | `${number}`}
        * @category behavior
        */
       value: {

@@ -70,6 +70,16 @@ import { ifDefined } from "lit-html/directives/if-defined.js";
  * @event auroSelect-valueSet - Fires whenever `value` changes. Use `input` in new code, which also includes the new value.
  * @event input - Fires whenever `value` changes, with the new `value` and `optionSelected` in `event.detail`.
  * @event auroFormElement-validated - Fires each time the select validates, with the current `validity` and error `message` in `event.detail`.
+ * @event {CustomEvent<globalThis.HTMLElement>} auroMenu-activatedOption - Bubbles up from the `<auro-menu>` when an option becomes the active (highlighted) option. The option is in `event.detail`.
+ * @event {CustomEvent<{ option: HTMLElement }>} auroMenu-customEventFired - Bubbles up from the `<auro-menu>` right after it fires the event named in an option's `event` attribute. The option is in `event.detail.option`.
+ * @event {CustomEvent<{ loading: boolean; hasLoadingPlaceholder: boolean; }>} auroMenu-loadingChange - Bubbles up from the `<auro-menu>` when its `loading` changes, and once when it first renders.
+ * @event {CustomEvent} auroMenu-selectValueFailure - Bubbles up from the `<auro-menu>` when a value doesn't match any option that can be selected, or, with `multiSelect` set, when someone chooses an option with no `value`.
+ * @event {CustomEvent} auroMenu-selectValueReset - Bubbles up from the `<auro-menu>` when its `reset()` clears the selection.
+ * @event {CustomEvent<{ source: any }>} auroMenu-selectedOption - Bubbles up from the `<auro-menu>` when its selection changes. To get the select's new `value`, listen for `input` instead.
+ * @event {CustomEvent<globalThis.HTMLElement>} auroMenuOption-click - Bubbles up from an `<auro-menuoption>` when it's clicked. The option is in `event.detail`.
+ * @event {CustomEvent<globalThis.HTMLElement>} auroMenuOption-mouseover - Bubbles up from an `<auro-menuoption>` when the pointer moves over it. The option is in `event.detail`.
+ * @event {CustomEvent<{ expanded: boolean; eventType: string; }>} auroDropdown-toggled - Fires when the list of options opens or closes, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the select, so listen on the select itself.
+ * @event {CustomEvent<{ expanded: boolean; } | null>} auroDropdown-triggerClick - Fires when the select's trigger is clicked. A click currently fires it twice: first with `event.detail.expanded`, which doesn't bubble past the select, then again without a detail, bubbling. Enter and Space don't fire it.
  * @csspart dropdownTrigger - The trigger that shows the label and selected value. Doesn't currently match any element, so styles set on it have no effect.
  * @csspart dropdownChevron - The container for the arrow icon that shows whether the bib is open.
  * @csspart dropdownSize - A hidden element whose `height`, `width`, `max-height`, and `max-width` are copied to the bib. Applies only when the bib matches the trigger's width: in the classic layout unless `flexMenuWidth` is set, and in other layouts when `matchWidth` is set.
@@ -94,6 +104,8 @@ export class AuroSelect extends AuroElement {
 
     // floaterConfig
     this.placement = 'bottom-start';
+
+    /** @type {number | `${number}`} */
     this.offset = 0;
     this.noFlip = false;
     this.shift = false;
@@ -175,6 +187,8 @@ export class AuroSelect extends AuroElement {
     this.fullscreenBreakpoint = 'sm';
     this.onDark = false;
     this.isPopoverVisible = false;
+
+    /** @type {number | `${number}`} */
     this.typeaheadTimeoutMs = 500;
 
     // Layout Config
@@ -405,6 +419,7 @@ export class AuroSelect extends AuroElement {
 
       /**
        * Sets the gap between the trigger and the bib, in pixels, such as `8`.
+       * @type {number | `${number}`}
        * @default 0
        * @category ui
        */
@@ -544,6 +559,7 @@ export class AuroSelect extends AuroElement {
       /**
        * Sets how long, in milliseconds, typed characters keep adding to the type-ahead search before it starts over.
        * Increase it, for example to `1000`, for people who type slowly.
+       * @type {number | `${number}`}
        * @default 500
        * @category behavior
        */
