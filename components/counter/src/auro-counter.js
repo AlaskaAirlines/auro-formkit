@@ -172,7 +172,7 @@ export class AuroCounter extends LitElement {
 
   /**
    * Gets the component's reactive properties.
-   * @returns {Object} The property configuration.
+   * @returns {import('lit').PropertyDeclarations} The property configuration.
    */
   static get properties() {
     return {

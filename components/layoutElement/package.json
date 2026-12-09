@@ -31,7 +31,7 @@
     "clean": "rm -rf dist build",
     "test": "wtr --config \"web-test-runner.config.mjs\" --coverage --port 7713",
     "test:watch": "wtr --config \"web-test-runner.config.mjs\" --watch --port 7713",
-    "types": "tsc --project tsconfig.json",
+    "types": "tsc --project tsconfig.json && node ../../packages/build-tools/src/rewriteDeclarationImports.mjs",
     "lint": "npm-run-all esLint",
     "esLint": "eslint \"./src/**/*.js\""
   }
