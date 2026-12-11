@@ -57,14 +57,14 @@ import formkitVersion from '@aurodesignsystem/version';
  * @slot {HTMLSlotElement} optionalLabel - Text shown after the legend when the group isn't `required`, such as a translated "(optional)". Defaults to "(optional)". {@relevantWhen !required} {@category ui}
  * @slot {HTMLSlotElement} helpText - Help text shown below the group, such as "Choose one". While the group shows an error, the error message replaces it. {@category ui}
  * @slot default - The `auro-radio` elements in the group.
- * @event auroFormElement-validated - Fires each time the group runs validation, with the result in `event.detail.validity` and `event.detail.message`.
- * @event input - Fires whenever the group's `value` changes, including when it's set in code or cleared by `reset()`. Each radio button's own `input` event also bubbles through the group, so check whether `event.target` is the group to tell them apart.
- * @event {CustomEvent} change - Deprecated: Use the `input` event instead. Bubbles up from an `<auro-radio>` when someone selects it.
- * @event {CustomEvent} auroRadio-selected - Bubbles up from an `<auro-radio>` when it becomes checked, whether someone selects it or `checked` is set in code.
- * @event {CustomEvent} auroRadio-blur - Bubbles up from an `<auro-radio>` when it loses focus.
- * @event {CustomEvent} focusSelected - Bubbles up from an `<auro-radio>` when it gets focus.
- * @event {CustomEvent} resetRadio - Bubbles up from an `<auro-radio>` whenever its `checked` state changes, including on first render.
- * @event {CustomEvent} toggleSelected - Bubbles up from an `<auro-radio>` when someone selects it. The group listens for it to update its selection.
+ * @event {CustomEvent<{ validity: string | undefined; message: string | null | undefined; }>} auroFormElement-validated - Fires each time the group runs validation, with the result in `event.detail.validity` and `event.detail.message`.
+ * @event {Event} input - Fires whenever the group's `value` changes, including when it's set in code or cleared by `reset()`. Each radio button's own `input` event also bubbles through the group, so check whether `event.target` is the group to tell them apart.
+ * @event {Event} change - Deprecated: Use the `input` event instead. Bubbles up from an `<auro-radio>` when someone selects it.
+ * @event {Event} auroRadio-selected - Bubbles up from an `<auro-radio>` when it becomes checked, whether someone selects it or `checked` is set in code.
+ * @event {Event} auroRadio-blur - Bubbles up from an `<auro-radio>` when it loses focus.
+ * @event {Event} focusSelected - Bubbles up from an `<auro-radio>` when it gets focus.
+ * @event {Event} resetRadio - Bubbles up from an `<auro-radio>` whenever its `checked` state changes, including on first render.
+ * @event {Event} toggleSelected - Bubbles up from an `<auro-radio>` when someone selects it. The group listens for it to update its selection.
  */
 
 export class AuroRadioGroup extends LitElement {

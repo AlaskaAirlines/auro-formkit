@@ -44,11 +44,11 @@ import AuroLibraryRuntimeUtils from '@aurodesignsystem/auro-library/scripts/util
  *
  * @slot default - Label text for the checkbox, such as "Window seat". Screen readers announce this text as the checkbox's name. {@requiredWhen always} {@category ui}
  *
- * @event change - Deprecated: Use the `input` event instead. Fires when someone checks or unchecks the checkbox.
+ * @event {Event} change - Deprecated: Use the `input` event instead. Fires when someone checks or unchecks the checkbox.
  * @event input - Fires when someone checks or unchecks the checkbox.
- * @event auroCheckbox-input - Deprecated: Use the `input` event instead. Fires when someone checks or unchecks the checkbox.
- * @event auroCheckbox-focusin - Fires when the checkbox gets focus or is clicked.
- * @event auroCheckbox-focusout - Fires when the checkbox loses focus.
+ * @event {Event} auroCheckbox-input - Deprecated: Use the `input` event instead. Fires when someone checks or unchecks the checkbox.
+ * @event {Event} auroCheckbox-focusin - Fires when the checkbox gets focus or is clicked.
+ * @event {Event} auroCheckbox-focusout - Fires when the checkbox loses focus.
  */
 
 // build the component class

@@ -56,12 +56,12 @@ let menuInstanceIdCounter = 0;
  * @customElement auro-menu
  *
  * @event {CustomEvent<HTMLElement>} auroMenu-activatedOption - Fires when an option becomes the active (highlighted) option, through the arrow keys, hover, or `updateActiveOption()`. The option is in `detail`.
- * @event {CustomEvent<any>} auroMenu-customEventFired - Fires right after the menu fires the event named in an option's `event` attribute. The option is in `detail.option`.
+ * @event {CustomEvent<{ option: HTMLElement; }>} auroMenu-customEventFired - Fires right after the menu fires the event named in an option's `event` attribute. The option is in `detail.option`.
  * @event {CustomEvent<{ loading: boolean; hasLoadingPlaceholder: boolean; }>} auroMenu-loadingChange - Fires when `loading` changes, and once when the menu first renders.
  * @event {CustomEvent<{ options: Array<HTMLElement> }>} auroMenu-optionsChange - Fires when the set of options in the menu changes.
- * @event {CustomEvent<any>} auroMenu-selectValueFailure - Fires when a value doesn't match any option that can be selected, or when someone chooses an option with no `value` in multi-select mode.
- * @event {CustomEvent<any>} auroMenu-selectValueReset - Fires when `reset()` clears the menu.
- * @event {CustomEvent<any>} auroMenu-selectedOption - Fires when the selection changes, including when an option is deselected or the selection is cleared. In single-select mode, it also fires when someone chooses the option that's already selected.
+ * @event {Event} auroMenu-selectValueFailure - Fires when a value doesn't match any option that can be selected, or when someone chooses an option with no `value` in multi-select mode.
+ * @event {Event} auroMenu-selectValueReset - Fires when `reset()` clears the menu.
+ * @event {CustomEvent<{ source: unknown; }>} auroMenu-selectedOption - Fires when the selection changes, including when an option is deselected or the selection is cleared. In single-select mode, it also fires when someone chooses the option that's already selected.
  * @slot loadingText - Text shown while the menu is loading, such as "Loading...". {@relevantWhen loading} {@category ui}
  * @slot loadingIcon - Icon shown while the menu is loading, such as an `auro-loader`. {@relevantWhen loading} {@category ui}
  * @slot - The `auro-menuoption` elements to choose from. It can also hold `<hr>` dividers and nested `auro-menu` elements. {@requiredWhen always} {@category ui}

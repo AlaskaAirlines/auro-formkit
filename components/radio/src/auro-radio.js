@@ -42,13 +42,13 @@ import AuroLibraryRuntimeUtils from '@aurodesignsystem/auro-library/scripts/util
  * @slot default - Label text for the radio button, such as "Window seat". Replaces the `label` attribute when set.
  * @slot content - Extra content shown below the label, such as a short description of the option.
  *
- * @event toggleSelected - Fires when someone selects the radio button. `auro-radio-group` listens for it to update its selection.
- * @event {CustomEvent<any>} change - Deprecated: Use the `input` event instead. Fires when someone selects the radio button.
+ * @event {Event} toggleSelected - Fires when someone selects the radio button. `auro-radio-group` listens for it to update its selection.
+ * @event {Event} change - Deprecated: Use the `input` event instead. Fires when someone selects the radio button.
  * @event {Event} input - Fires when someone selects the radio button.
- * @event focusSelected - Fires when the radio button gets focus.
- * @event auroRadio-blur - Fires when the radio button loses focus.
- * @event resetRadio - Fires whenever the radio button's `checked` state changes, including on first render.
- * @event auroRadio-selected - Fires when the radio button becomes checked, whether someone selects it or `checked` is set in code.
+ * @event {Event} focusSelected - Fires when the radio button gets focus.
+ * @event {Event} auroRadio-blur - Fires when the radio button loses focus.
+ * @event {Event} resetRadio - Fires whenever the radio button's `checked` state changes, including on first render.
+ * @event {Event} auroRadio-selected - Fires when the radio button becomes checked, whether someone selects it or `checked` is set in code.
  *
  * @csspart radio - The container that wraps the radio button's input and label.
  * @csspart radio-input - The native `<input type="radio">` element. It's visually hidden, so styles on this part don't change the visible circle.

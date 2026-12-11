@@ -47,7 +47,7 @@
     "build:force": "npm run analyze && turbo run build --force",
     "build:formkit-version": "turbo run build:formkit-version",
     "build:version": "turbo run build:version",
-    "cem:check": "auro cem-check --strict",
+    "cem:check": "auro cem-check --strict && node ./test/check-event-types.mjs",
     "clean": "turbo run clean && rm -rf node_modules",
     "deploy-demo": "npm run build && sh ./deploy-components.sh",
     "dev": "turbo run dev --parallel",

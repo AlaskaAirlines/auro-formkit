@@ -52,12 +52,12 @@ import formkitVersion from '@aurodesignsystem/version';
  * @slot optionalLabel - Text shown after the legend when the group isn't `required`, such as "- optional". Defaults to "(optional)". {@relevantWhen !required} {@category ui}
  * @slot helpText - Help text shown below the group, such as "Select all that apply". While the group shows an error, the error message replaces it. {@category ui}
  * @slot default - The `auro-checkbox` elements in the group. {@requiredWhen always} {@category ui}
- * @event auroFormElement-validated - Fires each time the group runs validation, with the result in `event.detail.validity` and `event.detail.message`.
- * @event input - Fires when a checkbox in the group is checked or unchecked, after the group's selected values update. It also fires once for each checkbox when the group loads with checkboxes that start out `checked`. Each checkbox's own `input` event also bubbles through the group, so check whether `event.target` is the group to tell them apart.
- * @event {CustomEvent} change - Deprecated: Use the `input` event instead. Bubbles up from an `<auro-checkbox>` when someone checks or unchecks it.
- * @event {CustomEvent} auroCheckbox-input - Deprecated: Use the `input` event instead. Bubbles up from an `<auro-checkbox>` when someone checks or unchecks it.
- * @event {CustomEvent} auroCheckbox-focusin - Bubbles up from an `<auro-checkbox>` when it gets focus or is clicked.
- * @event {CustomEvent} auroCheckbox-focusout - Bubbles up from an `<auro-checkbox>` when it loses focus.
+ * @event {CustomEvent<{ validity: string | undefined; message: string | null | undefined; }>} auroFormElement-validated - Fires each time the group runs validation, with the result in `event.detail.validity` and `event.detail.message`.
+ * @event {Event} input - Fires when a checkbox in the group is checked or unchecked, after the group's selected values update. It also fires once for each checkbox when the group loads with checkboxes that start out `checked`. Each checkbox's own `input` event also bubbles through the group, so check whether `event.target` is the group to tell them apart.
+ * @event {Event} change - Deprecated: Use the `input` event instead. Bubbles up from an `<auro-checkbox>` when someone checks or unchecks it.
+ * @event {Event} auroCheckbox-input - Deprecated: Use the `input` event instead. Bubbles up from an `<auro-checkbox>` when someone checks or unchecks it.
+ * @event {Event} auroCheckbox-focusin - Bubbles up from an `<auro-checkbox>` when it gets focus or is clicked.
+ * @event {Event} auroCheckbox-focusout - Bubbles up from an `<auro-checkbox>` when it loses focus.
  */
 
 export class AuroCheckboxGroup extends LitElement {
