@@ -596,6 +596,15 @@ export class AuroDatePicker extends AuroElement {
       },
 
       /**
+       * Sets the key for the date picker's value in `auro-form` data, such as `departureDate`. With `range`, `auro-form` stores the start and end dates as an array once the user has entered dates. `auro-form` collects the date picker's value only when it has a name.
+       * @category behavior
+       */
+      name: {
+        type: String,
+        reflect: true
+      },
+
+      /**
        * Sets the name screen readers announce for the next month button. Set it to translate the default.
        * @default 'Next month'
        * @category a11y

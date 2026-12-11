@@ -186,6 +186,15 @@ export class AuroCheckboxGroup extends LitElement {
       },
 
       /**
+       * Sets the key for the group's value in `auro-form` data, such as `toppings`. The value is an array of the checked checkboxes' values. `auro-form` collects the group's value only when it has a name.
+       * @category behavior
+       */
+      name: {
+        type: String,
+        reflect: true
+      },
+
+      /**
        * Stops the group from validating automatically when focus leaves it or a checkbox changes.
        * To validate the group yourself, call `validate(true)`, which checks right away, even before anyone has interacted with the group. The `error` attribute still applies.
        * @category behavior

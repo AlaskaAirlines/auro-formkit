@@ -454,6 +454,15 @@ export class AuroCombobox extends AuroElement {
       },
 
       /**
+       * Sets the key for the combobox's value in `auro-form` data, such as `destination`. `auro-form` collects the combobox's value only when it has a name.
+       * @category behavior
+       */
+      name: {
+        type: String,
+        reflect: true
+      },
+
+      /**
        * Shows every option whatever the user types, instead of hiding options that don't match.
        * Use it when your code replaces the options as the user types, such as with results from a server.
        * @category behavior

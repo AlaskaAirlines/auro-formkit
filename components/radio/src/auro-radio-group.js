@@ -191,6 +191,15 @@ export class AuroRadioGroup extends LitElement {
       horizontal: { type: Boolean },
 
       /**
+       * Sets the key for the group's value in `auro-form` data, such as `seatType`. The value is the selected radio button's value. `auro-form` collects the group's value only when it has a name.
+       * @category behavior
+       */
+      name: {
+        type: String,
+        reflect: true
+      },
+
+      /**
        * Stops the group from validating automatically when focus leaves it or the selection changes.
        * To validate the group yourself, call `validate(true)`, which checks right away, even before anyone has interacted with the group. The `error` attribute still applies.
        * @category behavior

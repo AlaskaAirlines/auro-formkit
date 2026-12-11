@@ -318,6 +318,15 @@ export class AuroCounterGroup extends AuroElement {
       },
 
       /**
+       * Sets the key for the group's value in `auro-form` data, such as `passengers`. The value is an object keyed by each counter's `name`. `auro-form` collects the group's value only when it has a name.
+       * @category behavior
+       */
+      name: {
+        type: String,
+        reflect: true
+      },
+
+      /**
        * Shows the fullscreen dropdown's headline in a larger heading style. Applies only when `isDropdown` is set.
        * @relevantWhen isDropdown
        * @category ui
