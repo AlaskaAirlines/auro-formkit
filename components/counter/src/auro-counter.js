@@ -61,7 +61,7 @@ import { keyboardStrategy } from './keyboardStrategy.js';
  * @csspart controlPlus - The plus button, which raises the value by 1.
  * @csspart helpText - The paragraph that shows the help text, or the error message while the counter is invalid.
  *
- * @event input - Fires whenever `value` changes, including when the counter sets its starting value, with the new number in `event.detail.value`. It doesn't currently bubble, so listen on the counter itself.
+ * @event {CustomEvent<{ value: number | `${number}`; }>} input - Fires whenever `value` changes, including when the counter sets its starting value, with the new number in `event.detail.value`. It doesn't currently bubble, so listen on the counter itself.
  */
 export class AuroCounter extends LitElement {
 

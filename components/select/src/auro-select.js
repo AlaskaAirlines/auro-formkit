@@ -67,17 +67,17 @@ import { ifDefined } from "lit-html/directives/if-defined.js";
  * @slot helpText - Help text shown below the select. An error message replaces it while the select is invalid. {@category ui}
  * @slot valueText - Doesn't currently show its content. To change how the selected value looks, use the `displayValue` slot instead. {@category ui}
  * @slot displayValue - Content shown in the trigger in place of the selected option's text while the bib is closed, such as an icon. Put it inside each `<auro-menuoption>` with `slot="displayValue"`, and the select copies the selected option's content here. {@category ui}
- * @event auroSelect-valueSet - Fires whenever `value` changes. Use `input` in new code, which also includes the new value.
- * @event input - Fires whenever `value` changes, with the new `value` and `optionSelected` in `event.detail`.
- * @event auroFormElement-validated - Fires each time the select validates, with the current `validity` and error `message` in `event.detail`.
- * @event {CustomEvent<globalThis.HTMLElement>} auroMenu-activatedOption - Bubbles up from the `<auro-menu>` when an option becomes the active (highlighted) option. The option is in `event.detail`.
- * @event {CustomEvent<{ option: HTMLElement }>} auroMenu-customEventFired - Bubbles up from the `<auro-menu>` right after it fires the event named in an option's `event` attribute. The option is in `event.detail.option`.
+ * @event {Event} auroSelect-valueSet - Fires whenever `value` changes. Use `input` in new code, which also includes the new value.
+ * @event {CustomEvent<{ optionSelected: HTMLElement | HTMLElement[] | undefined; value: string | undefined; }>} input - Fires whenever `value` changes, with the new `value` and `optionSelected` in `event.detail`.
+ * @event {CustomEvent<{ validity: string | undefined; message: string | null | undefined; }>} auroFormElement-validated - Fires each time the select validates, with the current `validity` and error `message` in `event.detail`.
+ * @event {CustomEvent<HTMLElement>} auroMenu-activatedOption - Bubbles up from the `<auro-menu>` when an option becomes the active (highlighted) option. The option is in `event.detail`.
+ * @event {CustomEvent<{ option: HTMLElement; }>} auroMenu-customEventFired - Bubbles up from the `<auro-menu>` right after it fires the event named in an option's `event` attribute. The option is in `event.detail.option`.
  * @event {CustomEvent<{ loading: boolean; hasLoadingPlaceholder: boolean; }>} auroMenu-loadingChange - Bubbles up from the `<auro-menu>` when its `loading` changes, and once when it first renders.
- * @event {CustomEvent} auroMenu-selectValueFailure - Bubbles up from the `<auro-menu>` when a value doesn't match any option that can be selected, or, with `multiSelect` set, when someone chooses an option with no `value`.
- * @event {CustomEvent} auroMenu-selectValueReset - Bubbles up from the `<auro-menu>` when its `reset()` clears the selection.
- * @event {CustomEvent<{ source: any }>} auroMenu-selectedOption - Bubbles up from the `<auro-menu>` when its selection changes. To get the select's new `value`, listen for `input` instead.
- * @event {CustomEvent<globalThis.HTMLElement>} auroMenuOption-click - Bubbles up from an `<auro-menuoption>` when it's clicked. The option is in `event.detail`.
- * @event {CustomEvent<globalThis.HTMLElement>} auroMenuOption-mouseover - Bubbles up from an `<auro-menuoption>` when the pointer moves over it. The option is in `event.detail`.
+ * @event {Event} auroMenu-selectValueFailure - Bubbles up from the `<auro-menu>` when a value doesn't match any option that can be selected, or, with `multiSelect` set, when someone chooses an option with no `value`.
+ * @event {Event} auroMenu-selectValueReset - Bubbles up from the `<auro-menu>` when its `reset()` clears the selection.
+ * @event {CustomEvent<{ source: unknown; }>} auroMenu-selectedOption - Bubbles up from the `<auro-menu>` when its selection changes. To get the select's new `value`, listen for `input` instead.
+ * @event {CustomEvent<HTMLElement>} auroMenuOption-click - Bubbles up from an `<auro-menuoption>` when it's clicked. The option is in `event.detail`.
+ * @event {CustomEvent<HTMLElement>} auroMenuOption-mouseover - Bubbles up from an `<auro-menuoption>` when the pointer moves over it. The option is in `event.detail`.
  * @event {CustomEvent<{ expanded: boolean; eventType: string; }>} auroDropdown-toggled - Fires when the list of options opens or closes, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the select, so listen on the select itself.
  * @event {CustomEvent<{ expanded: boolean; } | null>} auroDropdown-triggerClick - Fires when the select's trigger is clicked. A click currently fires it twice: first with `event.detail.expanded`, which doesn't bubble past the select, then again without a detail, bubbling. Enter and Space don't fire it.
  * @csspart dropdownTrigger - The trigger that shows the label and selected value. Doesn't currently match any element, so styles set on it have no effect.

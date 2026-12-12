@@ -1217,6 +1217,42 @@ function runFullTest(mobileView) {
       expect(el.formState.addedLater.value).to.equal('hello');
     });
 
+    // Every form element declares `name` as a reflected property, so setting
+    // it from JavaScript adds the attribute that the form reads.
+    [
+      'auro-checkbox-group',
+      'auro-combobox',
+      'auro-counter-group',
+      'auro-datepicker',
+      'auro-radio-group',
+      'auro-select',
+    ].forEach((tag) => {
+      it(`tracks ${tag} when its name is set as a property`, async () => {
+        const el = await fixture(html`
+          <auro-form>
+            <auro-checkbox-group></auro-checkbox-group>
+            <auro-combobox></auro-combobox>
+            <auro-counter-group></auro-counter-group>
+            <auro-datepicker></auro-datepicker>
+            <auro-radio-group></auro-radio-group>
+            <auro-select></auro-select>
+          </auro-form>
+        `);
+        await elementUpdated(el);
+
+        expect(Object.keys(el.formState).length).to.equal(0);
+
+        const control = el.querySelector(tag);
+        control.name = 'byProperty';
+        await elementUpdated(control);
+        await elementUpdated(el);
+        await el.updateComplete;
+
+        expect(control.getAttribute('name')).to.equal('byProperty');
+        expect(el.formState).to.have.property('byProperty');
+      });
+    });
+
     // Regression: a user-edited field that is then renamed must keep the
     // form non-initial. Without migrating `_initialValues` from the old name
     // to the new name, re-running initializeState() captures the typed value

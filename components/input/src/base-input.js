@@ -18,8 +18,8 @@ import { dateFormatter } from "@aurodesignsystem/auro-library/scripts/runtime/da
 /**
  * Shared base class for `auro-input` that handles the value, formatting, and validation.
  * @event input - Fires when the value changes. Typing fires the browser's `input` event, and every change to `value` also fires an `input` event with `isProgrammatic` set to `true`. To respond only to typing, skip events that have `isProgrammatic` set.
- * @event auroFormElement-validated - Fires each time the input is validated, with the result in `event.detail.validity` and `event.detail.message`.
- * @event auroInput-validityChange - Fires when `validity` changes.
+ * @event {CustomEvent<{ validity: string | undefined; message: string | null | undefined; }>} auroFormElement-validated - Fires each time the input is validated, with the result in `event.detail.validity` and `event.detail.message`.
+ * @event {Event} auroInput-validityChange - Fires when `validity` changes.
  */
 export default class BaseInput extends AuroElement {
 

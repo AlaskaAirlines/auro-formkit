@@ -101,14 +101,14 @@ import { datepickerKeyboardStrategy } from './datepickerKeyboardStrategy.js';
  * @csspart calendar - The calendar shown in the dropdown.
  * @csspart helpTextSpan - The `<div>` that holds the help text or error message.
  * @csspart helpText - The `<p>` that holds the help text or error message.
- * @event auroDatePicker-toggled - Notifies that the calendar dropdown opened or closed, with `event.detail.expanded` set to `true` when it opened.
- * @event auroDatePicker-monthChanged - Notifies that the calendar moved to a different month, such as when someone selects the next month button.
- * @event auroFormElement-validated - Notifies each time the datepicker validates, with the result in `event.detail.validity` and `event.detail.message`.
- * @event auroDatePicker-newSlotContent - Notifies the calendar's day cells to copy their `date_YYYY_MM_DD` and `popover_YYYY_MM_DD` slot content again, such as after `blackoutDates` or `referenceDates` changes. The datepicker doesn't currently fire it on its own when slot content is added.
- * @event input - Notifies that the datepicker's value has changed.
+ * @event {CustomEvent<{ expanded: boolean; }>} auroDatePicker-toggled - Notifies that the calendar dropdown opened or closed, with `event.detail.expanded` set to `true` when it opened.
+ * @event {CustomEvent<{ month: number | undefined; year: number | undefined; numCalendars: number | undefined; }>} auroDatePicker-monthChanged - Notifies that the calendar moved to a different month, such as when someone selects the next month button. `event.detail.month`, `event.detail.year`, and `event.detail.numCalendars` are currently always `undefined`, so read `centralDate` for the month shown.
+ * @event {CustomEvent<{ validity: string | undefined; message: string | null | undefined; }>} auroFormElement-validated - Notifies each time the datepicker validates, with the result in `event.detail.validity` and `event.detail.message`.
+ * @event {Event} auroDatePicker-newSlotContent - Notifies the calendar's day cells to copy their `date_YYYY_MM_DD` and `popover_YYYY_MM_DD` slot content again, such as after `blackoutDates` or `referenceDates` changes. The datepicker doesn't currently fire it on its own when slot content is added.
+ * @event {CustomEvent<string | null>} input - Notifies that the datepicker's value has changed.
  * @event {CustomEvent<{ expanded: boolean; eventType: string; }>} auroDropdown-toggled - Notifies that the calendar dropdown opened or closed, with `event.detail.expanded` set to `true` when it opened. It doesn't bubble past the datepicker, so listen on the datepicker itself. `auroDatePicker-toggled` also reports `event.detail.expanded` and bubbles, but doesn't include `eventType`.
- * @event {CustomEvent} auroDropdown-triggerClick - Bubbles up from the datepicker's dropdown when its trigger is clicked.
- * @event {CustomEvent} auroInput-validityChange - Bubbles up from one of the datepicker's inputs when that input's `validity` changes. In range mode, it fires for both inputs.
+ * @event {CustomEvent<{ expanded: boolean; } | null>} auroDropdown-triggerClick - Bubbles up from the datepicker's dropdown when its trigger is clicked.
+ * @event {Event} auroInput-validityChange - Bubbles up from one of the datepicker's inputs when that input's `validity` changes. In range mode, it fires for both inputs.
  */
 export class AuroDatePicker extends AuroElement {
 
@@ -593,6 +593,15 @@ export class AuroDatePicker extends AuroElement {
       monthNames: {
         type: Array,
         attribute: 'monthnames'
+      },
+
+      /**
+       * Sets the key for the date picker's value in `auro-form` data, such as `departureDate`. With `range`, `auro-form` stores the start and end dates as an array once the user has entered dates. `auro-form` collects the date picker's value only when it has a name.
+       * @category behavior
+       */
+      name: {
+        type: String,
+        reflect: true
       },
 
       /**
