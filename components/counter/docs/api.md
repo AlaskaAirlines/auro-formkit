@@ -53,11 +53,11 @@ A counter that lets people choose a number, such as how many passengers are trav
 
 | Name            | Category | Required | Description                                                                                                                     |
 | --------------- | -------- | -------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| ariaLabel.minus | a11y     | Yes      | Text screen readers announce for the minus button, such as "Remove adult". Defaults to "−" (a minus sign).                      |
-| ariaLabel.plus  | a11y     | Yes      | Text screen readers announce for the plus button, such as "Add adult". Defaults to "+".                                         |
-| default         | ui       | Yes      | The counter's label, such as "Adults". Screen readers read it, with any `description`, as the counter's name.                   |
+| (default)       | ui       | Yes      | The counter's label, such as "Adults". Screen readers read it, with any `description`, as the counter's name.                   |
 | description     | ui       |          | Short supporting text shown below the label, such as "18 years or older". Screen readers read it as part of the counter's name. |
 | helpText        | ui       |          | Extra guidance shown below the counter. An error message replaces it while the counter is invalid.                              |
+| ariaLabel.minus | a11y     | Yes      | Text screen readers announce for the minus button, such as "Remove adult". Defaults to "−" (a minus sign).                      |
+| ariaLabel.plus  | a11y     | Yes      | Text screen readers announce for the plus button, such as "Add adult". Defaults to "+".                                         |
 
 ### CSS shadow parts
 
@@ -147,14 +147,14 @@ Groups related counters, such as passenger types, so they share one total and on
 
 | Name                    | Category | Required     | Relevant when | Description                                                                                                                                         |
 | ----------------------- | -------- | ------------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ariaLabel.bib.close     | a11y     | `isDropdown` | `isDropdown`  | Text screen readers announce for the close button in the fullscreen dropdown, such as "Close passenger selector". Defaults to "Close".              |
+| (default)               | ui       | Yes          |               | The `auro-counter` elements in the group.                                                                                                           |
 | bib.fullscreen.footer   | ui       |              | `isDropdown`  | Content shown at the bottom of the fullscreen dropdown, such as Reset and Save buttons. Applies only when `isDropdown` is set.                      |
 | bib.fullscreen.headline | ui       | `isDropdown` | `isDropdown`  | The heading shown at the top of the fullscreen dropdown, such as "Passengers". Applies only when `isDropdown` is set.                               |
-| default                 | ui       | Yes          |               | The `auro-counter` elements in the group.                                                                                                           |
 | helpText                | ui       |              | `isDropdown`  | Extra guidance shown below the dropdown. An error message replaces it while any counter is invalid. Applies only when `isDropdown` is set.          |
 | label                   | ui       | `isDropdown` | `isDropdown`  | The label shown in the dropdown trigger, such as "Passengers". Applies only when `isDropdown` is set.                                               |
 | typeIcon                | ui       |              | `isDropdown`  | An icon shown at the start of the dropdown trigger, such as a person icon for a passenger selector. Applies only when `isDropdown` is set.          |
 | valueText               | ui       |              | `isDropdown`  | Custom text shown in the dropdown trigger in place of the default summary of each counter's value and label. Applies only when `isDropdown` is set. |
+| ariaLabel.bib.close     | a11y     | `isDropdown` | `isDropdown`  | Text screen readers announce for the close button in the fullscreen dropdown, such as "Close passenger selector". Defaults to "Close".              |
 
 ### CSS shadow parts
 

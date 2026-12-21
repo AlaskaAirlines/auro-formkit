@@ -54,10 +54,10 @@ A radio button that lets people choose one option from a set, used inside an `au
 
 ### Slots
 
-| Name    | Description                                                                                      |
-| ------- | ------------------------------------------------------------------------------------------------ |
-| content | Extra content shown below the label, such as a short description of the option.                  |
-| default | Label text for the radio button, such as "Window seat". Replaces the `label` attribute when set. |
+| Name      | Category | Description                                                                                      |
+| --------- | -------- | ------------------------------------------------------------------------------------------------ |
+| (default) | ui       | Label text for the radio button, such as "Window seat". Replaces the `label` attribute when set. |
+| content   | ui       | Extra content shown below the label, such as a short description of the option.                  |
 
 ### CSS shadow parts
 
@@ -132,10 +132,10 @@ A group of radio buttons with a shared label that lets people choose exactly one
 
 | Name          | Category | Required | Relevant when | Description                                                                                                               |
 | ------------- | -------- | -------- | ------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| (default)     | ui       |          |               | The `auro-radio` elements in the group.                                                                                   |
 | helpText      | ui       |          |               | Help text shown below the group, such as "Choose one". While the group shows an error, the error message replaces it.     |
 | legend        | ui       | Yes      |               | Label for the group, such as "Seat preference". Screen readers announce it as the group's name.                           |
 | optionalLabel | ui       |          | `!required`   | Text shown after the legend when the group isn't `required`, such as a translated "(optional)". Defaults to "(optional)". |
-| default       |          |          |               | The `auro-radio` elements in the group.                                                                                   |
 
 ### CSS shadow parts
 

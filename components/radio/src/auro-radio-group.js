@@ -56,7 +56,7 @@ import formkitVersion from '@aurodesignsystem/version';
  * @slot {HTMLSlotElement} legend - Label for the group, such as "Seat preference". Screen readers announce it as the group's name. {@requiredWhen always} {@category ui}
  * @slot {HTMLSlotElement} optionalLabel - Text shown after the legend when the group isn't `required`, such as a translated "(optional)". Defaults to "(optional)". {@relevantWhen !required} {@category ui}
  * @slot {HTMLSlotElement} helpText - Help text shown below the group, such as "Choose one". While the group shows an error, the error message replaces it. {@category ui}
- * @slot default - The `auro-radio` elements in the group.
+ * @slot - The `auro-radio` elements in the group. {@category ui}
  * @event {CustomEvent<{ validity: string | undefined; message: string | null | undefined; }>} auroFormElement-validated - Fires each time the group runs validation, with the result in `event.detail.validity` and `event.detail.message`.
  * @event {Event} input - Fires whenever the group's `value` changes, including when it's set in code or cleared by `reset()`. Each radio button's own `input` event also bubbles through the group, so check whether `event.target` is the group to tell them apart.
  * @event {Event} change - Deprecated: Use the `input` event instead. Bubbles up from an `<auro-radio>` when someone selects it.

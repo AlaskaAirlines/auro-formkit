@@ -50,7 +50,7 @@ import { keyboardStrategy } from './keyboardStrategy.js';
  * @summary A counter with minus and plus buttons, range limits, keyboard support, and error messages.
  * @customElement auro-counter
  *
- * @slot default - The counter's label, such as "Adults". Screen readers read it, with any `description`, as the counter's name. {@requiredWhen always} {@category ui}
+ * @slot - The counter's label, such as "Adults". Screen readers read it, with any `description`, as the counter's name. {@requiredWhen always} {@category ui}
  * @slot ariaLabel.minus - Text screen readers announce for the minus button, such as "Remove adult". Defaults to "−" (a minus sign). {@requiredWhen always} {@category a11y}
  * @slot ariaLabel.plus - Text screen readers announce for the plus button, such as "Add adult". Defaults to "+". {@requiredWhen always} {@category a11y}
  * @slot helpText - Extra guidance shown below the counter. An error message replaces it while the counter is invalid. {@category ui}
