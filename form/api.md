@@ -52,7 +52,7 @@ Events that bubble from the form elements inside the form, such as `auroInput-va
 
 ### Slots
 
-| Name    | Category | Required | Description                                                                                                                                                                                   |
-| ------- | -------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| default | ui       | Yes      | Named Auro form elements, such as `auro-input` and `auro-select`, plus the submit and reset buttons the form controls. Fields can be nested in other elements, such as a `div` or `fieldset`. |
+| Name      | Category | Required | Description                                                                                                                                                                                   |
+| --------- | -------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| (default) | ui       | Yes      | Named Auro form elements, such as `auro-input` and `auro-select`, plus the submit and reset buttons the form controls. Fields can be nested in other elements, such as a `div` or `fieldset`. |
 <!-- AURO-GENERATED-CONTENT:END -->
