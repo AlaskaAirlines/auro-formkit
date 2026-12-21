@@ -44,6 +44,7 @@ Run these first for a quick confidence check that the component works in a real 
 [ ] Type into a `type="tel"` field — verify the phone number formats live (grouping/parentheses/spaces) as expected
 [ ] Type into a `type="date"` field — verify the locale-derived mask (e.g. MM/DD/YYYY) guides entry and the placeholder shows the expected format
 [ ] With a non-US `locale` (or ancestor `data-locale`), type a date — verify the displayed grouping/order and any decimal/number display match that locale
+[ ] In a `type="number"` field with `min="1"` and `max="3"`, press ArrowUp at 3 and ArrowDown at 1 — verify the value stays within 1–3
 
 ### Touch / Mobile keyboard (real device)
 
