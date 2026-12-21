@@ -1846,6 +1846,7 @@ export class AuroDatePicker extends AuroElement {
   /**
    * Checks whether the datepicker has a validation error.
    * @returns {boolean} True if `validity` is set to anything other than `valid`; false otherwise.
+   * @category behavior
    */
   get hasError() {
     return this.validity !== undefined && this.validity !== 'valid';

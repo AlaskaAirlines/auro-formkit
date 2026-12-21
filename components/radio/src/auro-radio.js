@@ -39,8 +39,8 @@ import AuroLibraryRuntimeUtils from '@aurodesignsystem/auro-library/scripts/util
  * @summary A radio button for choosing one option from a set, with preselected, disabled, and dark-background styles.
  * @customElement auro-radio
  *
- * @slot default - Label text for the radio button, such as "Window seat". Replaces the `label` attribute when set.
- * @slot content - Extra content shown below the label, such as a short description of the option.
+ * @slot - Label text for the radio button, such as "Window seat". Replaces the `label` attribute when set. {@category ui}
+ * @slot content - Extra content shown below the label, such as a short description of the option. {@category ui}
  *
  * @event {Event} toggleSelected - Fires when someone selects the radio button. `auro-radio-group` listens for it to update its selection.
  * @event {Event} change - Deprecated: Use the `input` event instead. Fires when someone selects the radio button.

@@ -61,7 +61,7 @@ import iconVersion from "./iconVersion.js";
  * @summary A group of counters with a shared total, shared limits, combined errors, and an optional dropdown.
  * @customElement auro-counter-group
  *
- * @slot default - The `auro-counter` elements in the group. {@requiredWhen always} {@category ui}
+ * @slot - The `auro-counter` elements in the group. {@requiredWhen always} {@category ui}
  * @slot ariaLabel.bib.close - Text screen readers announce for the close button in the fullscreen dropdown, such as "Close passenger selector". Defaults to "Close". {@relevantWhen isDropdown} {@requiredWhen isDropdown} {@category a11y}
  * @slot bib.fullscreen.headline - The heading shown at the top of the fullscreen dropdown, such as "Passengers". Applies only when `isDropdown` is set. {@relevantWhen isDropdown} {@requiredWhen isDropdown} {@category ui}
  * @slot bib.fullscreen.footer - Content shown at the bottom of the fullscreen dropdown, such as Reset and Save buttons. Applies only when `isDropdown` is set. {@relevantWhen isDropdown} {@category ui}

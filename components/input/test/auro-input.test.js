@@ -1151,6 +1151,29 @@ function runFullTest(mobileView) {
         expect(el.getAttribute('validity')).to.be.equal('rangeOverflow');
       });
 
+      it('stops the up arrow key at max on a number input', async () => {
+        const el = await fixture(html`
+          <auro-input type="number" min="1" max="3" value="3"></auro-input>
+        `);
+        const input = el.shadowRoot.querySelector('input');
+
+        expect(input.getAttribute('max')).to.equal('3');
+
+        input.focus();
+        await sendKeys({ press: 'ArrowUp' });
+        await elementUpdated(el);
+
+        expect(input.value).to.equal('3');
+      });
+
+      it('does not set max on the inner input when type is not number', async () => {
+        const el = await fixture(html`
+          <auro-input type="date" max="2023-03-03"></auro-input>
+        `);
+
+        expect(el.shadowRoot.querySelector('input').hasAttribute('max')).to.be.false;
+      });
+
     });
 
     describe('maxLength', () => {
@@ -1205,6 +1228,29 @@ function runFullTest(mobileView) {
         await elementUpdated(el);
 
         expect(el.getAttribute('validity')).to.be.equal('rangeUnderflow');
+      });
+
+      it('stops the down arrow key at min on a number input', async () => {
+        const el = await fixture(html`
+          <auro-input type="number" min="1" max="3" value="1"></auro-input>
+        `);
+        const input = el.shadowRoot.querySelector('input');
+
+        expect(input.getAttribute('min')).to.equal('1');
+
+        input.focus();
+        await sendKeys({ press: 'ArrowDown' });
+        await elementUpdated(el);
+
+        expect(input.value).to.equal('1');
+      });
+
+      it('does not set min on the inner input when type is not number', async () => {
+        const el = await fixture(html`
+          <auro-input type="date" min="2023-03-03"></auro-input>
+        `);
+
+        expect(el.shadowRoot.querySelector('input').hasAttribute('min')).to.be.false;
       });
 
     });

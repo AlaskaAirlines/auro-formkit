@@ -50,9 +50,9 @@ A checkbox that lets people turn one option on or off, usually as one of several
 
 ### Slots
 
-| Name    | Category | Required | Description                                                                                                   |
-| ------- | -------- | -------- | ------------------------------------------------------------------------------------------------------------- |
-| default | ui       | Yes      | Label text for the checkbox, such as "Window seat". Screen readers announce this text as the checkbox's name. |
+| Name      | Category | Required | Description                                                                                                   |
+| --------- | -------- | -------- | ------------------------------------------------------------------------------------------------------------- |
+| (default) | ui       | Yes      | Label text for the checkbox, such as "Window seat". Screen readers announce this text as the checkbox's name. |
 
 ### CSS shadow parts
 
@@ -123,7 +123,7 @@ A group of related checkboxes with a shared label that lets people select one or
 
 | Name          | Category | Required | Relevant when | Description                                                                                                                      |
 | ------------- | -------- | -------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| default       | ui       | Yes      |               | The `auro-checkbox` elements in the group.                                                                                       |
+| (default)     | ui       | Yes      |               | The `auro-checkbox` elements in the group.                                                                                       |
 | helpText      | ui       |          |               | Help text shown below the group, such as "Select all that apply". While the group shows an error, the error message replaces it. |
 | legend        | ui       | Yes      |               | Label for the group, such as "Seat preferences". Screen readers announce it as the group's name.                                 |
 | optionalLabel | ui       |          | `!required`   | Text shown after the legend when the group isn't `required`, such as "- optional". Defaults to "(optional)".                     |

@@ -48,7 +48,7 @@ import AuroLibraryRuntimeUtils from '@aurodesignsystem/auro-library/scripts/util
  * @summary A form wrapper that collects values and validity from Auro form elements and manages submit and reset buttons.
  * @customElement auro-form
  *
- * @slot default - Named Auro form elements, such as `auro-input` and `auro-select`, plus the submit and reset buttons the form controls. Fields can be nested in other elements, such as a `div` or `fieldset`. {@requiredWhen always} {@category ui}
+ * @slot - Named Auro form elements, such as `auro-input` and `auro-select`, plus the submit and reset buttons the form controls. Fields can be nested in other elements, such as a `div` or `fieldset`. {@requiredWhen always} {@category ui}
  *
  * @event input - Bubbles up from a child form element when it receives user input; the form doesn't fire `input` itself. `auro-counter-group` doesn't currently bubble its `input` event, so listen for `change` to catch every field.
  * @event change - Fires when a child form element's value changes, and when the form rebuilds its state, such as after its content changes or a reset. Each `auro-checkbox` and `auro-radio` also fires its own `change` event, which bubbles through the form, so check whether `event.target` is the form to tell them apart.

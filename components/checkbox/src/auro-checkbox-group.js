@@ -51,7 +51,7 @@ import formkitVersion from '@aurodesignsystem/version';
  * @slot legend - Label for the group, such as "Seat preferences". Screen readers announce it as the group's name. {@requiredWhen always} {@category ui}
  * @slot optionalLabel - Text shown after the legend when the group isn't `required`, such as "- optional". Defaults to "(optional)". {@relevantWhen !required} {@category ui}
  * @slot helpText - Help text shown below the group, such as "Select all that apply". While the group shows an error, the error message replaces it. {@category ui}
- * @slot default - The `auro-checkbox` elements in the group. {@requiredWhen always} {@category ui}
+ * @slot - The `auro-checkbox` elements in the group. {@requiredWhen always} {@category ui}
  * @event {CustomEvent<{ validity: string | undefined; message: string | null | undefined; }>} auroFormElement-validated - Fires each time the group runs validation, with the result in `event.detail.validity` and `event.detail.message`.
  * @event {Event} input - Fires when a checkbox in the group is checked or unchecked, after the group's selected values update. It also fires once for each checkbox when the group loads with checkboxes that start out `checked`. Each checkbox's own `input` event also bubbles through the group, so check whether `event.target` is the group to tell them apart.
  * @event {Event} change - Deprecated: Use the `input` event instead. Bubbles up from an `<auro-checkbox>` when someone checks or unchecks it.

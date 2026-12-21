@@ -45,7 +45,7 @@ let menuOptionIdCounter = 0;
  * @customElement auro-menuoption
  *
  * @attr {Boolean} static - Shows the option as a row that can't be highlighted or selected, and that the arrow keys skip. Use it for section headings or informational rows inside a menu.
- * @slot default - The option's label text. {@requiredWhen always} {@category ui}
+ * @slot - The option's label text. {@requiredWhen always} {@category ui}
  *
  * @event {CustomEvent<HTMLElement>} auroMenuOption-mouseover - Fires when the pointer moves over the option.
  * @event {CustomEvent<HTMLElement>} auroMenuOption-click - Fires when the option is clicked, unless the option or a menu containing it is disabled.
