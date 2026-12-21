@@ -225,6 +225,23 @@ function runFullTest(mobileView) {
 
         await expect(slotContent).to.exist;
       });
+
+      it('updates the minus button label when ariaLabel.minus content is added after render', async () => {
+        const el = await fixture(html`<auro-counter>Guests</auro-counter>`);
+        const slot = el.shadowRoot.querySelector('slot[name="ariaLabel.minus"]');
+        const span = document.createElement('span');
+        span.slot = 'ariaLabel.minus';
+        span.textContent = 'Remove guest';
+
+        el.appendChild(span);
+        await oneEvent(slot, 'slotchange');
+        await el.updateComplete;
+
+        const button = el.shadowRoot.querySelector('[part="controlMinus"]');
+        await button.updateComplete;
+        const nativeButton = button.shadowRoot.querySelector('button');
+        await expect(nativeButton.getAttribute('aria-label')).to.equal('Remove guest');
+      });
     });
 
     describe('ariaLabel.plus', () => {
@@ -234,6 +251,23 @@ function runFullTest(mobileView) {
         const slotContent = el.querySelector('[slot="ariaLabel.plus"]');
 
         await expect(slotContent).to.exist;
+      });
+
+      it('updates the plus button label when ariaLabel.plus content is added after render', async () => {
+        const el = await fixture(html`<auro-counter>Guests</auro-counter>`);
+        const slot = el.shadowRoot.querySelector('slot[name="ariaLabel.plus"]');
+        const span = document.createElement('span');
+        span.slot = 'ariaLabel.plus';
+        span.textContent = 'Add guest';
+
+        el.appendChild(span);
+        await oneEvent(slot, 'slotchange');
+        await el.updateComplete;
+
+        const button = el.shadowRoot.querySelector('[part="controlPlus"]');
+        await button.updateComplete;
+        const nativeButton = button.shadowRoot.querySelector('button');
+        await expect(nativeButton.getAttribute('aria-label')).to.equal('Add guest');
       });
     });
 

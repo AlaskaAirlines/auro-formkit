@@ -42,7 +42,7 @@ import AuroLibraryRuntimeUtils from '@aurodesignsystem/auro-library/scripts/util
  * @csspart checkbox-input - The native `<input type="checkbox">` element. It's hidden with `display: none`, so styles on this part don't change the visible box.
  * @csspart checkbox-label - The element that wraps the label text from the default slot.
  *
- * @slot default - Label text for the checkbox, such as "Window seat". Screen readers announce this text as the checkbox's name. {@requiredWhen always} {@category ui}
+ * @slot - Label text for the checkbox, such as "Window seat". Screen readers announce this text as the checkbox's name. {@requiredWhen always} {@category ui}
  *
  * @event {Event} change - Deprecated: Use the `input` event instead. Fires when someone checks or unchecks the checkbox.
  * @event input - Fires when someone checks or unchecks the checkbox.
