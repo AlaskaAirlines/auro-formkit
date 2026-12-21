@@ -510,8 +510,8 @@ export class AuroCounter extends LitElement {
   render() {
     return html`
       <!-- Hidden slots for button aria-labels -->
-      <slot name="ariaLabel.minus" hidden @slotchange=${this.requestUpdate}></slot>
-      <slot name="ariaLabel.plus" hidden @slotchange=${this.requestUpdate}></slot>
+      <slot name="ariaLabel.minus" hidden @slotchange=${() => this.requestUpdate()}></slot>
+      <slot name="ariaLabel.plus" hidden @slotchange=${() => this.requestUpdate()}></slot>
 
       <div class="counterWrapper">
         <div class="counter">
