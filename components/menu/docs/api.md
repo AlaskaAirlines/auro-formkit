@@ -12,9 +12,10 @@ A list of options that people choose from, used as the options list inside `auro
 
 **Example**
 ```html
-<auro-menu>
+<auro-menu value="price">
   <auro-menuoption value="stops">Stops</auro-menuoption>
   <auro-menuoption value="price">Price</auro-menuoption>
+  <auro-menuoption value="duration">Duration</auro-menuoption>
 </auro-menu>
 ```
 
