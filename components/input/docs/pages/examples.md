@@ -17,126 +17,7 @@
 
 </auro-accordion>
 
-## User stories
-
-### Preset the value
-
-<p>Sometimes you need the component to show a value when it first renders.</p>
-<p>Use the <code>value</code> attribute to set an initial value. The input shows the preset value, with the label in the active position.</p>
-<p>To change the value at any time, set the <code>value</code> property with JavaScript. Setting the value to <code>undefined</code> returns the input to its empty state.</p>
-
-<div class="exampleWrapper">
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/programmatic-value.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-</div>
-
-<auro-accordion alignRight>
-  <span slot="trigger">See code</span>
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatic-value.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-</auro-accordion>
-
-### Password input
-
-<p>When the input has <code>type="password"</code>, the entered text is hidden by default. In the <code>classic</code> layout, once the input has a value, a show/hide button appears inside it while the user hovers over or has focus in the input, so the user can show the password as plain text.</p>
-<ol>
-<li>Type a value into the password input. Each character is hidden as it's entered.</li>
-<li>Click or tap the visibility toggle to reveal the password as plain text</li>
-<li>Click or tap the toggle again to mask the password</li>
-</ol>
-<p>Password inputs show built-in help text when you don't supply your own.</p>
-
-<div class="exampleWrapper">
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/password.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-</div>
-
-<auro-accordion alignRight>
-  <span slot="trigger">See code</span>
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/password.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-</auro-accordion>
-
-### Enter a formatted value
-
-<p>The component has several built-in types that format the value as the user types.</p>
-<ul>
-<li><strong><code>type="credit-card"</code></strong>: Formats the value as a card number, with spaces between groups of digits. Set the <code>icon</code> attribute to also show the card brand's icon.</li>
-<li><strong><code>type="tel"</code></strong>: Formats the value as a phone number. The default format is <code>+1 (000) 000-0000</code>. Set the <code>format</code> attribute to use a different format.</li>
-<li><strong><code>type="date"</code></strong>: Formats the value as a date. The default format comes from <code>locale</code>, such as <code>mm/dd/yyyy</code> for <code>en-US</code>. Set the <code>format</code> attribute to use any combination of <code>mm</code>, <code>dd</code>, and <code>yyyy</code> or <code>yy</code>.</li>
-</ul>
-<p class="note">
-<strong>Note:</strong> To set your own pattern, use the <code>format</code> attribute with <auro-hyperlink href="https://imask.js.org/">IMask</auro-hyperlink> definitions: <code>0</code> for a digit, <code>a</code> for a letter, and <code>*</code> for any character.
-</p>
-
-<div class="exampleWrapper">
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/credit-card-icon.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/tel.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/month-day-year.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-</div>
-
-<auro-accordion alignRight>
-  <span slot="trigger">See code</span>
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/credit-card-icon.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/tel.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/month-day-year.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-</auro-accordion>
-
-#### Regional date format support
-
-<p>People around the world write dates differently. A traveler in the United States expects to see <strong>12/25/2025</strong>, while someone in Germany expects <strong>25.12.2025</strong>, and someone in Japan expects <strong>2025/12/25</strong>. Showing the wrong format causes confusion and mistakes.</p>
-<p>When you set the user's region with the <code>locale</code> attribute, or with <code>data-locale</code> on a parent element, a date input shows dates in the format that looks natural to them, with no extra setup. The input handles all the formatting.</p>
-
-<div class="exampleWrapper">
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/locale-single.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-</div>
-
-<auro-accordion alignRight>
-  <span slot="trigger">See code</span>
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/locale-single.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-</auro-accordion>
-
-## Functions
-
-### reset()
-
-<p>Resets the component to its initial state, clearing the value and validation state.</p>
-
-<div class="exampleWrapper">
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-</div>
-
-<auro-accordion alignRight>
-  <span slot="trigger">See code</span>
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-</auro-accordion>
-
-## Appearance
+## Property and attribute examples
 
 ### Active label
 
@@ -151,23 +32,6 @@
   <span slot="trigger">See code</span>
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/active-label.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-</auro-accordion>
-
-### CSS shadow parts
-
-<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
-
-<div class="exampleWrapper">
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-</div>
-
-<auro-accordion alignRight>
-  <span slot="trigger">See code</span>
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
 <!-- AURO-GENERATED-CONTENT:END -->
 
 </auro-accordion>
@@ -296,8 +160,6 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 
 </auro-accordion>
-
-## Behavior
 
 ### Autocomplete
 
@@ -864,28 +726,6 @@
 
 </auro-accordion>
 
-## Swapping values between inputs
-
-<p>This example uses a JavaScript function attached to an <code>auro-button</code> component's <code>click</code> event to swap the values of two <code>auro-input</code> elements, such as the departure and arrival airports in a flight search form.</p>
-
-<div class="exampleWrapper">
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/swap-value.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-</div>
-
-<auro-accordion alignRight>
-  <span slot="trigger">See code</span>
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/swap-value.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/swap-value.js) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-</auro-accordion>
-
-## Design
-
 ### Shape, size, and layout support
 
 #### Emphasized layout
@@ -932,3 +772,166 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 
 </auro-accordion>
+
+## Method examples
+
+### reset()
+
+<p>Resets the component to its initial state, clearing the value and validation state.</p>
+
+<div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
+## CSS shadow part examples
+
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
+
+<div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
+## Common usage patterns
+
+### Preset the value
+
+<p>Sometimes you need the component to show a value when it first renders.</p>
+<p>Use the <code>value</code> attribute to set an initial value. The input shows the preset value, with the label in the active position.</p>
+<p>To change the value at any time, set the <code>value</code> property with JavaScript. Setting the value to <code>undefined</code> returns the input to its empty state.</p>
+
+<div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/programmatic-value.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatic-value.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
+### Password input
+
+<p>When the input has <code>type="password"</code>, the entered text is hidden by default. In the <code>classic</code> layout, once the input has a value, a show/hide button appears inside it while the user hovers over or has focus in the input, so the user can show the password as plain text.</p>
+<ol>
+<li>Type a value into the password input. Each character is hidden as it's entered.</li>
+<li>Click or tap the visibility toggle to reveal the password as plain text</li>
+<li>Click or tap the toggle again to mask the password</li>
+</ol>
+<p>Password inputs show built-in help text when you don't supply your own.</p>
+
+<div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/password.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/password.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
+### Enter a formatted value
+
+<p>The component has several built-in types that format the value as the user types.</p>
+<ul>
+<li><strong><code>type="credit-card"</code></strong>: Formats the value as a card number, with spaces between groups of digits. Set the <code>icon</code> attribute to also show the card brand's icon.</li>
+<li><strong><code>type="tel"</code></strong>: Formats the value as a phone number. The default format is <code>+1 (000) 000-0000</code>. Set the <code>format</code> attribute to use a different format.</li>
+<li><strong><code>type="date"</code></strong>: Formats the value as a date. The default format comes from <code>locale</code>, such as <code>mm/dd/yyyy</code> for <code>en-US</code>. Set the <code>format</code> attribute to use any combination of <code>mm</code>, <code>dd</code>, and <code>yyyy</code> or <code>yy</code>.</li>
+</ul>
+<p class="note">
+<strong>Note:</strong> To set your own pattern, use the <code>format</code> attribute with <auro-hyperlink href="https://imask.js.org/">IMask</auro-hyperlink> definitions: <code>0</code> for a digit, <code>a</code> for a letter, and <code>*</code> for any character.
+</p>
+
+<div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/credit-card-icon.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/tel.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/month-day-year.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/credit-card-icon.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/tel.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/month-day-year.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
+#### Regional date format support
+
+<p>People around the world write dates differently. A traveler in the United States expects to see <strong>12/25/2025</strong>, while someone in Germany expects <strong>25.12.2025</strong>, and someone in Japan expects <strong>2025/12/25</strong>. Showing the wrong format causes confusion and mistakes.</p>
+<p>When you set the user's region with the <code>locale</code> attribute, or with <code>data-locale</code> on a parent element, a date input shows dates in the format that looks natural to them, with no extra setup. The input handles all the formatting.</p>
+
+<div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/locale-single.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/locale-single.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
+### Swapping values between inputs
+
+<p>This example uses a JavaScript function attached to an <code>auro-button</code> component's <code>click</code> event to swap the values of two <code>auro-input</code> elements, such as the departure and arrival airports in a flight search form.</p>
+
+<div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/swap-value.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/swap-value.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/swap-value.js) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
+## Restyle with CSS custom properties
+
+Restyle the component by changing the values of the following tokens.
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
+<!-- AURO-GENERATED-CONTENT:END -->
