@@ -4,6 +4,8 @@
 
 ## Basic
 
+<code>&lt;auro-radio&gt;</code> is an <auro-hyperlink href="https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements" target="_blank">HTML custom element</auro-hyperlink> that shows a small circle, which fills in when selected. Only one <code>&lt;auro-radio&gt;</code> in an <code>&lt;auro-radio-group&gt;</code> can be selected at a time.
+
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
   <!-- AURO-GENERATED-CONTENT:END -->
@@ -171,9 +173,7 @@
 
 ### Tokens
 
-<p>Restyle the component by overriding the following CSS custom properties (design tokens).</p>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
-<!-- AURO-GENERATED-CONTENT:END -->
+<p>Restyle the component by overriding its CSS custom properties (design tokens), as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
@@ -190,37 +190,7 @@
 
 ### CSS shadow parts
 
-<p>CSS shadow parts let you style elements inside a web component's shadow DOM using the <code>::part()</code> pseudo-element. <code>&lt;auro-radio-group&gt;</code> and <code>&lt;auro-radio&gt;</code> expose the following parts.</p>
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>radio-group</code></td>
-<td>The <code>&lt;fieldset&gt;</code> element in the <code>&lt;auro-radio-group&gt;</code> shadow DOM, with <code>role="radiogroup"</code>, that wraps the legend and the radio buttons.</td>
-</tr>
-<tr>
-<td><code>helpText</code></td>
-<td>The help text element below the <code>&lt;auro-radio-group&gt;</code>, which shows the help text or the error message.</td>
-</tr>
-<tr>
-<td><code>radio</code></td>
-<td>The container that wraps the radio button's input and label.</td>
-</tr>
-<tr>
-<td><code>radio-input</code></td>
-<td>The native <code>&lt;input type="radio"&gt;</code> element. It's visually hidden, so styles on this part don't change the visible circle.</td>
-</tr>
-<tr>
-<td><code>radio-label</code></td>
-<td>The <code>&lt;label&gt;</code> element that holds the label text and draws the visible circle.</td>
-</tr>
-</tbody>
-</table>
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->

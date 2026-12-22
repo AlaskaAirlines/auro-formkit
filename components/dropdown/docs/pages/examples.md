@@ -2,9 +2,7 @@
      examples are also shown, with more context, on the Overview, Getting started,
      Customize and Design pages. Add a new example here and to the page it belongs on. -->
 
-## User stories
-
-### Text trigger
+## Basic
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
@@ -18,6 +16,8 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 
 </auro-accordion>
+
+## User stories
 
 ### Icon trigger
 
@@ -131,9 +131,7 @@
 
 ### Tokens
 
-<p>Restyle the component by overriding the following CSS custom properties (design tokens).</p>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
-<!-- AURO-GENERATED-CONTENT:END -->
+<p>Restyle the component by overriding its CSS custom properties (design tokens), as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
@@ -150,37 +148,7 @@
 
 ### CSS shadow parts
 
-<p>The following CSS shadow parts are available for styling:</p>
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>chevron</code></td>
-<td>The container for the icon that shows whether the bib is open. Exists only when <code>chevron</code> is set.</td>
-</tr>
-<tr>
-<td><code>helpText</code></td>
-<td>The help text container. Not currently rendered, so styles set on it have no effect; style the content in the <code>helpText</code> slot instead.</td>
-</tr>
-<tr>
-<td><code>size</code></td>
-<td>A hidden sizing element whose <code>width</code>, <code>height</code>, <code>max-width</code>, and <code>max-height</code> are copied to the bib. Applies only when <code>matchWidth</code> is set.</td>
-</tr>
-<tr>
-<td><code>trigger</code></td>
-<td>The trigger content container. Not currently rendered, so styles set on it have no effect; use <code>wrapper</code> instead.</td>
-</tr>
-<tr>
-<td><code>wrapper</code></td>
-<td>The trigger wrapper element surrounding the trigger content and chevron.</td>
-</tr>
-</tbody>
-</table>
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->

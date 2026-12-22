@@ -5,6 +5,21 @@
 ## Basic
 
 <div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
+## Basic
+
+<div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic-standalone.html) -->
   <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -18,23 +33,6 @@
 </auro-accordion>
 
 ## User stories
-
-### Counter group
-
-<p>As a user, I want to select multiple related quantities, such as different passenger types, in a single grouped interface.</p>
-
-<div class="exampleWrapper">
-  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
-  <!-- AURO-GENERATED-CONTENT:END -->
-</div>
-
-<auro-accordion alignRight>
-  <span slot="trigger">See code</span>
-
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
-<!-- AURO-GENERATED-CONTENT:END -->
-
-</auro-accordion>
 
 ### Dropdown counter
 
@@ -153,9 +151,7 @@
 
 ### Tokens
 
-<p>Restyle the component by overriding the following CSS custom properties (design tokens).</p>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
-<!-- AURO-GENERATED-CONTENT:END -->
+<p>Restyle the component by overriding its CSS custom properties (design tokens), as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
@@ -172,53 +168,7 @@
 
 ### CSS shadow parts
 
-<p>The following CSS shadow parts are available for styling:</p>
-<p><strong>auro-counter-group</strong></p>
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>dropdown</code></td>
-<td>The dropdown element, rendered when <code>isDropdown</code> is set.</td>
-</tr>
-<tr>
-<td><code>helpText</code></td>
-<td>The paragraph that shows the help text, or the combined error message while a counter is invalid. Rendered only when <code>isDropdown</code> is set.</td>
-</tr>
-</tbody>
-</table>
-<p><strong>auro-counter</strong></p>
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>counterControl</code></td>
-<td>The spinbutton element that holds the minus button, the value, and the plus button.</td>
-</tr>
-<tr>
-<td><code>controlMinus</code></td>
-<td>The minus button, which lowers the value by 1.</td>
-</tr>
-<tr>
-<td><code>controlPlus</code></td>
-<td>The plus button, which raises the value by 1.</td>
-</tr>
-<tr>
-<td><code>helpText</code></td>
-<td>The paragraph that shows the help text, or the error message while the counter is invalid.</td>
-</tr>
-</tbody>
-</table>
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->

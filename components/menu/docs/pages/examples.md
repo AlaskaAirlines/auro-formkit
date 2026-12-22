@@ -2,6 +2,21 @@
      examples are also shown, with more context, on the Overview, Getting started,
      Customize and Design pages. Add a new example here and to the page it belongs on. -->
 
+## Basic
+
+<div class="exampleWrapper">
+  <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
+  <!-- AURO-GENERATED-CONTENT:END -->
+</div>
+
+<auro-accordion alignRight>
+  <span slot="trigger">See code</span>
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
+<!-- AURO-GENERATED-CONTENT:END -->
+
+</auro-accordion>
+
 ## Functions
 
 ### reset()
@@ -86,9 +101,7 @@
 
 ### Tokens
 
-<p>Restyle the component by overriding the following CSS custom properties (design tokens).</p>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/default/tokens.scss) -->
-<!-- AURO-GENERATED-CONTENT:END -->
+<p>Restyle the component by overriding its CSS custom properties (design tokens), as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->

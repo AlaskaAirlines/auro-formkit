@@ -2,42 +2,7 @@
      examples are also shown, with more context, on the Overview, Getting started,
      Customize and Design pages. Add a new example here and to the page it belongs on. -->
 
-## User stories
-
-### Select a date
-
-<ol>
-<li>
-Move focus to the datepicker input
-<p>
-The label moves from the placeholder position to the active position above the input area. The input is ready to accept a typed date value.
-</p>
-</li>
-<li>
-Click the input or press <kbd>Enter</kbd> / <kbd>Space</kbd> to open the calendar
-<p>
-The calendar opens to the month of <code>calendarFocusDate</code> or the selected date. With neither set, it opens to the month of <code>minDate</code> when that's set, and otherwise to the month of <code>centralDate</code>, which defaults to the current month. The active date is chosen in this order:
-</p>
-<ol>
-<li>The selected date, if it's within the <code>minDate</code> to <code>maxDate</code> range.</li>
-<li>Today's date, if it's in the month shown and enabled.</li>
-<li>The first enabled date in the months shown.</li>
-<li>The nearest enabled date after today, then before today.</li>
-</ol>
-</li>
-<li>
-Select a date by clicking a calendar cell or by typing a date directly into the input
-<p>
-When a valid date is selected, the <code>value</code> property is updated. The calendar remains open so additional dates can be reviewed. Close the calendar by pressing Escape or activating the Done button. If the user types a date, it must match the configured <code>format</code>, which comes from <code>locale</code> when it isn't set, such as <code>mm/dd/yyyy</code> for <code>en-US</code>.
-</p>
-</li>
-<li>
-Move focus away from the datepicker
-<p>
-Validation is triggered on blur by default. If the value doesn't meet the configured constraints, such as <code>required</code>, <code>minDate</code>, or <code>maxDate</code>, the component renders an error state with a help text message.
-</p>
-</li>
-</ol>
+## Basic
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
@@ -51,6 +16,8 @@ Validation is triggered on blur by default. If the value doesn't meet the config
 <!-- AURO-GENERATED-CONTENT:END -->
 
 </auro-accordion>
+
+## User stories
 
 ### Select a date range
 
@@ -218,28 +185,7 @@ Validation is triggered on blur by default. If the value doesn't meet the config
 
 ### CSS shadow parts
 
-<p>CSS shadow parts let you style elements inside a web component's shadow DOM using the <code>::part()</code> pseudo-element. The following parts are exposed by <code>&lt;auro-datepicker&gt;</code>.</p>
-<table class="auro_table">
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><code>dropdown</code></td><td>The dropdown that holds the trigger, the calendar, and the help text.</td></tr>
-<tr><td><code>trigger</code></td><td>The <code>&lt;div&gt;</code> in the dropdown's trigger that holds the calendar icon, the inputs, and the clear button or error icon.</td></tr>
-<tr><td><code>wrapper</code></td><td>The container inside <code>trigger</code> that lays out the calendar icon, the inputs, and the clear button or error icon.</td></tr>
-<tr><td><code>mainLabel</code></td><td>The label for the whole datepicker, rendered only when <code>layout="snowflake"</code>.</td></tr>
-<tr><td><code>inputSection</code></td><td>The container that holds the date inputs.</td></tr>
-<tr><td><code>accentIcon</code></td><td>The calendar icon shown before the inputs in the <code>snowflake</code> layout. The <code>classic</code> layout hides it and shows the start date input's own calendar icon instead.</td></tr>
-<tr><td><code>input</code></td><td>Each date input: one, or two when <code>range</code> is set.</td></tr>
-<tr><td><code>calendarWrapper</code></td><td>The container in the dropdown that holds the calendar.</td></tr>
-<tr><td><code>calendar</code></td><td>The calendar in the dropdown, with the month grids, the previous and next month buttons, and the Done button.</td></tr>
-<tr><td><code>helpTextSpan</code></td><td>The <code>&lt;div&gt;</code> that holds the help text or error message.</td></tr>
-<tr><td><code>helpText</code></td><td>The <code>&lt;p&gt;</code> inside <code>helpTextSpan</code> that holds the help text or error message.</td></tr>
-</tbody>
-</table>
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->

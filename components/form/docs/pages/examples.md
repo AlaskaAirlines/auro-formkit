@@ -2,7 +2,7 @@
      examples are also shown, with more context, on the Overview, Getting started,
      Customize and Design pages. Add a new example here and to the page it belongs on. -->
 
-## Basic form example
+## Basic
 
 <p>The smallest working form needs one named <code>auro-input</code>. Add an <code>auro-button</code> with <code>type="submit"</code> so users can submit it.</p>
 <p><code>auro-form</code> runs <code>submit()</code> when someone clicks a <code>button</code> or <code>auro-button</code> with <code>type="submit"</code> inside it.</p>

@@ -4,6 +4,19 @@
 
 ## Basic
 
+<p>The <code>&lt;auro-select&gt;</code> element lets people choose an option from a list in a form. It's built from <auro-hyperlink href="https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements">HTML custom elements</auro-hyperlink>: a trigger that shows the label and the current value, and an <code>&lt;auro-menu&gt;</code> of <code>&lt;auro-menuoption&gt;</code> elements that opens from the trigger. To preselect an option, set the select's <code>value</code> attribute.</p>
+<p>Use it to create a dropdown list for user input within a form.</p>
+<p>Key features:</p>
+<ul>
+<li>Preset values</li>
+<li>Mark as required when in a form</li>
+<li>Disable individual options or the entire component</li>
+<li>Enable multi-select</li>
+<li>Separate options into groups with dividers</li>
+<li>Group options into nested levels</li>
+<li>Browser autofill hints with <code>autocomplete</code></li>
+</ul>
+
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
   <!-- AURO-GENERATED-CONTENT:END -->
@@ -288,24 +301,7 @@
 
 ### CSS shadow parts
 
-<p>CSS shadow parts let you style elements inside a web component's shadow DOM using the <code>::part()</code> pseudo-element. <code>&lt;auro-select&gt;</code> exposes the following parts.</p>
-<table class="auro_table">
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><code>wrapper</code></td><td>The outermost element inside the select.</td></tr>
-<tr><td><code>dropdown</code></td><td>The inner dropdown element that holds the trigger and the bib.</td></tr>
-<tr><td><code>dropdownTrigger</code></td><td>The trigger that shows the label and selected value. Doesn't currently match any element, so styles set on it have no effect.</td></tr>
-<tr><td><code>dropdownChevron</code></td><td>The container for the arrow icon that shows whether the bib is open.</td></tr>
-<tr><td><code>dropdownSize</code></td><td>A hidden element whose <code>height</code>, <code>width</code>, <code>max-height</code>, and <code>max-width</code> are copied to the bib. Applies only when the bib matches the trigger's width: in the classic layout unless <code>flexMenuWidth</code> is set, and in other layouts when <code>matchWidth</code> is set.</td></tr>
-<tr><td><code>displayValue</code></td><td>The container for <code>displayValue</code> content in the trigger.</td></tr>
-<tr><td><code>helpText</code></td><td>The help text or error message shown below the select.</td></tr>
-</tbody>
-</table>
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
 
 <div class="exampleWrapper">
   <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
