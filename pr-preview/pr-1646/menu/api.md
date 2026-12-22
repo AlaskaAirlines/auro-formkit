@@ -14,9 +14,10 @@ A list of options that people choose from, used as the options list inside `auro
 - **Disabled menu**: Set `disabled` to turn off every option without changing each option's own `disabled` setting.
 
 **Example**
-<pre class="language-html"><code class="language-html">&lt;auro-menu&gt;
+<pre class="language-html"><code class="language-html">&lt;auro-menu value="price"&gt;
   &lt;auro-menuoption value="stops"&gt;Stops&lt;/auro-menuoption&gt;
   &lt;auro-menuoption value="price"&gt;Price&lt;/auro-menuoption&gt;
+  &lt;auro-menuoption value="duration"&gt;Duration&lt;/auro-menuoption&gt;
 &lt;/auro-menu&gt;</code></pre>
 
 ### Properties and attributes
