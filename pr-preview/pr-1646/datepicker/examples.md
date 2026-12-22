@@ -2,42 +2,8 @@
      examples are also shown, with more context, on the Overview, Getting started,
      Customize and Design pages. Add a new example here and to the page it belongs on. -->
 
-## User stories
+## Basic
 
-### Select a date
-
-<ol>
-<li>
-Move focus to the datepicker input
-<p>
-The label moves from the placeholder position to the active position above the input area. The input is ready to accept a typed date value.
-</p>
-</li>
-<li>
-Click the input or press <kbd>Enter</kbd> / <kbd>Space</kbd> to open the calendar
-<p>
-The calendar opens to the month of <code>calendarFocusDate</code> or the selected date. With neither set, it opens to the month of <code>minDate</code> when that's set, and otherwise to the month of <code>centralDate</code>, which defaults to the current month. The active date is chosen in this order:
-</p>
-<ol>
-<li>The selected date, if it's within the <code>minDate</code> to <code>maxDate</code> range.</li>
-<li>Today's date, if it's in the month shown and enabled.</li>
-<li>The first enabled date in the months shown.</li>
-<li>The nearest enabled date after today, then before today.</li>
-</ol>
-</li>
-<li>
-Select a date by clicking a calendar cell or by typing a date directly into the input
-<p>
-When a valid date is selected, the <code>value</code> property is updated. The calendar remains open so additional dates can be reviewed. Close the calendar by pressing Escape or activating the Done button. If the user types a date, it must match the configured <code>format</code>, which comes from <code>locale</code> when it isn't set, such as <code>mm/dd/yyyy</code> for <code>en-US</code>.
-</p>
-</li>
-<li>
-Move focus away from the datepicker
-<p>
-Validation is triggered on blur by default. If the value doesn't meet the configured constraints, such as <code>required</code>, <code>minDate</code>, or <code>maxDate</code>, the component renders an error state with a help text message.
-</p>
-</li>
-</ol>
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
 <!-- The below content is automatically added from ./../apiExamples/basic.html -->
@@ -63,307 +29,7 @@ Validation is triggered on blur by default. If the value doesn't meet the config
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-### Select a date range
-
-<p>When the <code>range</code> attribute is set, the datepicker renders two inputs: one for the start date and one for the end date.</p>
-<ol>
-<li>Select a start date: the start date is set, and the calendar stays open for the end date.</li>
-<li>Select an end date: the end date is set, and the date range is highlighted in the calendar.</li>
-</ol>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/range.html) -->
-<!-- The below content is automatically added from ./../apiExamples/range.html -->
-<auro-datepicker range>
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="bib.fullscreen.headline">Datepicker range headline</span>
-<span slot="fromLabel">Departure</span>
-<span slot="toLabel">Return</span>
-<span slot="bib.fullscreen.fromLabel">Departure</span>
-<span slot="bib.fullscreen.toLabel">Return</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/range.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/range.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-datepicker range&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Datepicker range headline&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="toLabel"&gt;Return&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Preset a value
-
-<p>Use the <code>value</code> attribute to set an initial date. For range datepickers, use both <code>value</code> and <code>valueEnd</code> to preset the full range.</p>
-<p>To change the dates at any time, set the <code>value</code> and <code>valueEnd</code> properties in JavaScript.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/preset-value.html) -->
-<!-- The below content is automatically added from ./../apiExamples/preset-value.html -->
-<auro-datepicker value="2026-06-15">
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="bib.fullscreen.headline">Preset date</span>
-<span slot="fromLabel">Departure</span>
-<span slot="bib.fullscreen.fromLabel">Departure</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/preset-value.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/preset-value.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-datepicker value="2026-06-15"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Preset date&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/preset-value-range.html) -->
-<!-- The below content is automatically added from ./../apiExamples/preset-value-range.html -->
-<auro-datepicker range value="2026-06-15" valueEnd="2026-06-22">
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="bib.fullscreen.headline">Preset range</span>
-<span slot="fromLabel">Departure</span>
-<span slot="toLabel">Return</span>
-<span slot="bib.fullscreen.fromLabel">Departure</span>
-<span slot="bib.fullscreen.toLabel">Return</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/preset-value-range.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/preset-value-range.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-datepicker range value="2026-06-15" valueEnd="2026-06-22"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Preset range&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="toLabel"&gt;Return&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Popover slot
-
-<p>Use the <code>popover_YYYY_MM_DD</code> slot to display additional information when the user hovers over a calendar cell or moves to it with the keyboard. This is useful for showing pricing, availability, or other contextual details for specific dates.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/popover-slot.html) -->
-<!-- The below content is automatically added from ./../apiExamples/popover-slot.html -->
-<auro-datepicker centralDate="2023-12-03" calendarStartDate="2023-12-01" calendarEndDate="2023-12-31" minDate="2023-12-02" maxDate="2023-12-09">
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="bib.fullscreen.headline">Popover slot example</span>
-<span slot="fromLabel">Choose a date</span>
-<span slot="bib.fullscreen.fromLabel">Choose a date</span>
-<span slot="popover_2023_12_03">Tickets for this day are sold out</span>
-<span slot="date_2023_12_03">$560</span>
-<span slot="popover_2023_12_04">34 seats available</span>
-<span slot="date_2023_12_04">$245</span>
-<span slot="popover_2023_12_05">18 seats available</span>
-<span slot="date_2023_12_05">$312</span>
-<span slot="popover_2023_12_06">Tickets for this day are sold out</span>
-<span slot="date_2023_12_06">$489</span>
-<span slot="popover_2023_12_07">52 seats available</span>
-<span slot="date_2023_12_07">$198</span>
-<span slot="popover_2023_12_08">7 seats available</span>
-<span slot="date_2023_12_08">$375</span>
-<span slot="popover_2023_12_09">41 seats available</span>
-<span slot="date_2023_12_09">$220</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/popover-slot.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/popover-slot.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-datepicker centralDate="2023-12-03" calendarStartDate="2023-12-01" calendarEndDate="2023-12-31" minDate="2023-12-02" maxDate="2023-12-09"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Popover slot example&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Choose a date&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
-  &lt;span slot="popover_2023_12_03"&gt;Tickets for this day are sold out&lt;/span&gt;
-  &lt;span slot="date_2023_12_03"&gt;$560&lt;/span&gt;
-  &lt;span slot="popover_2023_12_04"&gt;34 seats available&lt;/span&gt;
-  &lt;span slot="date_2023_12_04"&gt;$245&lt;/span&gt;
-  &lt;span slot="popover_2023_12_05"&gt;18 seats available&lt;/span&gt;
-  &lt;span slot="date_2023_12_05"&gt;$312&lt;/span&gt;
-  &lt;span slot="popover_2023_12_06"&gt;Tickets for this day are sold out&lt;/span&gt;
-  &lt;span slot="date_2023_12_06"&gt;$489&lt;/span&gt;
-  &lt;span slot="popover_2023_12_07"&gt;52 seats available&lt;/span&gt;
-  &lt;span slot="date_2023_12_07"&gt;$198&lt;/span&gt;
-  &lt;span slot="popover_2023_12_08"&gt;7 seats available&lt;/span&gt;
-  &lt;span slot="date_2023_12_08"&gt;$375&lt;/span&gt;
-  &lt;span slot="popover_2023_12_09"&gt;41 seats available&lt;/span&gt;
-  &lt;span slot="date_2023_12_09"&gt;$220&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Blackout dates with custom label
-
-<p>Use the <code>blackoutLabel</code> attribute to customize the screen reader announcement for blackout (disabled but in-range) dates. The default label is <code>unavailable</code>. This is useful when you want to provide more context about why a date can't be selected, such as <code>sold out</code>.</p>
-<p>When a user types a blackout date into the input, the datepicker validates the entry and displays a <code>customError</code> message. The default message is <code>Selected date is unavailable</code>. Use the <code>setCustomValidityCustomError</code> attribute to provide a custom error message, for example <code>setCustomValidityCustomError="That date is sold out"</code>.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/blackout-label.html) -->
-<!-- The below content is automatically added from ./../apiExamples/blackout-label.html -->
-<auro-datepicker id="blackoutLabelExample" range blackoutLabel="sold out">
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="bib.fullscreen.headline">Choose a date</span>
-<span slot="fromLabel">Choose a start date</span>
-<span slot="toLabel">Choose an end date</span>
-<span slot="bib.fullscreen.fromLabel">Choose a date</span>
-<span slot="bib.fullscreen.toLabel">Choose an end date</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/blackout-label.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/blackout-label.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-datepicker id="blackoutLabelExample" range blackoutLabel="sold out"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Choose a date&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Choose a start date&lt;/span&gt;
-  &lt;span slot="toLabel"&gt;Choose an end date&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.toLabel"&gt;Choose an end date&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Reference dates
-
-<p>Use the <code>referenceDates</code> attribute to highlight specific dates on the calendar. Reference dates are displayed with a distinct visual treatment to draw attention to dates of interest, such as the cheapest travel dates or dates with special availability.</p>
-<p class="note"><strong>Note:</strong> Add popover slot content for each reference date to explain why it's marked.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reference-dates.html) -->
-<!-- The below content is automatically added from ./../apiExamples/reference-dates.html -->
-<auro-datepicker referenceDates='["2025-10-05", "2025-10-15", "2025-10-20", "2025-10-22"]' minDate="2025-10-12" range>
-<span slot="toLabel">Choose an end date</span>
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="bib.fullscreen.headline">Datepicker headline</span>
-<span slot="fromLabel">Choose a date</span>
-<span slot="bib.fullscreen.fromLabel">Choose a date</span>
-<span slot="bib.fullscreen.toLabel">Choose an end date</span>
-<span slot="popover_2025_10_05">Explanation for why this is a reference date.</span>
-<span slot="popover_2025_10_15">Explanation for why this is a reference date.</span>
-<span slot="popover_2025_10_20">Explanation for why this is a reference date.</span>
-<span slot="popover_2025_10_22">Explanation for why this is a reference date.</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reference-dates.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reference-dates.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-datepicker referenceDates='["2025-10-05", "2025-10-15", "2025-10-20", "2025-10-22"]' minDate="2025-10-12" range&gt;
-  &lt;span slot="toLabel"&gt;Choose an end date&lt;/span&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Datepicker headline&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Choose a date&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.toLabel"&gt;Choose an end date&lt;/span&gt;
-  &lt;span slot="popover_2025_10_05"&gt;Explanation for why this is a reference date.&lt;/span&gt;
-  &lt;span slot="popover_2025_10_15"&gt;Explanation for why this is a reference date.&lt;/span&gt;
-  &lt;span slot="popover_2025_10_20"&gt;Explanation for why this is a reference date.&lt;/span&gt;
-  &lt;span slot="popover_2025_10_22"&gt;Explanation for why this is a reference date.&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Viewport size
-
-<p>The datepicker automatically adapts its presentation based on viewport size. On larger screens, the calendar opens in a floating popover anchored to the trigger. On smaller screens, the calendar opens in a fullscreen dialog.</p>
-<p>The breakpoint at which the fullscreen behavior activates is controlled by the <code>fullscreenBreakpoint</code> attribute. The default value is <code>sm</code>. Supported values are <code>xs</code>, <code>sm</code>, <code>md</code>, <code>lg</code>, <code>xl</code>, and <code>disabled</code>.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/fullscreen-breakpoint.html) -->
-<!-- The below content is automatically added from ./../apiExamples/fullscreen-breakpoint.html -->
-<auro-datepicker fullscreenBreakpoint="lg">
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="bib.fullscreen.headline">Datepicker headline</span>
-<span slot="fromLabel">Choose a date</span>
-<span slot="bib.fullscreen.fromLabel">Choose a date</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/fullscreen-breakpoint.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/fullscreen-breakpoint.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-datepicker fullscreenBreakpoint="lg"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Datepicker headline&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Choose a date&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Functions
-
-### reset()
-
-<p>Clears the chosen dates and the validation state.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
-<!-- The below content is automatically added from ./../apiExamples/reset-state.html -->
-<auro-button id="resetStateBtn">Reset</auro-button>
-<br />
-<auro-datepicker id="resetStateExample" range minDate="2025-06-30" calendarStartDate="2025-06-30" calendarFocusDate="2025-06-30" value="2025-02-14" valueEnd="2025-04-05" setCustomValidityRangeUnderflow="The date you entered is too early.">
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="bib.fullscreen.headline">Reset example</span>
-<span slot="fromLabel">Departure</span>
-<span slot="toLabel">Return</span>
-<span slot="bib.fullscreen.fromLabel">Departure</span>
-<span slot="bib.fullscreen.toLabel">Return</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-button id="resetStateBtn"&gt;Reset&lt;/auro-button&gt;
-&lt;br /&gt;
-&lt;auro-datepicker id="resetStateExample" range minDate="2025-06-30" calendarStartDate="2025-06-30" calendarFocusDate="2025-06-30" value="2025-02-14" valueEnd="2025-04-05" setCustomValidityRangeUnderflow="The date you entered is too early."&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Reset example&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="toLabel"&gt;Return&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.js -->
-
-<pre class="language-js"><code class="language-js">export function resetStateExample() {
-  const elem = document.querySelector('#resetStateExample');
-&#10;  document.querySelector('#resetStateBtn').addEventListener('click', () =&gt; {
-    elem.reset();
-  });
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Appearance
+## Property and attribute examples
 
 ### Dropdown placement
 
@@ -444,79 +110,6 @@ Validation is triggered on blur by default. If the value doesn't meet the config
     &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
   &lt;/auro-datepicker&gt;
 &lt;/div&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### CSS shadow parts
-
-<p>CSS shadow parts let you style elements inside a web component's shadow DOM using the <code>::part()</code> pseudo-element. The following parts are exposed by <code>&lt;auro-datepicker&gt;</code>.</p>
-<table class="auro_table">
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><code>dropdown</code></td><td>The dropdown that holds the trigger, the calendar, and the help text.</td></tr>
-<tr><td><code>trigger</code></td><td>The <code>&lt;div&gt;</code> in the dropdown's trigger that holds the calendar icon, the inputs, and the clear button or error icon.</td></tr>
-<tr><td><code>wrapper</code></td><td>The container inside <code>trigger</code> that lays out the calendar icon, the inputs, and the clear button or error icon.</td></tr>
-<tr><td><code>mainLabel</code></td><td>The label for the whole datepicker, rendered only when <code>layout="snowflake"</code>.</td></tr>
-<tr><td><code>inputSection</code></td><td>The container that holds the date inputs.</td></tr>
-<tr><td><code>accentIcon</code></td><td>The calendar icon shown before the inputs in the <code>snowflake</code> layout. The <code>classic</code> layout hides it and shows the start date input's own calendar icon instead.</td></tr>
-<tr><td><code>input</code></td><td>Each date input: one, or two when <code>range</code> is set.</td></tr>
-<tr><td><code>calendarWrapper</code></td><td>The container in the dropdown that holds the calendar.</td></tr>
-<tr><td><code>calendar</code></td><td>The calendar in the dropdown, with the month grids, the previous and next month buttons, and the Done button.</td></tr>
-<tr><td><code>helpTextSpan</code></td><td>The <code>&lt;div&gt;</code> that holds the help text or error message.</td></tr>
-<tr><td><code>helpText</code></td><td>The <code>&lt;p&gt;</code> inside <code>helpTextSpan</code> that holds the help text or error message.</td></tr>
-</tbody>
-</table>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
-<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
-<style>
-    auro-datepicker.css-parts-demo::part(trigger) {
-      border-color: orange;
-    }
-    auro-datepicker.css-parts-demo::part(helpText) {
-      color: green;
-    }
-    auro-datepicker.css-parts-demo::part(calendarWrapper) {
-      max-height: 400px;
-    }
-</style>
-<auro-datepicker class="css-parts-demo">
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="fromLabel">CSS parts example</span>
-<span slot="helpText">This datepicker has custom styles applied via CSS shadow parts.</span>
-<span slot="bib.fullscreen.headline">Select date</span>
-<span slot="bib.fullscreen.fromLabel">Choose a date</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
-  auro-datepicker.css-parts-demo::part(trigger) {
-    border-color: orange;
-  }
-  auro-datepicker.css-parts-demo::part(helpText) {
-    color: green;
-  }
-  auro-datepicker.css-parts-demo::part(calendarWrapper) {
-    max-height: 400px;
-  }
-&lt;/style&gt;
-&lt;auro-datepicker class="css-parts-demo"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;CSS parts example&lt;/span&gt;
-  &lt;span slot="helpText"&gt;This datepicker has custom styles applied via CSS shadow parts.&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Select date&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
@@ -878,112 +471,6 @@ Validation is triggered on blur by default. If the value doesn't meet the config
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-### Tokens
-
-#### Example
-
-<p>The following example overrides a selection of datepicker, dropdown, input, and calendar tokens.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
-<!-- The below content is automatically added from ./../apiExamples/custom-tokens.html -->
-<style>
-    auro-datepicker.token-demo {
-      /* Datepicker tokens */
-      --ds-auro-datepicker-range-input-divider-color: mediumpurple;
-      --ds-auro-datepicker-label-text-color: darkslateblue;
-      --ds-auro-datepicker-outline-color: transparent;
-      /* Dropdown tokens */
-      --ds-auro-dropdown-trigger-border-color: mediumpurple;
-      --ds-auro-dropdown-trigger-background-color: lavender;
-      --ds-auro-dropdown-trigger-hover-background-color: lavender;
-      --ds-auro-dropdown-trigger-container-color: lavender;
-      --ds-auro-dropdown-trigger-text-color: darkslateblue;
-      --ds-auro-dropdown-trigger-outline-color: transparent;
-      --ds-auro-dropdownbib-boxshadow-color: rgba(100, 100, 200, 0.3);
-      --ds-auro-dropdownbib-background-color: ghostwhite;
-      --ds-auro-dropdownbib-container-color: ghostwhite;
-      --ds-auro-dropdownbib-text-color: darkslateblue;
-      /* Input tokens */
-      --ds-auro-input-border-color: mediumpurple;
-      --ds-auro-input-container-color: lavender;
-      --ds-auro-input-caret-color: mediumpurple;
-      --ds-auro-input-label-text-color: darkslateblue;
-      --ds-auro-input-placeholder-text-color: slategray;
-      --ds-auro-input-text-color: darkslateblue;
-      /* Calendar tokens */
-      --ds-auro-calendar-nav-btn-chevron-color: mediumpurple;
-      --ds-auro-calendar-month-header-color: darkslateblue;
-      --ds-auro-calendar-month-container-color: ghostwhite;
-      --ds-auro-calendar-month-divider-color: mediumpurple;
-      --ds-auro-calendar-cell-text-color: darkslateblue;
-      --ds-auro-calendar-cell-in-range-color: lavender;
-      --ds-auro-calendar-cell-border-color: transparent;
-      --ds-auro-calendar-cell-container-color: transparent;
-    }
-</style>
-<auro-datepicker class="token-demo" range>
-<span slot="ariaLabel.bib.close">Close calendar</span>
-<span slot="fromLabel">Departure</span>
-<span slot="toLabel">Return</span>
-<span slot="bib.fullscreen.headline">Select dates</span>
-<span slot="bib.fullscreen.fromLabel">Departure</span>
-<span slot="bib.fullscreen.toLabel">Return</span>
-</auro-datepicker>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/custom-tokens.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/custom-tokens.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
-  auro-datepicker.token-demo {
-    /* Datepicker tokens */
-    --ds-auro-datepicker-range-input-divider-color: mediumpurple;
-    --ds-auro-datepicker-label-text-color: darkslateblue;
-    --ds-auro-datepicker-outline-color: transparent;
-    /* Dropdown tokens */
-    --ds-auro-dropdown-trigger-border-color: mediumpurple;
-    --ds-auro-dropdown-trigger-background-color: lavender;
-    --ds-auro-dropdown-trigger-hover-background-color: lavender;
-    --ds-auro-dropdown-trigger-container-color: lavender;
-    --ds-auro-dropdown-trigger-text-color: darkslateblue;
-    --ds-auro-dropdown-trigger-outline-color: transparent;
-    --ds-auro-dropdownbib-boxshadow-color: rgba(100, 100, 200, 0.3);
-    --ds-auro-dropdownbib-background-color: ghostwhite;
-    --ds-auro-dropdownbib-container-color: ghostwhite;
-    --ds-auro-dropdownbib-text-color: darkslateblue;
-    /* Input tokens */
-    --ds-auro-input-border-color: mediumpurple;
-    --ds-auro-input-container-color: lavender;
-    --ds-auro-input-caret-color: mediumpurple;
-    --ds-auro-input-label-text-color: darkslateblue;
-    --ds-auro-input-placeholder-text-color: slategray;
-    --ds-auro-input-text-color: darkslateblue;
-    /* Calendar tokens */
-    --ds-auro-calendar-nav-btn-chevron-color: mediumpurple;
-    --ds-auro-calendar-month-header-color: darkslateblue;
-    --ds-auro-calendar-month-container-color: ghostwhite;
-    --ds-auro-calendar-month-divider-color: mediumpurple;
-    --ds-auro-calendar-cell-text-color: darkslateblue;
-    --ds-auro-calendar-cell-in-range-color: lavender;
-    --ds-auro-calendar-cell-border-color: transparent;
-    --ds-auro-calendar-cell-container-color: transparent;
-  }
-&lt;/style&gt;
-&lt;auro-datepicker class="token-demo" range&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
-  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="toLabel"&gt;Return&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Select dates&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
-&lt;/auro-datepicker&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Behavior
-
 ### Calendar focus date
 
 <p>Use the <code>calendarFocusDate</code> attribute to control which month the calendar first renders. When set alongside <code>value</code> and <code>valueEnd</code>, <code>calendarFocusDate</code> takes precedence for the visible month.</p>
@@ -1260,8 +747,6 @@ Validation is triggered on blur by default. If the value doesn't meet the config
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## Design
-
 ### Shape, size, and layout support
 
 #### Snowflake layout
@@ -1291,6 +776,519 @@ Validation is triggered on blur by default. If the value doesn't meet the config
   &lt;span slot="bib.fullscreen.headline"&gt;Datepicker headline&lt;/span&gt;
   &lt;span slot="fromLabel"&gt;Choose a date&lt;/span&gt;
   &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Method examples
+
+### reset()
+
+<p>Clears the chosen dates and the validation state.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
+<!-- The below content is automatically added from ./../apiExamples/reset-state.html -->
+<auro-button id="resetStateBtn">Reset</auro-button>
+<br />
+<auro-datepicker id="resetStateExample" range minDate="2025-06-30" calendarStartDate="2025-06-30" calendarFocusDate="2025-06-30" value="2025-02-14" valueEnd="2025-04-05" setCustomValidityRangeUnderflow="The date you entered is too early.">
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="bib.fullscreen.headline">Reset example</span>
+<span slot="fromLabel">Departure</span>
+<span slot="toLabel">Return</span>
+<span slot="bib.fullscreen.fromLabel">Departure</span>
+<span slot="bib.fullscreen.toLabel">Return</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-button id="resetStateBtn"&gt;Reset&lt;/auro-button&gt;
+&lt;br /&gt;
+&lt;auro-datepicker id="resetStateExample" range minDate="2025-06-30" calendarStartDate="2025-06-30" calendarFocusDate="2025-06-30" value="2025-02-14" valueEnd="2025-04-05" setCustomValidityRangeUnderflow="The date you entered is too early."&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Reset example&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="toLabel"&gt;Return&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.js -->
+
+<pre class="language-js"><code class="language-js">export function resetStateExample() {
+  const elem = document.querySelector('#resetStateExample');
+&#10;  document.querySelector('#resetStateBtn').addEventListener('click', () =&gt; {
+    elem.reset();
+  });
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## CSS shadow part examples
+
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
+<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
+<style>
+    auro-datepicker.css-parts-demo::part(trigger) {
+      border-color: orange;
+    }
+    auro-datepicker.css-parts-demo::part(helpText) {
+      color: green;
+    }
+    auro-datepicker.css-parts-demo::part(calendarWrapper) {
+      max-height: 400px;
+    }
+</style>
+<auro-datepicker class="css-parts-demo">
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="fromLabel">CSS parts example</span>
+<span slot="helpText">This datepicker has custom styles applied via CSS shadow parts.</span>
+<span slot="bib.fullscreen.headline">Select date</span>
+<span slot="bib.fullscreen.fromLabel">Choose a date</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
+
+<pre class="language-html"><code class="language-html">&lt;style&gt;
+  auro-datepicker.css-parts-demo::part(trigger) {
+    border-color: orange;
+  }
+  auro-datepicker.css-parts-demo::part(helpText) {
+    color: green;
+  }
+  auro-datepicker.css-parts-demo::part(calendarWrapper) {
+    max-height: 400px;
+  }
+&lt;/style&gt;
+&lt;auro-datepicker class="css-parts-demo"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;CSS parts example&lt;/span&gt;
+  &lt;span slot="helpText"&gt;This datepicker has custom styles applied via CSS shadow parts.&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Select date&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Common usage patterns
+
+### Select a date range
+
+<p>When the <code>range</code> attribute is set, the datepicker renders two inputs: one for the start date and one for the end date.</p>
+<ol>
+<li>Select a start date: the start date is set, and the calendar stays open for the end date.</li>
+<li>Select an end date: the end date is set, and the date range is highlighted in the calendar.</li>
+</ol>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/range.html) -->
+<!-- The below content is automatically added from ./../apiExamples/range.html -->
+<auro-datepicker range>
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="bib.fullscreen.headline">Datepicker range headline</span>
+<span slot="fromLabel">Departure</span>
+<span slot="toLabel">Return</span>
+<span slot="bib.fullscreen.fromLabel">Departure</span>
+<span slot="bib.fullscreen.toLabel">Return</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/range.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/range.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-datepicker range&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Datepicker range headline&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="toLabel"&gt;Return&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Preset a value
+
+<p>Use the <code>value</code> attribute to set an initial date. For range datepickers, use both <code>value</code> and <code>valueEnd</code> to preset the full range.</p>
+<p>To change the dates at any time, set the <code>value</code> and <code>valueEnd</code> properties in JavaScript.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/preset-value.html) -->
+<!-- The below content is automatically added from ./../apiExamples/preset-value.html -->
+<auro-datepicker value="2026-06-15">
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="bib.fullscreen.headline">Preset date</span>
+<span slot="fromLabel">Departure</span>
+<span slot="bib.fullscreen.fromLabel">Departure</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/preset-value.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/preset-value.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-datepicker value="2026-06-15"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Preset date&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/preset-value-range.html) -->
+<!-- The below content is automatically added from ./../apiExamples/preset-value-range.html -->
+<auro-datepicker range value="2026-06-15" valueEnd="2026-06-22">
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="bib.fullscreen.headline">Preset range</span>
+<span slot="fromLabel">Departure</span>
+<span slot="toLabel">Return</span>
+<span slot="bib.fullscreen.fromLabel">Departure</span>
+<span slot="bib.fullscreen.toLabel">Return</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/preset-value-range.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/preset-value-range.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-datepicker range value="2026-06-15" valueEnd="2026-06-22"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Preset range&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="toLabel"&gt;Return&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Popover slot
+
+<p>Use the <code>popover_YYYY_MM_DD</code> slot to display additional information when the user hovers over a calendar cell or moves to it with the keyboard. This is useful for showing pricing, availability, or other contextual details for specific dates.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/popover-slot.html) -->
+<!-- The below content is automatically added from ./../apiExamples/popover-slot.html -->
+<auro-datepicker centralDate="2023-12-03" calendarStartDate="2023-12-01" calendarEndDate="2023-12-31" minDate="2023-12-02" maxDate="2023-12-09">
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="bib.fullscreen.headline">Popover slot example</span>
+<span slot="fromLabel">Choose a date</span>
+<span slot="bib.fullscreen.fromLabel">Choose a date</span>
+<span slot="popover_2023_12_03">Tickets for this day are sold out</span>
+<span slot="date_2023_12_03">$560</span>
+<span slot="popover_2023_12_04">34 seats available</span>
+<span slot="date_2023_12_04">$245</span>
+<span slot="popover_2023_12_05">18 seats available</span>
+<span slot="date_2023_12_05">$312</span>
+<span slot="popover_2023_12_06">Tickets for this day are sold out</span>
+<span slot="date_2023_12_06">$489</span>
+<span slot="popover_2023_12_07">52 seats available</span>
+<span slot="date_2023_12_07">$198</span>
+<span slot="popover_2023_12_08">7 seats available</span>
+<span slot="date_2023_12_08">$375</span>
+<span slot="popover_2023_12_09">41 seats available</span>
+<span slot="date_2023_12_09">$220</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/popover-slot.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/popover-slot.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-datepicker centralDate="2023-12-03" calendarStartDate="2023-12-01" calendarEndDate="2023-12-31" minDate="2023-12-02" maxDate="2023-12-09"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Popover slot example&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Choose a date&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
+  &lt;span slot="popover_2023_12_03"&gt;Tickets for this day are sold out&lt;/span&gt;
+  &lt;span slot="date_2023_12_03"&gt;$560&lt;/span&gt;
+  &lt;span slot="popover_2023_12_04"&gt;34 seats available&lt;/span&gt;
+  &lt;span slot="date_2023_12_04"&gt;$245&lt;/span&gt;
+  &lt;span slot="popover_2023_12_05"&gt;18 seats available&lt;/span&gt;
+  &lt;span slot="date_2023_12_05"&gt;$312&lt;/span&gt;
+  &lt;span slot="popover_2023_12_06"&gt;Tickets for this day are sold out&lt;/span&gt;
+  &lt;span slot="date_2023_12_06"&gt;$489&lt;/span&gt;
+  &lt;span slot="popover_2023_12_07"&gt;52 seats available&lt;/span&gt;
+  &lt;span slot="date_2023_12_07"&gt;$198&lt;/span&gt;
+  &lt;span slot="popover_2023_12_08"&gt;7 seats available&lt;/span&gt;
+  &lt;span slot="date_2023_12_08"&gt;$375&lt;/span&gt;
+  &lt;span slot="popover_2023_12_09"&gt;41 seats available&lt;/span&gt;
+  &lt;span slot="date_2023_12_09"&gt;$220&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Blackout dates with custom label
+
+<p>Use the <code>blackoutLabel</code> attribute to customize the screen reader announcement for blackout (disabled but in-range) dates. The default label is <code>unavailable</code>. This is useful when you want to provide more context about why a date can't be selected, such as <code>sold out</code>.</p>
+<p>When a user types a blackout date into the input, the datepicker validates the entry and displays a <code>customError</code> message. The default message is <code>Selected date is unavailable</code>. Use the <code>setCustomValidityCustomError</code> attribute to provide a custom error message, for example <code>setCustomValidityCustomError="That date is sold out"</code>.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/blackout-label.html) -->
+<!-- The below content is automatically added from ./../apiExamples/blackout-label.html -->
+<auro-datepicker id="blackoutLabelExample" range blackoutLabel="sold out">
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="bib.fullscreen.headline">Choose a date</span>
+<span slot="fromLabel">Choose a start date</span>
+<span slot="toLabel">Choose an end date</span>
+<span slot="bib.fullscreen.fromLabel">Choose a date</span>
+<span slot="bib.fullscreen.toLabel">Choose an end date</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/blackout-label.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/blackout-label.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-datepicker id="blackoutLabelExample" range blackoutLabel="sold out"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Choose a date&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Choose a start date&lt;/span&gt;
+  &lt;span slot="toLabel"&gt;Choose an end date&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.toLabel"&gt;Choose an end date&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Reference dates
+
+<p>Use the <code>referenceDates</code> attribute to highlight specific dates on the calendar. Reference dates are displayed with a distinct visual treatment to draw attention to dates of interest, such as the cheapest travel dates or dates with special availability.</p>
+<p class="note"><strong>Note:</strong> Add popover slot content for each reference date to explain why it's marked.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reference-dates.html) -->
+<!-- The below content is automatically added from ./../apiExamples/reference-dates.html -->
+<auro-datepicker referenceDates='["2025-10-05", "2025-10-15", "2025-10-20", "2025-10-22"]' minDate="2025-10-12" range>
+<span slot="toLabel">Choose an end date</span>
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="bib.fullscreen.headline">Datepicker headline</span>
+<span slot="fromLabel">Choose a date</span>
+<span slot="bib.fullscreen.fromLabel">Choose a date</span>
+<span slot="bib.fullscreen.toLabel">Choose an end date</span>
+<span slot="popover_2025_10_05">Explanation for why this is a reference date.</span>
+<span slot="popover_2025_10_15">Explanation for why this is a reference date.</span>
+<span slot="popover_2025_10_20">Explanation for why this is a reference date.</span>
+<span slot="popover_2025_10_22">Explanation for why this is a reference date.</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reference-dates.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reference-dates.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-datepicker referenceDates='["2025-10-05", "2025-10-15", "2025-10-20", "2025-10-22"]' minDate="2025-10-12" range&gt;
+  &lt;span slot="toLabel"&gt;Choose an end date&lt;/span&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Datepicker headline&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Choose a date&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.toLabel"&gt;Choose an end date&lt;/span&gt;
+  &lt;span slot="popover_2025_10_05"&gt;Explanation for why this is a reference date.&lt;/span&gt;
+  &lt;span slot="popover_2025_10_15"&gt;Explanation for why this is a reference date.&lt;/span&gt;
+  &lt;span slot="popover_2025_10_20"&gt;Explanation for why this is a reference date.&lt;/span&gt;
+  &lt;span slot="popover_2025_10_22"&gt;Explanation for why this is a reference date.&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Viewport size
+
+<p>The datepicker automatically adapts its presentation based on viewport size. On larger screens, the calendar opens in a floating popover anchored to the trigger. On smaller screens, the calendar opens in a fullscreen dialog.</p>
+<p>The breakpoint at which the fullscreen behavior activates is controlled by the <code>fullscreenBreakpoint</code> attribute. The default value is <code>sm</code>. Supported values are <code>xs</code>, <code>sm</code>, <code>md</code>, <code>lg</code>, <code>xl</code>, and <code>disabled</code>.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/fullscreen-breakpoint.html) -->
+<!-- The below content is automatically added from ./../apiExamples/fullscreen-breakpoint.html -->
+<auro-datepicker fullscreenBreakpoint="lg">
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="bib.fullscreen.headline">Datepicker headline</span>
+<span slot="fromLabel">Choose a date</span>
+<span slot="bib.fullscreen.fromLabel">Choose a date</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/fullscreen-breakpoint.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/fullscreen-breakpoint.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-datepicker fullscreenBreakpoint="lg"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Datepicker headline&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Choose a date&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Choose a date&lt;/span&gt;
+&lt;/auro-datepicker&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Restyle with CSS custom properties
+
+Restyle the component by changing the values of the following tokens.
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../../datepicker/src/styles/tokens.scss) -->
+<!-- The below code snippet is automatically added from ./../../datepicker/src/styles/tokens.scss -->
+
+<pre class="language-scss"><code class="language-scss">/* stylelint-disable color-function-notation */
+&#10;@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
+&#10;:host(:not([ondark])),
+:host(:not([appearance="inverse"])) {
+  // datepicker
+  --ds-auro-datepicker-range-input-divider-color: var(--ds-basic-color-border-bold, #{v.$ds-basic-color-border-bold});
+  --ds-auro-datepicker-error-icon-color: var(--ds-basic-color-status-error, #{v.$ds-basic-color-status-error});
+  --ds-auro-datepicker-label-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-datepicker-outline-color: transparent;
+&#10;  // calendar
+  --ds-auro-calendar-mobile-header-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-calendar-mobile-header-divider-color: var(--ds-basic-color-border-divider, #{v.$ds-basic-color-border-divider});
+  --ds-auro-calendar-mobile-header-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-calendar-nav-btn-border-color: transparent;
+  --ds-auro-calendar-nav-btn-chevron-color: var(--ds-basic-color-brand-primary, #{v.$ds-basic-color-brand-primary});
+  --ds-auro-calendar-nav-btn-container-color: transparent;
+  --ds-auro-calendar-month-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-calendar-month-divider-color: var(--ds-basic-color-border-divider, #{v.$ds-basic-color-border-divider});
+  --ds-auro-calendar-month-header-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-calendar-cell-border-color: transparent;
+  --ds-auro-calendar-cell-container-color: transparent;
+  --ds-auro-calendar-cell-in-range-color: var(--ds-advanced-color-shared-background-muted, #{v.$ds-advanced-color-shared-background-muted});
+  --ds-auro-calendar-cell-price-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-calendar-cell-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+}
+&#10;:host([ondark]),
+:host([appearance="inverse"]) {
+  // datepicker
+  --ds-auro-datepicker-range-input-divider-color: var(--ds-basic-color-texticon-inverse-muted, #{v.$ds-basic-color-texticon-inverse-muted});
+  --ds-auro-datepicker-error-icon-color: var(--ds-advanced-color-state-error-inverse, #{v.$ds-advanced-color-state-error-inverse});
+  --ds-auro-datepicker-label-text-color: var(--ds-basic-color-texticon-inverse-muted, #{v.$ds-basic-color-texticon-inverse-muted});
+  --ds-auro-datepicker-outline-color: transparent;
+&#10;  // calendar
+  --ds-auro-calendar-mobile-header-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-calendar-mobile-header-divider-color: var(--ds-basic-color-border-divider, #{v.$ds-basic-color-border-divider});
+  --ds-auro-calendar-mobile-header-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-calendar-nav-btn-border-color: transparent;
+  --ds-auro-calendar-nav-btn-chevron-color: var(--ds-basic-color-brand-primary, #{v.$ds-basic-color-brand-primary});
+  --ds-auro-calendar-nav-btn-container-color: transparent;
+  --ds-auro-calendar-month-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-calendar-month-divider-color: var(--ds-basic-color-border-divider, #{v.$ds-basic-color-border-divider});
+  --ds-auro-calendar-month-header-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-calendar-cell-border-color: transparent;
+  --ds-auro-calendar-cell-container-color: transparent;
+  --ds-auro-calendar-cell-in-range-color: var(--ds-advanced-color-shared-background-muted, #{v.$ds-advanced-color-shared-background-muted});
+  --ds-auro-calendar-cell-price-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-calendar-cell-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+
+#### Example
+
+<p>The following example overrides a selection of datepicker, dropdown, input, and calendar tokens.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
+<!-- The below content is automatically added from ./../apiExamples/custom-tokens.html -->
+<style>
+    auro-datepicker.token-demo {
+      /* Datepicker tokens */
+      --ds-auro-datepicker-range-input-divider-color: mediumpurple;
+      --ds-auro-datepicker-label-text-color: darkslateblue;
+      --ds-auro-datepicker-outline-color: transparent;
+      /* Dropdown tokens */
+      --ds-auro-dropdown-trigger-border-color: mediumpurple;
+      --ds-auro-dropdown-trigger-background-color: lavender;
+      --ds-auro-dropdown-trigger-hover-background-color: lavender;
+      --ds-auro-dropdown-trigger-container-color: lavender;
+      --ds-auro-dropdown-trigger-text-color: darkslateblue;
+      --ds-auro-dropdown-trigger-outline-color: transparent;
+      --ds-auro-dropdownbib-boxshadow-color: rgba(100, 100, 200, 0.3);
+      --ds-auro-dropdownbib-background-color: ghostwhite;
+      --ds-auro-dropdownbib-container-color: ghostwhite;
+      --ds-auro-dropdownbib-text-color: darkslateblue;
+      /* Input tokens */
+      --ds-auro-input-border-color: mediumpurple;
+      --ds-auro-input-container-color: lavender;
+      --ds-auro-input-caret-color: mediumpurple;
+      --ds-auro-input-label-text-color: darkslateblue;
+      --ds-auro-input-placeholder-text-color: slategray;
+      --ds-auro-input-text-color: darkslateblue;
+      /* Calendar tokens */
+      --ds-auro-calendar-nav-btn-chevron-color: mediumpurple;
+      --ds-auro-calendar-month-header-color: darkslateblue;
+      --ds-auro-calendar-month-container-color: ghostwhite;
+      --ds-auro-calendar-month-divider-color: mediumpurple;
+      --ds-auro-calendar-cell-text-color: darkslateblue;
+      --ds-auro-calendar-cell-in-range-color: lavender;
+      --ds-auro-calendar-cell-border-color: transparent;
+      --ds-auro-calendar-cell-container-color: transparent;
+    }
+</style>
+<auro-datepicker class="token-demo" range>
+<span slot="ariaLabel.bib.close">Close calendar</span>
+<span slot="fromLabel">Departure</span>
+<span slot="toLabel">Return</span>
+<span slot="bib.fullscreen.headline">Select dates</span>
+<span slot="bib.fullscreen.fromLabel">Departure</span>
+<span slot="bib.fullscreen.toLabel">Return</span>
+</auro-datepicker>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/custom-tokens.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/custom-tokens.html -->
+
+<pre class="language-html"><code class="language-html">&lt;style&gt;
+  auro-datepicker.token-demo {
+    /* Datepicker tokens */
+    --ds-auro-datepicker-range-input-divider-color: mediumpurple;
+    --ds-auro-datepicker-label-text-color: darkslateblue;
+    --ds-auro-datepicker-outline-color: transparent;
+    /* Dropdown tokens */
+    --ds-auro-dropdown-trigger-border-color: mediumpurple;
+    --ds-auro-dropdown-trigger-background-color: lavender;
+    --ds-auro-dropdown-trigger-hover-background-color: lavender;
+    --ds-auro-dropdown-trigger-container-color: lavender;
+    --ds-auro-dropdown-trigger-text-color: darkslateblue;
+    --ds-auro-dropdown-trigger-outline-color: transparent;
+    --ds-auro-dropdownbib-boxshadow-color: rgba(100, 100, 200, 0.3);
+    --ds-auro-dropdownbib-background-color: ghostwhite;
+    --ds-auro-dropdownbib-container-color: ghostwhite;
+    --ds-auro-dropdownbib-text-color: darkslateblue;
+    /* Input tokens */
+    --ds-auro-input-border-color: mediumpurple;
+    --ds-auro-input-container-color: lavender;
+    --ds-auro-input-caret-color: mediumpurple;
+    --ds-auro-input-label-text-color: darkslateblue;
+    --ds-auro-input-placeholder-text-color: slategray;
+    --ds-auro-input-text-color: darkslateblue;
+    /* Calendar tokens */
+    --ds-auro-calendar-nav-btn-chevron-color: mediumpurple;
+    --ds-auro-calendar-month-header-color: darkslateblue;
+    --ds-auro-calendar-month-container-color: ghostwhite;
+    --ds-auro-calendar-month-divider-color: mediumpurple;
+    --ds-auro-calendar-cell-text-color: darkslateblue;
+    --ds-auro-calendar-cell-in-range-color: lavender;
+    --ds-auro-calendar-cell-border-color: transparent;
+    --ds-auro-calendar-cell-container-color: transparent;
+  }
+&lt;/style&gt;
+&lt;auro-datepicker class="token-demo" range&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close calendar&lt;/span&gt;
+  &lt;span slot="fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="toLabel"&gt;Return&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Select dates&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.fromLabel"&gt;Departure&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.toLabel"&gt;Return&lt;/span&gt;
 &lt;/auro-datepicker&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>

@@ -4,6 +4,18 @@
 
 ## Basic
 
+<p>The <code>&lt;auro-select&gt;</code> element lets people choose an option from a list in a form. It's built from <auro-hyperlink href="https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements">HTML custom elements</auro-hyperlink>: a trigger that shows the label and the current value, and an <code>&lt;auro-menu&gt;</code> of <code>&lt;auro-menuoption&gt;</code> elements that opens from the trigger. To preselect an option, set the select's <code>value</code> attribute.</p>
+<p>Use it to create a dropdown list for user input within a form.</p>
+<p>Key features:</p>
+<ul>
+<li>Preset values</li>
+<li>Mark as required when in a form</li>
+<li>Disable individual options or the entire component</li>
+<li>Enable multi-select</li>
+<li>Separate options into groups with dividers</li>
+<li>Group options into nested levels</li>
+<li>Browser autofill hints with <code>autocomplete</code></li>
+</ul>
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
 <!-- The below content is automatically added from ./../apiExamples/basic.html -->
@@ -43,101 +55,7 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## User stories
-
-### Multi-select
-
-<p>Set <code>multiSelect</code> to let people select more than one option. Only one option can be <code>active</code> at a time, but people can make several options <code>selected</code> with a click, tap, or key press on each. Selecting an already selected option again deselects it.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/multi-select.html) -->
-<!-- The below content is automatically added from ./../apiExamples/multi-select.html -->
-<auro-select multiselect placeholder="Select one or more options">
-<span slot="ariaLabel.bib.close">Close popup</span>
-<span slot="bib.fullscreen.headline">Bib headline</span>
-<span slot="label">Multi-select example</span>
-<auro-menu>
-<auro-menuoption value="1">Option 1</auro-menuoption>
-<auro-menuoption value="2">Option 2</auro-menuoption>
-<auro-menuoption value="3">Option 3</auro-menuoption>
-</auro-menu>
-</auro-select>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/multi-select.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/multi-select.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-select multiselect placeholder="Select one or more options"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Bib headline&lt;/span&gt;
-  &lt;span slot="label"&gt;Multi-select example&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="1"&gt;Option 1&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="2"&gt;Option 2&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="3"&gt;Option 3&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-select&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Functions
-
-### reset()
-
-<p>Clears the selection and the validation state, and marks the component as not yet touched.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
-<!-- The below content is automatically added from ./../apiExamples/reset-state.html -->
-<auro-button id="resetStateBtn">Reset</auro-button>
-<br /><br />
-<auro-select id="resetStateExample" value="price">
-<span slot="ariaLabel.bib.close">Close popup</span>
-<span slot="bib.fullscreen.headline">Sort by</span>
-<span slot="label">Sort by</span>
-<auro-menu>
-<auro-menuoption value="stops">Stops</auro-menuoption>
-<auro-menuoption value="price">Price</auro-menuoption>
-<auro-menuoption value="duration">Duration</auro-menuoption>
-<auro-menuoption value="departure">Departure</auro-menuoption>
-<auro-menuoption value="arrival">Arrival</auro-menuoption>
-</auro-menu>
-</auro-select>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-button id="resetStateBtn"&gt;Reset&lt;/auro-button&gt;
-&lt;br /&gt;&lt;br /&gt;
-&#10;&lt;auro-select id="resetStateExample" value="price"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Sort by&lt;/span&gt;
-  &lt;span slot="label"&gt;Sort by&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="stops"&gt;Stops&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="price"&gt;Price&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="duration"&gt;Duration&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="departure"&gt;Departure&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="arrival"&gt;Arrival&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-select&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.js -->
-
-<pre class="language-js"><code class="language-js">export function resetStateExample() {
-  const elem = document.querySelector('#resetStateExample');
-&#10;  document.querySelector('#resetStateBtn').addEventListener('click', () =&gt; {
-    elem.reset();
-  });
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Appearance
+## Property and attribute examples
 
 ### Light vs. dark background
 
@@ -231,49 +149,6 @@
       Hotels
       &lt;auro-icon slot="displayValue" category="destination" name="hotel-filled" customcolor&gt;&lt;/auro-icon&gt;
     &lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-select&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Adding a reset option
-
-<p><code>auro-select</code> has no built-in way to clear a selection from the trigger. If a user picks the wrong option on an optional field, they have no way to reset their selection.</p>
-<p>Add a selectable entry at the top of the menu with whatever label fits the field, such as "None", "N/A", or "No preference". <code>value=""</code> doesn't work, because <code>auro-menu</code> treats an empty string as a clear-selection signal.</p>
-<p>Use a non-empty sentinel such as <code>value="none"</code> instead, choosing one that can't collide with any real domain value. Either accept <code>"none"</code> on the backend, or coerce it in your submit handler:</p>
-<pre><code>payload.suffix = payload.suffix === "none" ? "" : payload.suffix;</code></pre>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/none-option.html) -->
-<!-- The below content is automatically added from ./../apiExamples/none-option.html -->
-<auro-select>
-<span slot="bib.fullscreen.headline">Suffix</span>
-<span slot="label">Suffix</span>
-<span slot="helpText">If shown on your government-issued travel ID.</span>
-<auro-menu>
-<auro-menuoption value="none">None</auro-menuoption>
-<auro-menuoption value="Jr">Jr</auro-menuoption>
-<auro-menuoption value="Sr">Sr</auro-menuoption>
-<auro-menuoption value="II">II</auro-menuoption>
-<auro-menuoption value="III">III</auro-menuoption>
-</auro-menu>
-</auro-select>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/none-option.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/none-option.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-select&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Suffix&lt;/span&gt;
-  &lt;span slot="label"&gt;Suffix&lt;/span&gt;
-  &lt;span slot="helpText"&gt;If shown on your government-issued travel ID.&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="none"&gt;None&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Jr"&gt;Jr&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Sr"&gt;Sr&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="II"&gt;II&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="III"&gt;III&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-select&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
@@ -702,85 +577,6 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-### CSS shadow parts
-
-<p>CSS shadow parts let you style elements inside a web component's shadow DOM using the <code>::part()</code> pseudo-element. <code>&lt;auro-select&gt;</code> exposes the following parts.</p>
-<table class="auro_table">
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><code>wrapper</code></td><td>The outermost element inside the select.</td></tr>
-<tr><td><code>dropdown</code></td><td>The inner dropdown element that holds the trigger and the bib.</td></tr>
-<tr><td><code>dropdownTrigger</code></td><td>The trigger that shows the label and selected value. Doesn't currently match any element, so styles set on it have no effect.</td></tr>
-<tr><td><code>dropdownChevron</code></td><td>The container for the arrow icon that shows whether the bib is open.</td></tr>
-<tr><td><code>dropdownSize</code></td><td>A hidden element whose <code>height</code>, <code>width</code>, <code>max-height</code>, and <code>max-width</code> are copied to the bib. Applies only when the bib matches the trigger's width: in the classic layout unless <code>flexMenuWidth</code> is set, and in other layouts when <code>matchWidth</code> is set.</td></tr>
-<tr><td><code>displayValue</code></td><td>The container for <code>displayValue</code> content in the trigger.</td></tr>
-<tr><td><code>helpText</code></td><td>The help text or error message shown below the select.</td></tr>
-</tbody>
-</table>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
-<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
-<style>
-    auro-select.css-parts-demo::part(dropdownChevron) {
-      color: purple;
-    }
-    auro-select.css-parts-demo::part(helpText) {
-      color: green;
-    }
-    auro-select.css-parts-demo::part(dropdownSize) {
-      max-height: 200px;
-    }
-</style>
-<auro-select class="css-parts-demo">
-<span slot="ariaLabel.bib.close">Close popup</span>
-<span slot="bib.fullscreen.headline">CSS parts example</span>
-<span slot="label">CSS parts example</span>
-<span slot="helpText">This select has custom styles applied through CSS shadow parts.</span>
-<auro-menu>
-<auro-menuoption value="one">Option one</auro-menuoption>
-<auro-menuoption value="two">Option two</auro-menuoption>
-<auro-menuoption value="three">Option three</auro-menuoption>
-</auro-menu>
-</auro-select>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
-  auro-select.css-parts-demo::part(dropdownChevron) {
-    color: purple;
-  }
-  auro-select.css-parts-demo::part(helpText) {
-    color: green;
-  }
-  auro-select.css-parts-demo::part(dropdownSize) {
-    max-height: 200px;
-  }
-&lt;/style&gt;
-&lt;auro-select class="css-parts-demo"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;CSS parts example&lt;/span&gt;
-  &lt;span slot="label"&gt;CSS parts example&lt;/span&gt;
-  &lt;span slot="helpText"&gt;This select has custom styles applied through CSS shadow parts.&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="one"&gt;Option one&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="two"&gt;Option two&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="three"&gt;Option three&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-select&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Behavior
-
 ### Autocomplete
 
 <p>The <code>autocomplete</code> attribute gives the browser an autofill hint for the select, such as <code>country-name</code> for a country. When set, the browser may offer saved values for the field. It doesn't currently apply in the emphasized layout.</p>
@@ -998,96 +794,6 @@
     &lt;auro-menuoption value="departure" disabled&gt;Departure&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="arrival"&gt;Arrival&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="prefer alaska"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-select&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Submenus
-
-<p>Options may be organized into nested groups by placing additional <code>&lt;auro-menu&gt;</code> elements inside the top-level <code>&lt;auro-menu&gt;</code>. Use <code>&lt;hr&gt;</code> elements to add visual dividers between groups. Nested groups receive an indent and an <code>aria-label="submenu"</code> so that screen readers can announce the grouping.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/with-submenus.html) -->
-<!-- The below content is automatically added from ./../apiExamples/with-submenus.html -->
-<auro-select placeholder="Placeholder text">
-<span slot="ariaLabel.bib.close">Close popup</span>
-<span slot="bib.fullscreen.headline">Bib headline</span>
-<span slot="label">Label</span>
-<auro-menu>
-<auro-menuoption value="stops">Stops</auro-menuoption>
-<auro-menuoption value="price">Price</auro-menuoption>
-<auro-menuoption value="duration">Duration</auro-menuoption>
-<hr>
-<auro-menu>
-<auro-menuoption value="apples">Apples</auro-menuoption>
-<auro-menuoption value="oranges">Oranges</auro-menuoption>
-<auro-menuoption value="pears">Pears</auro-menuoption>
-<auro-menuoption value="grapes">Grapes</auro-menuoption>
-<auro-menuoption value="kiwi">Kiwi</auro-menuoption>
-<hr>
-<auro-menu>
-<auro-menuoption value="person">Person</auro-menuoption>
-<auro-menuoption value="woman">Woman</auro-menuoption>
-<auro-menuoption value="man">Man</auro-menuoption>
-<auro-menuoption value="camera">Camera</auro-menuoption>
-<auro-menuoption value="tv">TV</auro-menuoption>
-</auro-menu>
-</auro-menu>
-<hr>
-<auro-menuoption value="departure">Departure</auro-menuoption>
-<auro-menuoption value="arrival">Arrival</auro-menuoption>
-<hr>
-<auro-menu>
-<auro-menuoption value="cars">Cars</auro-menuoption>
-<auro-menuoption value="trucks">Trucks</auro-menuoption>
-<auro-menuoption value="boats">Boats</auro-menuoption>
-<auro-menuoption value="planes">Planes</auro-menuoption>
-<auro-menuoption value="motorcycles">Motorcycles</auro-menuoption>
-</auro-menu>
-</auro-menu>
-</auro-select>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/with-submenus.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/with-submenus.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-select placeholder="Placeholder text"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Bib headline&lt;/span&gt;
-  &lt;span slot="label"&gt;Label&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="stops"&gt;Stops&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="price"&gt;Price&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="duration"&gt;Duration&lt;/auro-menuoption&gt;
-    &lt;hr&gt;
-    &lt;auro-menu&gt;
-      &lt;auro-menuoption value="apples"&gt;Apples&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="oranges"&gt;Oranges&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="pears"&gt;Pears&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="grapes"&gt;Grapes&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="kiwi"&gt;Kiwi&lt;/auro-menuoption&gt;
-      &lt;hr&gt;
-      &lt;auro-menu&gt;
-        &lt;auro-menuoption value="person"&gt;Person&lt;/auro-menuoption&gt;
-        &lt;auro-menuoption value="woman"&gt;Woman&lt;/auro-menuoption&gt;
-        &lt;auro-menuoption value="man"&gt;Man&lt;/auro-menuoption&gt;
-        &lt;auro-menuoption value="camera"&gt;Camera&lt;/auro-menuoption&gt;
-        &lt;auro-menuoption value="tv"&gt;TV&lt;/auro-menuoption&gt;
-      &lt;/auro-menu&gt;
-    &lt;/auro-menu&gt;
-    &lt;hr&gt;
-    &lt;auro-menuoption value="departure"&gt;Departure&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="arrival"&gt;Arrival&lt;/auro-menuoption&gt;
-    &lt;hr&gt;
-    &lt;auro-menu&gt;
-      &lt;auro-menuoption value="cars"&gt;Cars&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="trucks"&gt;Trucks&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="boats"&gt;Boats&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="planes"&gt;Planes&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="motorcycles"&gt;Motorcycles&lt;/auro-menuoption&gt;
-    &lt;/auro-menu&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-select&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
@@ -1386,81 +1092,6 @@ The component then removes the validation error.
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-### Non-unique option values
-
-<p>Two or more <code>auro-menuoption</code> elements may share the same <code>value</code>. This is common when the <code>value</code> represents a coarser grouping than the option label, for example, several airports that all serve the same city. The component tracks the specific option a user selects, so the correct label is displayed even when the underlying <code>value</code> is duplicated.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/duplicate-values.html) -->
-<!-- The below content is automatically added from ./../apiExamples/duplicate-values.html -->
-<auro-select>
-<span slot="ariaLabel.bib.close">Close popup</span>
-<span slot="bib.fullscreen.headline">Choose an airport</span>
-<span slot="label">Departure airport</span>
-<auro-menu>
-<auro-menuoption value="seattle">Seattle&ndash;Tacoma International (SEA)</auro-menuoption>
-<auro-menuoption value="seattle">Seattle Paine Field (PAE)</auro-menuoption>
-<auro-menuoption value="portland">Portland International (PDX)</auro-menuoption>
-<auro-menuoption value="spokane">Spokane International (GEG)</auro-menuoption>
-</auro-menu>
-</auro-select>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/duplicate-values.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/duplicate-values.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-select&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Choose an airport&lt;/span&gt;
-  &lt;span slot="label"&gt;Departure airport&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="seattle"&gt;Seattle&amp;ndash;Tacoma International (SEA)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="seattle"&gt;Seattle Paine Field (PAE)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="portland"&gt;Portland International (PDX)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="spokane"&gt;Spokane International (GEG)&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-select&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-<p>In <code>multiSelect</code> mode, options that share a <code>value</code> are tracked independently, so each can be selected and removed on its own. Selections are stored in DOM order regardless of the order in which they were chosen.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/duplicate-values-multiselect.html) -->
-<!-- The below content is automatically added from ./../apiExamples/duplicate-values-multiselect.html -->
-<auro-select multiselect placeholder="Select one or more airports">
-<span slot="ariaLabel.bib.close">Close popup</span>
-<span slot="bib.fullscreen.headline">Choose airports</span>
-<span slot="label">Airports served</span>
-<auro-menu>
-<auro-menuoption value="seattle">Seattle&ndash;Tacoma International (SEA)</auro-menuoption>
-<auro-menuoption value="seattle">Seattle Paine Field (PAE)</auro-menuoption>
-<auro-menuoption value="portland">Portland International (PDX)</auro-menuoption>
-<auro-menuoption value="spokane">Spokane International (GEG)</auro-menuoption>
-</auro-menu>
-</auro-select>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/duplicate-values-multiselect.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/duplicate-values-multiselect.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-select multiselect placeholder="Select one or more airports"&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Choose airports&lt;/span&gt;
-  &lt;span slot="label"&gt;Airports served&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="seattle"&gt;Seattle&amp;ndash;Tacoma International (SEA)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="seattle"&gt;Seattle Paine Field (PAE)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="portland"&gt;Portland International (PDX)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="spokane"&gt;Spokane International (GEG)&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-select&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Design
-
 ### Colors
 
 #### Inverse color
@@ -1753,3 +1384,393 @@ The component then removes the validation error.
 &lt;/auro-select&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
+
+## Method examples
+
+### reset()
+
+<p>Clears the selection and the validation state, and marks the component as not yet touched.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
+<!-- The below content is automatically added from ./../apiExamples/reset-state.html -->
+<auro-button id="resetStateBtn">Reset</auro-button>
+<br /><br />
+<auro-select id="resetStateExample" value="price">
+<span slot="ariaLabel.bib.close">Close popup</span>
+<span slot="bib.fullscreen.headline">Sort by</span>
+<span slot="label">Sort by</span>
+<auro-menu>
+<auro-menuoption value="stops">Stops</auro-menuoption>
+<auro-menuoption value="price">Price</auro-menuoption>
+<auro-menuoption value="duration">Duration</auro-menuoption>
+<auro-menuoption value="departure">Departure</auro-menuoption>
+<auro-menuoption value="arrival">Arrival</auro-menuoption>
+</auro-menu>
+</auro-select>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-button id="resetStateBtn"&gt;Reset&lt;/auro-button&gt;
+&lt;br /&gt;&lt;br /&gt;
+&#10;&lt;auro-select id="resetStateExample" value="price"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Sort by&lt;/span&gt;
+  &lt;span slot="label"&gt;Sort by&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="stops"&gt;Stops&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="price"&gt;Price&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="duration"&gt;Duration&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="departure"&gt;Departure&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="arrival"&gt;Arrival&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-select&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.js -->
+
+<pre class="language-js"><code class="language-js">export function resetStateExample() {
+  const elem = document.querySelector('#resetStateExample');
+&#10;  document.querySelector('#resetStateBtn').addEventListener('click', () =&gt; {
+    elem.reset();
+  });
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## CSS shadow part examples
+
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
+<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
+<style>
+    auro-select.css-parts-demo::part(dropdownChevron) {
+      color: purple;
+    }
+    auro-select.css-parts-demo::part(helpText) {
+      color: green;
+    }
+    auro-select.css-parts-demo::part(dropdownSize) {
+      max-height: 200px;
+    }
+</style>
+<auro-select class="css-parts-demo">
+<span slot="ariaLabel.bib.close">Close popup</span>
+<span slot="bib.fullscreen.headline">CSS parts example</span>
+<span slot="label">CSS parts example</span>
+<span slot="helpText">This select has custom styles applied through CSS shadow parts.</span>
+<auro-menu>
+<auro-menuoption value="one">Option one</auro-menuoption>
+<auro-menuoption value="two">Option two</auro-menuoption>
+<auro-menuoption value="three">Option three</auro-menuoption>
+</auro-menu>
+</auro-select>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
+
+<pre class="language-html"><code class="language-html">&lt;style&gt;
+  auro-select.css-parts-demo::part(dropdownChevron) {
+    color: purple;
+  }
+  auro-select.css-parts-demo::part(helpText) {
+    color: green;
+  }
+  auro-select.css-parts-demo::part(dropdownSize) {
+    max-height: 200px;
+  }
+&lt;/style&gt;
+&lt;auro-select class="css-parts-demo"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;CSS parts example&lt;/span&gt;
+  &lt;span slot="label"&gt;CSS parts example&lt;/span&gt;
+  &lt;span slot="helpText"&gt;This select has custom styles applied through CSS shadow parts.&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="one"&gt;Option one&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="two"&gt;Option two&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="three"&gt;Option three&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-select&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Common usage patterns
+
+### Multi-select
+
+<p>Set <code>multiSelect</code> to let people select more than one option. Only one option can be <code>active</code> at a time, but people can make several options <code>selected</code> with a click, tap, or key press on each. Selecting an already selected option again deselects it.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/multi-select.html) -->
+<!-- The below content is automatically added from ./../apiExamples/multi-select.html -->
+<auro-select multiselect placeholder="Select one or more options">
+<span slot="ariaLabel.bib.close">Close popup</span>
+<span slot="bib.fullscreen.headline">Bib headline</span>
+<span slot="label">Multi-select example</span>
+<auro-menu>
+<auro-menuoption value="1">Option 1</auro-menuoption>
+<auro-menuoption value="2">Option 2</auro-menuoption>
+<auro-menuoption value="3">Option 3</auro-menuoption>
+</auro-menu>
+</auro-select>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/multi-select.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/multi-select.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-select multiselect placeholder="Select one or more options"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Bib headline&lt;/span&gt;
+  &lt;span slot="label"&gt;Multi-select example&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="1"&gt;Option 1&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="2"&gt;Option 2&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="3"&gt;Option 3&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-select&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Adding a reset option
+
+<p><code>auro-select</code> has no built-in way to clear a selection from the trigger. If a user picks the wrong option on an optional field, they have no way to reset their selection.</p>
+<p>Add a selectable entry at the top of the menu with whatever label fits the field, such as "None", "N/A", or "No preference". <code>value=""</code> doesn't work, because <code>auro-menu</code> treats an empty string as a clear-selection signal.</p>
+<p>Use a non-empty sentinel such as <code>value="none"</code> instead, choosing one that can't collide with any real domain value. Either accept <code>"none"</code> on the backend, or coerce it in your submit handler:</p>
+<pre><code>payload.suffix = payload.suffix === "none" ? "" : payload.suffix;</code></pre>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/none-option.html) -->
+<!-- The below content is automatically added from ./../apiExamples/none-option.html -->
+<auro-select>
+<span slot="bib.fullscreen.headline">Suffix</span>
+<span slot="label">Suffix</span>
+<span slot="helpText">If shown on your government-issued travel ID.</span>
+<auro-menu>
+<auro-menuoption value="none">None</auro-menuoption>
+<auro-menuoption value="Jr">Jr</auro-menuoption>
+<auro-menuoption value="Sr">Sr</auro-menuoption>
+<auro-menuoption value="II">II</auro-menuoption>
+<auro-menuoption value="III">III</auro-menuoption>
+</auro-menu>
+</auro-select>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/none-option.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/none-option.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-select&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Suffix&lt;/span&gt;
+  &lt;span slot="label"&gt;Suffix&lt;/span&gt;
+  &lt;span slot="helpText"&gt;If shown on your government-issued travel ID.&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="none"&gt;None&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Jr"&gt;Jr&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Sr"&gt;Sr&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="II"&gt;II&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="III"&gt;III&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-select&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Submenus
+
+<p>Options may be organized into nested groups by placing additional <code>&lt;auro-menu&gt;</code> elements inside the top-level <code>&lt;auro-menu&gt;</code>. Use <code>&lt;hr&gt;</code> elements to add visual dividers between groups. Nested groups receive an indent and an <code>aria-label="submenu"</code> so that screen readers can announce the grouping.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/with-submenus.html) -->
+<!-- The below content is automatically added from ./../apiExamples/with-submenus.html -->
+<auro-select placeholder="Placeholder text">
+<span slot="ariaLabel.bib.close">Close popup</span>
+<span slot="bib.fullscreen.headline">Bib headline</span>
+<span slot="label">Label</span>
+<auro-menu>
+<auro-menuoption value="stops">Stops</auro-menuoption>
+<auro-menuoption value="price">Price</auro-menuoption>
+<auro-menuoption value="duration">Duration</auro-menuoption>
+<hr>
+<auro-menu>
+<auro-menuoption value="apples">Apples</auro-menuoption>
+<auro-menuoption value="oranges">Oranges</auro-menuoption>
+<auro-menuoption value="pears">Pears</auro-menuoption>
+<auro-menuoption value="grapes">Grapes</auro-menuoption>
+<auro-menuoption value="kiwi">Kiwi</auro-menuoption>
+<hr>
+<auro-menu>
+<auro-menuoption value="person">Person</auro-menuoption>
+<auro-menuoption value="woman">Woman</auro-menuoption>
+<auro-menuoption value="man">Man</auro-menuoption>
+<auro-menuoption value="camera">Camera</auro-menuoption>
+<auro-menuoption value="tv">TV</auro-menuoption>
+</auro-menu>
+</auro-menu>
+<hr>
+<auro-menuoption value="departure">Departure</auro-menuoption>
+<auro-menuoption value="arrival">Arrival</auro-menuoption>
+<hr>
+<auro-menu>
+<auro-menuoption value="cars">Cars</auro-menuoption>
+<auro-menuoption value="trucks">Trucks</auro-menuoption>
+<auro-menuoption value="boats">Boats</auro-menuoption>
+<auro-menuoption value="planes">Planes</auro-menuoption>
+<auro-menuoption value="motorcycles">Motorcycles</auro-menuoption>
+</auro-menu>
+</auro-menu>
+</auro-select>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/with-submenus.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/with-submenus.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-select placeholder="Placeholder text"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Bib headline&lt;/span&gt;
+  &lt;span slot="label"&gt;Label&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="stops"&gt;Stops&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="price"&gt;Price&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="duration"&gt;Duration&lt;/auro-menuoption&gt;
+    &lt;hr&gt;
+    &lt;auro-menu&gt;
+      &lt;auro-menuoption value="apples"&gt;Apples&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="oranges"&gt;Oranges&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="pears"&gt;Pears&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="grapes"&gt;Grapes&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="kiwi"&gt;Kiwi&lt;/auro-menuoption&gt;
+      &lt;hr&gt;
+      &lt;auro-menu&gt;
+        &lt;auro-menuoption value="person"&gt;Person&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="woman"&gt;Woman&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="man"&gt;Man&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="camera"&gt;Camera&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="tv"&gt;TV&lt;/auro-menuoption&gt;
+      &lt;/auro-menu&gt;
+    &lt;/auro-menu&gt;
+    &lt;hr&gt;
+    &lt;auro-menuoption value="departure"&gt;Departure&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="arrival"&gt;Arrival&lt;/auro-menuoption&gt;
+    &lt;hr&gt;
+    &lt;auro-menu&gt;
+      &lt;auro-menuoption value="cars"&gt;Cars&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="trucks"&gt;Trucks&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="boats"&gt;Boats&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="planes"&gt;Planes&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="motorcycles"&gt;Motorcycles&lt;/auro-menuoption&gt;
+    &lt;/auro-menu&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-select&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Non-unique option values
+
+<p>Two or more <code>auro-menuoption</code> elements may share the same <code>value</code>. This is common when the <code>value</code> represents a coarser grouping than the option label, for example, several airports that all serve the same city. The component tracks the specific option a user selects, so the correct label is displayed even when the underlying <code>value</code> is duplicated.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/duplicate-values.html) -->
+<!-- The below content is automatically added from ./../apiExamples/duplicate-values.html -->
+<auro-select>
+<span slot="ariaLabel.bib.close">Close popup</span>
+<span slot="bib.fullscreen.headline">Choose an airport</span>
+<span slot="label">Departure airport</span>
+<auro-menu>
+<auro-menuoption value="seattle">Seattle&ndash;Tacoma International (SEA)</auro-menuoption>
+<auro-menuoption value="seattle">Seattle Paine Field (PAE)</auro-menuoption>
+<auro-menuoption value="portland">Portland International (PDX)</auro-menuoption>
+<auro-menuoption value="spokane">Spokane International (GEG)</auro-menuoption>
+</auro-menu>
+</auro-select>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/duplicate-values.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/duplicate-values.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-select&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Choose an airport&lt;/span&gt;
+  &lt;span slot="label"&gt;Departure airport&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="seattle"&gt;Seattle&amp;ndash;Tacoma International (SEA)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="seattle"&gt;Seattle Paine Field (PAE)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="portland"&gt;Portland International (PDX)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="spokane"&gt;Spokane International (GEG)&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-select&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+<p>In <code>multiSelect</code> mode, options that share a <code>value</code> are tracked independently, so each can be selected and removed on its own. Selections are stored in DOM order regardless of the order in which they were chosen.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/duplicate-values-multiselect.html) -->
+<!-- The below content is automatically added from ./../apiExamples/duplicate-values-multiselect.html -->
+<auro-select multiselect placeholder="Select one or more airports">
+<span slot="ariaLabel.bib.close">Close popup</span>
+<span slot="bib.fullscreen.headline">Choose airports</span>
+<span slot="label">Airports served</span>
+<auro-menu>
+<auro-menuoption value="seattle">Seattle&ndash;Tacoma International (SEA)</auro-menuoption>
+<auro-menuoption value="seattle">Seattle Paine Field (PAE)</auro-menuoption>
+<auro-menuoption value="portland">Portland International (PDX)</auro-menuoption>
+<auro-menuoption value="spokane">Spokane International (GEG)</auro-menuoption>
+</auro-menu>
+</auro-select>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/duplicate-values-multiselect.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/duplicate-values-multiselect.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-select multiselect placeholder="Select one or more airports"&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Choose airports&lt;/span&gt;
+  &lt;span slot="label"&gt;Airports served&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="seattle"&gt;Seattle&amp;ndash;Tacoma International (SEA)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="seattle"&gt;Seattle Paine Field (PAE)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="portland"&gt;Portland International (PDX)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="spokane"&gt;Spokane International (GEG)&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-select&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Restyle with CSS custom properties
+
+Restyle the component by changing the values of the following tokens.
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
+<!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
+
+<pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
+&#10;:host(:not([ondark])),
+:host(:not([appearance='inverse'])) {
+  --ds-auro-select-border-color: var(--ds-basic-color-border-bold, #{v.$ds-basic-color-border-bold});
+  --ds-auro-select-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-select-label-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-select-placeholder-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-select-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-select-error-icon-color: var(--ds-basic-color-status-error, #{v.$ds-basic-color-status-error});
+  --ds-auro-select-outline-color: transparent;
+}
+&#10;:host([ondark]),
+:host([appearance='inverse']) {
+  --ds-auro-select-border-color: var(--ds-basic-color-border-inverse, #{v.$ds-basic-color-border-inverse});
+  --ds-auro-select-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-select-label-text-color: var(--ds-basic-color-texticon-inverse-muted, #{v.$ds-basic-color-texticon-inverse-muted});
+  --ds-auro-select-placeholder-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
+  --ds-auro-select-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
+  --ds-auro-select-error-icon-color: var(--ds-advanced-color-state-error-inverse, #{v.$ds-advanced-color-state-error-inverse});
+  --ds-auro-select-outline-color: transparent;
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->

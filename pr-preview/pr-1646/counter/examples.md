@@ -5,34 +5,6 @@
 ## Basic
 
 <div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic-standalone.html) -->
-<!-- The below content is automatically added from ./../apiExamples/basic-standalone.html -->
-<auro-counter>
-    Adults
-<span slot="ariaLabel.minus">Remove adult</span>
-<span slot="ariaLabel.plus">Add adult</span>
-</auro-counter>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic-standalone.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/basic-standalone.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-counter&gt;
-  Adults
-  &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
-  &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
-&lt;/auro-counter&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## User stories
-
-### Counter group
-
-<p>As a user, I want to select multiple related quantities, such as different passenger types, in a single grouped interface.</p>
-<div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
 <!-- The below content is automatically added from ./../apiExamples/basic.html -->
 <auro-counter-group>
@@ -79,260 +51,7 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-### Dropdown counter
-
-<p>As a user, I want a compact dropdown that expands to reveal counter options, saving space in forms.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/dropdown.html) -->
-<!-- The below content is automatically added from ./../apiExamples/dropdown.html -->
-<auro-counter-group isDropdown>
-<span slot="ariaLabel.bib.close">Close popup</span>
-<span slot="bib.fullscreen.headline">Passengers</span>
-<div slot="label">Passengers</div>
-<auro-counter>
-      Adults
-<span slot="ariaLabel.minus">Remove adult</span>
-<span slot="ariaLabel.plus">Add adult</span>
-<span slot="description">18 years or older</span>
-</auro-counter>
-<auro-counter>
-      Children
-<span slot="ariaLabel.minus">Remove child</span>
-<span slot="ariaLabel.plus">Add child</span>
-<span slot="description">Under 17 years old. Restrictions apply if traveling without an adult.</span>
-</auro-counter>
-<auro-counter>
-      Lap infants
-<span slot="ariaLabel.minus">Remove lap infant</span>
-<span slot="ariaLabel.plus">Add lap infant</span>
-<span slot="description">Under 2 years</span>
-</auro-counter>
-</auro-counter-group>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/dropdown.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/dropdown.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-counter-group isDropdown&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Passengers&lt;/span&gt;
-  &lt;div slot="label"&gt;Passengers&lt;/div&gt;
-  &lt;auro-counter&gt;
-    Adults
-    &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
-    &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
-  &lt;/auro-counter&gt;
-  &lt;auro-counter&gt;
-    Children
-    &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
-    &lt;span slot="description"&gt;Under 17 years old. Restrictions apply if traveling without an adult.&lt;/span&gt;
-  &lt;/auro-counter&gt;
-  &lt;auro-counter&gt;
-    Lap infants
-    &lt;span slot="ariaLabel.minus"&gt;Remove lap infant&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add lap infant&lt;/span&gt;
-    &lt;span slot="description"&gt;Under 2 years&lt;/span&gt;
-  &lt;/auro-counter&gt;
-&lt;/auro-counter-group&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Slots
-
-### auro-counter-group
-
-#### valueText
-
-<p>Custom text shown in the dropdown trigger in place of the default summary of each counter's value and label. Applies only when <code>isDropdown</code> is set.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/dropdown-value-text.html) -->
-<!-- The below content is automatically added from ./../apiExamples/dropdown-value-text.html -->
-<div style="max-width: 350px;">
-<auro-counter-group isDropdown>
-<span slot="ariaLabel.bib.close">Close popup</span>
-<span slot="bib.fullscreen.headline">Passengers</span>
-<div slot="valueText">Custom value text</div>
-<div slot="label">Passengers</div>
-<auro-counter>
-        Adults
-<span slot="ariaLabel.minus">Remove adult</span>
-<span slot="ariaLabel.plus">Add adult</span>
-<span slot="description">18 years or older</span>
-</auro-counter>
-<auro-counter>
-        Children
-<span slot="ariaLabel.minus">Remove child</span>
-<span slot="ariaLabel.plus">Add child</span>
-<span slot="description">Under 17 years old. Restrictions apply if traveling without an adult.</span>
-</auro-counter>
-<auro-counter>
-        Lap infants
-<span slot="ariaLabel.minus">Remove lap infant</span>
-<span slot="ariaLabel.plus">Add lap infant</span>
-<span slot="description">Under 2 years</span>
-</auro-counter>
-</auro-counter-group>
-</div>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/dropdown-value-text.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/dropdown-value-text.html -->
-
-<pre class="language-html"><code class="language-html">&lt;div style="max-width: 350px;"&gt;
-  &lt;auro-counter-group isDropdown&gt;
-    &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
-    &lt;span slot="bib.fullscreen.headline"&gt;Passengers&lt;/span&gt;
-    &lt;div slot="valueText"&gt;Custom value text&lt;/div&gt;
-    &lt;div slot="label"&gt;Passengers&lt;/div&gt;
-    &lt;auro-counter&gt;
-      Adults
-      &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
-      &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
-      &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
-    &lt;/auro-counter&gt;
-    &lt;auro-counter&gt;
-      Children
-      &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
-      &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
-      &lt;span slot="description"&gt;Under 17 years old. Restrictions apply if traveling without an adult.&lt;/span&gt;
-    &lt;/auro-counter&gt;
-    &lt;auro-counter&gt;
-      Lap infants
-      &lt;span slot="ariaLabel.minus"&gt;Remove lap infant&lt;/span&gt;
-      &lt;span slot="ariaLabel.plus"&gt;Add lap infant&lt;/span&gt;
-      &lt;span slot="description"&gt;Under 2 years&lt;/span&gt;
-    &lt;/auro-counter&gt;
-  &lt;/auro-counter-group&gt;
-&lt;/div&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### auro-counter
-
-#### description
-
-<p>Short supporting text shown below the label, such as "18 years or older". Screen readers read it as part of the counter's name.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/description.html) -->
-<!-- The below content is automatically added from ./../apiExamples/description.html -->
-<auro-counter>
-    Adults
-<span slot="ariaLabel.minus">Remove adult</span>
-<span slot="ariaLabel.plus">Add adult</span>
-<span slot="description">18 years or older</span>
-</auro-counter>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/description.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/description.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-counter&gt;
-  Adults
-  &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
-  &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
-  &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
-&lt;/auro-counter&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-#### helpText
-
-<p>Extra guidance shown below the counter. An error message replaces it while the counter is invalid.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/counter-helptext.html) -->
-<!-- The below content is automatically added from ./../apiExamples/counter-helptext.html -->
-<auro-counter>
-    Adults
-<span slot="ariaLabel.minus">Remove adult</span>
-<span slot="ariaLabel.plus">Add adult</span>
-<span slot="helpText">This is help text for the counter</span>
-</auro-counter>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/counter-helptext.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/counter-helptext.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-counter&gt;
-  Adults
-  &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
-  &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
-  &lt;span slot="helpText"&gt;This is help text for the counter&lt;/span&gt;
-&lt;/auro-counter&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Functions
-
-### reset()
-
-<p>Sets the counter, or every counter in a counter group, back to its <code>min</code> value and clears its validation state. A counter with the <code>error</code> attribute stays invalid. <code>&lt;auro-form&gt;</code> also calls <code>reset()</code> when a form is reset. Increment the counters below, then select <strong>Reset</strong>.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
-<!-- The below content is automatically added from ./../apiExamples/reset-state.html -->
-<auro-button id="resetStateBtn">Reset</auro-button>
-<br/><br/>
-<auro-counter-group id="resetStateGroup" name="passengers" max="9">
-<auro-counter name="adults" min="1" max="9">
-      Adults
-<span slot="ariaLabel.minus">Remove adult</span>
-<span slot="ariaLabel.plus">Add adult</span>
-<span slot="description">Age 18+</span>
-</auro-counter>
-<auro-counter name="children" min="0" max="8">
-      Children
-<span slot="ariaLabel.minus">Remove child</span>
-<span slot="ariaLabel.plus">Add child</span>
-<span slot="description">Age 2–17</span>
-</auro-counter>
-</auro-counter-group>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-button id="resetStateBtn"&gt;Reset&lt;/auro-button&gt;
-&lt;br/&gt;&lt;br/&gt;
-&#10;&lt;auro-counter-group id="resetStateGroup" name="passengers" max="9"&gt;
-  &lt;auro-counter name="adults" min="1" max="9"&gt;
-    Adults
-    &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
-    &lt;span slot="description"&gt;Age 18+&lt;/span&gt;
-  &lt;/auro-counter&gt;
-  &lt;auro-counter name="children" min="0" max="8"&gt;
-    Children
-    &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
-    &lt;span slot="description"&gt;Age 2–17&lt;/span&gt;
-  &lt;/auro-counter&gt;
-&lt;/auro-counter-group&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.js -->
-
-<pre class="language-js"><code class="language-js">export function resetStateExample() {
-  const group = document.querySelector('#resetStateGroup');
-&#10;  document.querySelector('#resetStateBtn').addEventListener('click', () =&gt; {
-    // Clears every counter in the group back to its min value.
-    group.reset();
-  });
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Appearance
+## Property and attribute examples
 
 ### Light vs. dark background
 
@@ -357,222 +76,6 @@
   &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
   &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
 &lt;/auro-counter&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Tokens
-
-<p>Restyle the component by overriding the following CSS custom properties (design tokens).</p>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
-<!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
-<pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
-&#10;:host(:not([ondark])),
-:host(:not([appearance="inverse"])) {
-  /* Snowflake Dropdown Tokens */
-  --ds-auro-counter-border-color: var(--ds-basic-color-border-bold, #{v.$ds-basic-color-border-bold});
-  --ds-auro-counter-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
-  --ds-auro-counter-label-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
-  --ds-auro-counter-placeholder-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
-  --ds-auro-counter-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
-  --ds-auro-counter-error-icon-color: var(--ds-basic-color-status-error, #{v.$ds-basic-color-status-error});
-  --ds-auro-counter-outline-color: transparent;
-&#10;  /* Classic Tokens */
-  --ds-auro-counter-control-background-color: var(--ds-advanced-color-button-tertiary-background, #{v.$ds-advanced-color-button-tertiary-background});
-  --ds-auro-counter-control-border-color: var(--ds-advanced-color-state-focused, #{v.$ds-advanced-color-state-focused});
-  --ds-auro-counter-description-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
-  --ds-auro-counter-icon-color: var(--ds-advanced-color-button-tertiary-text, #{v.$ds-advanced-color-button-tertiary-text});
-  --ds-auro-counter-quantity-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
-  --ds-auro-counter-divider-color: var(--ds-basic-color-border-divider, #{v.$ds-basic-color-border-divider});
-}
-&#10;:host([ondark]),
-:host([appearance="inverse"]) {
-  /* Snowflake Dropdown Tokens */
-  --ds-auro-counter-border-color: var(--ds-basic-color-border-inverse, #{v.$ds-basic-color-border-inverse});
-  --ds-auro-counter-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
-  --ds-auro-counter-label-text-color: var(--ds-basic-color-texticon-inverse-muted, #{v.$ds-basic-color-texticon-inverse-muted});
-  --ds-auro-counter-placeholder-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
-  --ds-auro-counter-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
-  --ds-auro-counter-error-icon-color: var(--ds-advanced-color-state-error-inverse, #{v.$ds-advanced-color-state-error-inverse});
-  --ds-auro-counter-outline-color: transparent;
-&#10;  /* Classic Tokens */
-  --ds-auro-counter-control-background-color: var(--ds-advanced-color-button-tertiary-background-inverse, #{v.$ds-advanced-color-button-tertiary-background-inverse});
-  --ds-auro-counter-control-border-color: var(--ds-advanced-color-state-focused-inverse, #{v.$ds-advanced-color-state-focused-inverse});
-  --ds-auro-counter-description-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
-  --ds-auro-counter-icon-color: var(--ds-advanced-color-button-tertiary-text-inverse, #{v.$ds-advanced-color-button-tertiary-text-inverse});
-  --ds-auro-counter-quantity-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
-  --ds-auro-counter-divider-color: var(--ds-basic-color-border-divider-inverse, #{v.$ds-basic-color-border-divider-inverse});
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
-<!-- The below content is automatically added from ./../apiExamples/custom-tokens.html -->
-<style>
-    #customTokensCounter auro-counter {
-      --ds-auro-counter-control-background-color: #e8d5f5;
-      --ds-auro-counter-control-border-color: #7b2d8e;
-      --ds-auro-counter-icon-color: #7b2d8e;
-      --ds-auro-counter-quantity-text-color: #7b2d8e;
-      --ds-auro-counter-divider-color: #c9a4db;
-    }
-</style>
-<auro-counter-group id="customTokensCounter">
-<auro-counter>
-      Adults
-<span slot="ariaLabel.minus">Remove adult</span>
-<span slot="ariaLabel.plus">Add adult</span>
-<span slot="description">18 years or older</span>
-</auro-counter>
-<auro-counter>
-      Children
-<span slot="ariaLabel.minus">Remove child</span>
-<span slot="ariaLabel.plus">Add child</span>
-<span slot="description">2–17 years</span>
-</auro-counter>
-</auro-counter-group>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/custom-tokens.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/custom-tokens.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
-  #customTokensCounter auro-counter {
-    --ds-auro-counter-control-background-color: #e8d5f5;
-    --ds-auro-counter-control-border-color: #7b2d8e;
-    --ds-auro-counter-icon-color: #7b2d8e;
-    --ds-auro-counter-quantity-text-color: #7b2d8e;
-    --ds-auro-counter-divider-color: #c9a4db;
-  }
-&lt;/style&gt;
-&lt;auro-counter-group id="customTokensCounter"&gt;
-  &lt;auro-counter&gt;
-    Adults
-    &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
-    &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
-  &lt;/auro-counter&gt;
-  &lt;auro-counter&gt;
-    Children
-    &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
-    &lt;span slot="description"&gt;2–17 years&lt;/span&gt;
-  &lt;/auro-counter&gt;
-&lt;/auro-counter-group&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### CSS shadow parts
-
-<p>The following CSS shadow parts are available for styling:</p>
-<p><strong>auro-counter-group</strong></p>
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>dropdown</code></td>
-<td>The dropdown element, rendered when <code>isDropdown</code> is set.</td>
-</tr>
-<tr>
-<td><code>helpText</code></td>
-<td>The paragraph that shows the help text, or the combined error message while a counter is invalid. Rendered only when <code>isDropdown</code> is set.</td>
-</tr>
-</tbody>
-</table>
-<p><strong>auro-counter</strong></p>
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>counterControl</code></td>
-<td>The spinbutton element that holds the minus button, the value, and the plus button.</td>
-</tr>
-<tr>
-<td><code>controlMinus</code></td>
-<td>The minus button, which lowers the value by 1.</td>
-</tr>
-<tr>
-<td><code>controlPlus</code></td>
-<td>The plus button, which raises the value by 1.</td>
-</tr>
-<tr>
-<td><code>helpText</code></td>
-<td>The paragraph that shows the help text, or the error message while the counter is invalid.</td>
-</tr>
-</tbody>
-</table>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
-<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
-<style>
-    #cssPartsCounter auro-counter::part(counterControl) {
-      border: 2px dashed purple;
-      border-radius: 8px;
-      padding: 0.5rem;
-    }
-
-    #cssPartsCounter auro-counter::part(controlMinus),
-    #cssPartsCounter auro-counter::part(controlPlus) {
-      background-color: #e8d5f5;
-    }
-</style>
-<auro-counter-group id="cssPartsCounter">
-<auro-counter>
-      Adults
-<span slot="ariaLabel.minus">Remove adult</span>
-<span slot="ariaLabel.plus">Add adult</span>
-<span slot="description">18 years or older</span>
-</auro-counter>
-<auro-counter>
-      Children
-<span slot="ariaLabel.minus">Remove child</span>
-<span slot="ariaLabel.plus">Add child</span>
-<span slot="description">2–17 years</span>
-</auro-counter>
-</auro-counter-group>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
-  #cssPartsCounter auro-counter::part(counterControl) {
-    border: 2px dashed purple;
-    border-radius: 8px;
-    padding: 0.5rem;
-  }
-&#10;  #cssPartsCounter auro-counter::part(controlMinus),
-  #cssPartsCounter auro-counter::part(controlPlus) {
-    background-color: #e8d5f5;
-  }
-&lt;/style&gt;
-&lt;auro-counter-group id="cssPartsCounter"&gt;
-  &lt;auro-counter&gt;
-    Adults
-    &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
-    &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
-  &lt;/auro-counter&gt;
-  &lt;auro-counter&gt;
-    Children
-    &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
-    &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
-    &lt;span slot="description"&gt;2–17 years&lt;/span&gt;
-  &lt;/auro-counter&gt;
-&lt;/auro-counter-group&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
@@ -815,8 +318,6 @@
 &lt;/div&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
-
-## Behavior
 
 ### Disabled
 
@@ -1080,8 +581,6 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## Standalone counter
-
 ### Snowflake layout
 
 <p>The <code>snowflake</code> layout is a unique, one-off layout that doesn't follow the normal pattern. Use it only as shown in the following example.</p>
@@ -1130,6 +629,458 @@
     Counter 2
     &lt;span slot="ariaLabel.minus"&gt;Decrease counter 2&lt;/span&gt;
     &lt;span slot="ariaLabel.plus"&gt;Increase counter 2&lt;/span&gt;
+  &lt;/auro-counter&gt;
+&lt;/auro-counter-group&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Method examples
+
+### reset()
+
+<p>Sets the counter, or every counter in a counter group, back to its <code>min</code> value and clears its validation state. A counter with the <code>error</code> attribute stays invalid. <code>&lt;auro-form&gt;</code> also calls <code>reset()</code> when a form is reset. Increment the counters below, then select <strong>Reset</strong>.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
+<!-- The below content is automatically added from ./../apiExamples/reset-state.html -->
+<auro-button id="resetStateBtn">Reset</auro-button>
+<br/><br/>
+<auro-counter-group id="resetStateGroup" name="passengers" max="9">
+<auro-counter name="adults" min="1" max="9">
+      Adults
+<span slot="ariaLabel.minus">Remove adult</span>
+<span slot="ariaLabel.plus">Add adult</span>
+<span slot="description">Age 18+</span>
+</auro-counter>
+<auro-counter name="children" min="0" max="8">
+      Children
+<span slot="ariaLabel.minus">Remove child</span>
+<span slot="ariaLabel.plus">Add child</span>
+<span slot="description">Age 2–17</span>
+</auro-counter>
+</auro-counter-group>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-button id="resetStateBtn"&gt;Reset&lt;/auro-button&gt;
+&lt;br/&gt;&lt;br/&gt;
+&#10;&lt;auro-counter-group id="resetStateGroup" name="passengers" max="9"&gt;
+  &lt;auro-counter name="adults" min="1" max="9"&gt;
+    Adults
+    &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
+    &lt;span slot="description"&gt;Age 18+&lt;/span&gt;
+  &lt;/auro-counter&gt;
+  &lt;auro-counter name="children" min="0" max="8"&gt;
+    Children
+    &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
+    &lt;span slot="description"&gt;Age 2–17&lt;/span&gt;
+  &lt;/auro-counter&gt;
+&lt;/auro-counter-group&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.js -->
+
+<pre class="language-js"><code class="language-js">export function resetStateExample() {
+  const group = document.querySelector('#resetStateGroup');
+&#10;  document.querySelector('#resetStateBtn').addEventListener('click', () =&gt; {
+    // Clears every counter in the group back to its min value.
+    group.reset();
+  });
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Slot examples
+
+### auro-counter-group
+
+#### valueText
+
+<p>Custom text shown in the dropdown trigger in place of the default summary of each counter's value and label. Applies only when <code>isDropdown</code> is set.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/dropdown-value-text.html) -->
+<!-- The below content is automatically added from ./../apiExamples/dropdown-value-text.html -->
+<div style="max-width: 350px;">
+<auro-counter-group isDropdown>
+<span slot="ariaLabel.bib.close">Close popup</span>
+<span slot="bib.fullscreen.headline">Passengers</span>
+<div slot="valueText">Custom value text</div>
+<div slot="label">Passengers</div>
+<auro-counter>
+        Adults
+<span slot="ariaLabel.minus">Remove adult</span>
+<span slot="ariaLabel.plus">Add adult</span>
+<span slot="description">18 years or older</span>
+</auro-counter>
+<auro-counter>
+        Children
+<span slot="ariaLabel.minus">Remove child</span>
+<span slot="ariaLabel.plus">Add child</span>
+<span slot="description">Under 17 years old. Restrictions apply if traveling without an adult.</span>
+</auro-counter>
+<auro-counter>
+        Lap infants
+<span slot="ariaLabel.minus">Remove lap infant</span>
+<span slot="ariaLabel.plus">Add lap infant</span>
+<span slot="description">Under 2 years</span>
+</auro-counter>
+</auro-counter-group>
+</div>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/dropdown-value-text.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/dropdown-value-text.html -->
+
+<pre class="language-html"><code class="language-html">&lt;div style="max-width: 350px;"&gt;
+  &lt;auro-counter-group isDropdown&gt;
+    &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
+    &lt;span slot="bib.fullscreen.headline"&gt;Passengers&lt;/span&gt;
+    &lt;div slot="valueText"&gt;Custom value text&lt;/div&gt;
+    &lt;div slot="label"&gt;Passengers&lt;/div&gt;
+    &lt;auro-counter&gt;
+      Adults
+      &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
+      &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
+      &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
+    &lt;/auro-counter&gt;
+    &lt;auro-counter&gt;
+      Children
+      &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
+      &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
+      &lt;span slot="description"&gt;Under 17 years old. Restrictions apply if traveling without an adult.&lt;/span&gt;
+    &lt;/auro-counter&gt;
+    &lt;auro-counter&gt;
+      Lap infants
+      &lt;span slot="ariaLabel.minus"&gt;Remove lap infant&lt;/span&gt;
+      &lt;span slot="ariaLabel.plus"&gt;Add lap infant&lt;/span&gt;
+      &lt;span slot="description"&gt;Under 2 years&lt;/span&gt;
+    &lt;/auro-counter&gt;
+  &lt;/auro-counter-group&gt;
+&lt;/div&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### auro-counter
+
+#### description
+
+<p>Short supporting text shown below the label, such as "18 years or older". Screen readers read it as part of the counter's name.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/description.html) -->
+<!-- The below content is automatically added from ./../apiExamples/description.html -->
+<auro-counter>
+    Adults
+<span slot="ariaLabel.minus">Remove adult</span>
+<span slot="ariaLabel.plus">Add adult</span>
+<span slot="description">18 years or older</span>
+</auro-counter>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/description.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/description.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-counter&gt;
+  Adults
+  &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
+  &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
+  &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
+&lt;/auro-counter&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+#### helpText
+
+<p>Extra guidance shown below the counter. An error message replaces it while the counter is invalid.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/counter-helptext.html) -->
+<!-- The below content is automatically added from ./../apiExamples/counter-helptext.html -->
+<auro-counter>
+    Adults
+<span slot="ariaLabel.minus">Remove adult</span>
+<span slot="ariaLabel.plus">Add adult</span>
+<span slot="helpText">This is help text for the counter</span>
+</auro-counter>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/counter-helptext.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/counter-helptext.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-counter&gt;
+  Adults
+  &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
+  &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
+  &lt;span slot="helpText"&gt;This is help text for the counter&lt;/span&gt;
+&lt;/auro-counter&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## CSS shadow part examples
+
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
+<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
+<style>
+    #cssPartsCounter auro-counter::part(counterControl) {
+      border: 2px dashed purple;
+      border-radius: 8px;
+      padding: 0.5rem;
+    }
+
+    #cssPartsCounter auro-counter::part(controlMinus),
+    #cssPartsCounter auro-counter::part(controlPlus) {
+      background-color: #e8d5f5;
+    }
+</style>
+<auro-counter-group id="cssPartsCounter">
+<auro-counter>
+      Adults
+<span slot="ariaLabel.minus">Remove adult</span>
+<span slot="ariaLabel.plus">Add adult</span>
+<span slot="description">18 years or older</span>
+</auro-counter>
+<auro-counter>
+      Children
+<span slot="ariaLabel.minus">Remove child</span>
+<span slot="ariaLabel.plus">Add child</span>
+<span slot="description">2–17 years</span>
+</auro-counter>
+</auro-counter-group>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
+
+<pre class="language-html"><code class="language-html">&lt;style&gt;
+  #cssPartsCounter auro-counter::part(counterControl) {
+    border: 2px dashed purple;
+    border-radius: 8px;
+    padding: 0.5rem;
+  }
+&#10;  #cssPartsCounter auro-counter::part(controlMinus),
+  #cssPartsCounter auro-counter::part(controlPlus) {
+    background-color: #e8d5f5;
+  }
+&lt;/style&gt;
+&lt;auro-counter-group id="cssPartsCounter"&gt;
+  &lt;auro-counter&gt;
+    Adults
+    &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
+    &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
+  &lt;/auro-counter&gt;
+  &lt;auro-counter&gt;
+    Children
+    &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
+    &lt;span slot="description"&gt;2–17 years&lt;/span&gt;
+  &lt;/auro-counter&gt;
+&lt;/auro-counter-group&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Common usage patterns
+
+### Standalone counter
+
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic-standalone.html) -->
+<!-- The below content is automatically added from ./../apiExamples/basic-standalone.html -->
+<auro-counter>
+    Adults
+<span slot="ariaLabel.minus">Remove adult</span>
+<span slot="ariaLabel.plus">Add adult</span>
+</auro-counter>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic-standalone.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/basic-standalone.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-counter&gt;
+  Adults
+  &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
+  &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
+&lt;/auro-counter&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Dropdown counter
+
+<p>As a user, I want a compact dropdown that expands to reveal counter options, saving space in forms.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/dropdown.html) -->
+<!-- The below content is automatically added from ./../apiExamples/dropdown.html -->
+<auro-counter-group isDropdown>
+<span slot="ariaLabel.bib.close">Close popup</span>
+<span slot="bib.fullscreen.headline">Passengers</span>
+<div slot="label">Passengers</div>
+<auro-counter>
+      Adults
+<span slot="ariaLabel.minus">Remove adult</span>
+<span slot="ariaLabel.plus">Add adult</span>
+<span slot="description">18 years or older</span>
+</auro-counter>
+<auro-counter>
+      Children
+<span slot="ariaLabel.minus">Remove child</span>
+<span slot="ariaLabel.plus">Add child</span>
+<span slot="description">Under 17 years old. Restrictions apply if traveling without an adult.</span>
+</auro-counter>
+<auro-counter>
+      Lap infants
+<span slot="ariaLabel.minus">Remove lap infant</span>
+<span slot="ariaLabel.plus">Add lap infant</span>
+<span slot="description">Under 2 years</span>
+</auro-counter>
+</auro-counter-group>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/dropdown.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/dropdown.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-counter-group isDropdown&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close popup&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Passengers&lt;/span&gt;
+  &lt;div slot="label"&gt;Passengers&lt;/div&gt;
+  &lt;auro-counter&gt;
+    Adults
+    &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
+    &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
+  &lt;/auro-counter&gt;
+  &lt;auro-counter&gt;
+    Children
+    &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
+    &lt;span slot="description"&gt;Under 17 years old. Restrictions apply if traveling without an adult.&lt;/span&gt;
+  &lt;/auro-counter&gt;
+  &lt;auro-counter&gt;
+    Lap infants
+    &lt;span slot="ariaLabel.minus"&gt;Remove lap infant&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add lap infant&lt;/span&gt;
+    &lt;span slot="description"&gt;Under 2 years&lt;/span&gt;
+  &lt;/auro-counter&gt;
+&lt;/auro-counter-group&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Restyle with CSS custom properties
+
+Restyle the component by changing the values of the following tokens.
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
+<!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
+
+<pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
+&#10;:host(:not([ondark])),
+:host(:not([appearance="inverse"])) {
+  /* Snowflake Dropdown Tokens */
+  --ds-auro-counter-border-color: var(--ds-basic-color-border-bold, #{v.$ds-basic-color-border-bold});
+  --ds-auro-counter-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-counter-label-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-counter-placeholder-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-counter-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-counter-error-icon-color: var(--ds-basic-color-status-error, #{v.$ds-basic-color-status-error});
+  --ds-auro-counter-outline-color: transparent;
+&#10;  /* Classic Tokens */
+  --ds-auro-counter-control-background-color: var(--ds-advanced-color-button-tertiary-background, #{v.$ds-advanced-color-button-tertiary-background});
+  --ds-auro-counter-control-border-color: var(--ds-advanced-color-state-focused, #{v.$ds-advanced-color-state-focused});
+  --ds-auro-counter-description-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-counter-icon-color: var(--ds-advanced-color-button-tertiary-text, #{v.$ds-advanced-color-button-tertiary-text});
+  --ds-auro-counter-quantity-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-counter-divider-color: var(--ds-basic-color-border-divider, #{v.$ds-basic-color-border-divider});
+}
+&#10;:host([ondark]),
+:host([appearance="inverse"]) {
+  /* Snowflake Dropdown Tokens */
+  --ds-auro-counter-border-color: var(--ds-basic-color-border-inverse, #{v.$ds-basic-color-border-inverse});
+  --ds-auro-counter-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-counter-label-text-color: var(--ds-basic-color-texticon-inverse-muted, #{v.$ds-basic-color-texticon-inverse-muted});
+  --ds-auro-counter-placeholder-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
+  --ds-auro-counter-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
+  --ds-auro-counter-error-icon-color: var(--ds-advanced-color-state-error-inverse, #{v.$ds-advanced-color-state-error-inverse});
+  --ds-auro-counter-outline-color: transparent;
+&#10;  /* Classic Tokens */
+  --ds-auro-counter-control-background-color: var(--ds-advanced-color-button-tertiary-background-inverse, #{v.$ds-advanced-color-button-tertiary-background-inverse});
+  --ds-auro-counter-control-border-color: var(--ds-advanced-color-state-focused-inverse, #{v.$ds-advanced-color-state-focused-inverse});
+  --ds-auro-counter-description-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-counter-icon-color: var(--ds-advanced-color-button-tertiary-text-inverse, #{v.$ds-advanced-color-button-tertiary-text-inverse});
+  --ds-auro-counter-quantity-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-counter-divider-color: var(--ds-basic-color-border-divider-inverse, #{v.$ds-basic-color-border-divider-inverse});
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<p>The following example overrides some of these tokens.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
+<!-- The below content is automatically added from ./../apiExamples/custom-tokens.html -->
+<style>
+    #customTokensCounter auro-counter {
+      --ds-auro-counter-control-background-color: #e8d5f5;
+      --ds-auro-counter-control-border-color: #7b2d8e;
+      --ds-auro-counter-icon-color: #7b2d8e;
+      --ds-auro-counter-quantity-text-color: #7b2d8e;
+      --ds-auro-counter-divider-color: #c9a4db;
+    }
+</style>
+<auro-counter-group id="customTokensCounter">
+<auro-counter>
+      Adults
+<span slot="ariaLabel.minus">Remove adult</span>
+<span slot="ariaLabel.plus">Add adult</span>
+<span slot="description">18 years or older</span>
+</auro-counter>
+<auro-counter>
+      Children
+<span slot="ariaLabel.minus">Remove child</span>
+<span slot="ariaLabel.plus">Add child</span>
+<span slot="description">2–17 years</span>
+</auro-counter>
+</auro-counter-group>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/custom-tokens.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/custom-tokens.html -->
+
+<pre class="language-html"><code class="language-html">&lt;style&gt;
+  #customTokensCounter auro-counter {
+    --ds-auro-counter-control-background-color: #e8d5f5;
+    --ds-auro-counter-control-border-color: #7b2d8e;
+    --ds-auro-counter-icon-color: #7b2d8e;
+    --ds-auro-counter-quantity-text-color: #7b2d8e;
+    --ds-auro-counter-divider-color: #c9a4db;
+  }
+&lt;/style&gt;
+&lt;auro-counter-group id="customTokensCounter"&gt;
+  &lt;auro-counter&gt;
+    Adults
+    &lt;span slot="ariaLabel.minus"&gt;Remove adult&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add adult&lt;/span&gt;
+    &lt;span slot="description"&gt;18 years or older&lt;/span&gt;
+  &lt;/auro-counter&gt;
+  &lt;auro-counter&gt;
+    Children
+    &lt;span slot="ariaLabel.minus"&gt;Remove child&lt;/span&gt;
+    &lt;span slot="ariaLabel.plus"&gt;Add child&lt;/span&gt;
+    &lt;span slot="description"&gt;2–17 years&lt;/span&gt;
   &lt;/auro-counter&gt;
 &lt;/auro-counter-group&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->

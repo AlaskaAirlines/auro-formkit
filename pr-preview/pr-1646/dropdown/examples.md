@@ -2,9 +2,7 @@
      examples are also shown, with more context, on the Overview, Getting started,
      Customize and Design pages. Add a new example here and to the page it belongs on. -->
 
-## User stories
-
-### Text trigger
+## Basic
 
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
@@ -31,207 +29,7 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-### Icon trigger
-
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic-icon.html) -->
-<!-- The below content is automatically added from ./../apiExamples/basic-icon.html -->
-<auro-dropdown>
-    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-<div slot="trigger">
-<auro-icon
-        category="interface"
-        name="arrow-down">Show flight details</auro-icon>
-</div>
-</auro-dropdown>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic-icon.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/basic-icon.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-dropdown&gt;
-  Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-  &lt;div slot="trigger"&gt;
-    &lt;auro-icon
-      category="interface"
-      name="arrow-down"&gt;Show flight details&lt;/auro-icon&gt;
-  &lt;/div&gt;
-&lt;/auro-dropdown&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Button trigger
-
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic-button.html) -->
-<!-- The below content is automatically added from ./../apiExamples/basic-button.html -->
-<auro-dropdown>
-    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-<div slot="trigger">
-<auro-button>
-        Flight details
-</auro-button>
-</div>
-</auro-dropdown>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic-button.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/basic-button.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-dropdown&gt;
-  Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-  &lt;div slot="trigger"&gt;
-    &lt;auro-button&gt;
-      Flight details
-    &lt;/auro-button&gt;
-  &lt;/div&gt;
-&lt;/auro-dropdown&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Slots
-
-### Help text
-
-<p>Content in the <code>helpText</code> slot appears below the trigger, aligned to the left, or centered in the <code>snowflake</code> layout.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/help-text.html) -->
-<!-- The below content is automatically added from ./../apiExamples/help-text.html -->
-<auro-dropdown>
-    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-<span slot="helpText">
-      Times are local to each airport
-</span>
-<div slot="trigger">
-      Flight details
-</div>
-</auro-dropdown>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/help-text.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/help-text.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-dropdown&gt;
-  Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-  &lt;span slot="helpText"&gt;
-    Times are local to each airport
-  &lt;/span&gt;
-  &lt;div slot="trigger"&gt;
-    Flight details
-  &lt;/div&gt;
-&lt;/auro-dropdown&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Functions
-
-### show()
-
-<p>Use the <code>show()</code> method to programmatically open the dropdown.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/programmatically-show.html) -->
-<!-- The below content is automatically added from ./../apiExamples/programmatically-show.html -->
-<auro-input id="showExampleTriggerInput" required>
-<span slot="label">Enter a value to show the dropdown</span>
-</auro-input>
-<br />
-<auro-dropdown id="showMethodExample" layout="classic" shape="classic" size="lg">
-<p>
-      Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-</p>
-<span slot="trigger">Flight details</span>
-</auro-dropdown>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatically-show.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/programmatically-show.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-input id="showExampleTriggerInput" required&gt;
-  &lt;span slot="label"&gt;Enter a value to show the dropdown&lt;/span&gt;
-&lt;/auro-input&gt;
-&lt;br /&gt;
-&lt;auro-dropdown id="showMethodExample" layout="classic" shape="classic" size="lg"&gt;
-  &lt;p&gt;
-    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-  &lt;/p&gt;
-  &lt;span slot="trigger"&gt;Flight details&lt;/span&gt;
-&lt;/auro-dropdown&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatically-show.js) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/programmatically-show.js -->
-
-<pre class="language-js"><code class="language-js">export function showExample() {
-  const triggerInput = document.querySelector('#showExampleTriggerInput');
-  const dropdownElem = document.querySelector('#showMethodExample');
-&#10;  triggerInput.addEventListener('keydown', () =&gt; {
-    dropdownElem.show();
-  });
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### hide()
-
-<p>Use the <code>hide()</code> method to programmatically close the dropdown.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/programmatically-hide.html) -->
-<!-- The below content is automatically added from ./../apiExamples/programmatically-hide.html -->
-<auro-dropdown id="hideExample" layout="classic" shape="classic" size="lg">
-<p>
-      Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-</p>
-<div style="padding: var(--ds-size-150);">
-<auro-button id="hideExampleBtn">
-        Hide dropdown
-</auro-button>
-</div>
-<span slot="trigger">
-      Flight details
-</span>
-</auro-dropdown>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatically-hide.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/programmatically-hide.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-dropdown id="hideExample" layout="classic" shape="classic" size="lg"&gt;
-  &lt;p&gt;
-    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-  &lt;/p&gt;
-  &lt;div style="padding: var(--ds-size-150);"&gt;
-    &lt;auro-button id="hideExampleBtn"&gt;
-      Hide dropdown
-    &lt;/auro-button&gt;
-  &lt;/div&gt;
-  &lt;span slot="trigger"&gt;
-    Flight details
-  &lt;/span&gt;
-&lt;/auro-dropdown&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatically-hide.js) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/programmatically-hide.js -->
-
-<pre class="language-js"><code class="language-js">export function hideExample() {
-  const btn = document.querySelector('#hideExampleBtn');
-  const dropdown = document.querySelector('#hideExample');
-&#10;  btn.addEventListener('click', () =&gt; {
-    dropdown.hide();
-  });
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Appearance
+## Property and attribute examples
 
 ### Light vs. dark background
 
@@ -254,194 +52,6 @@
 
 <pre class="language-html"><code class="language-html">&lt;auro-dropdown appearance="inverse"&gt;
   Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-  &lt;div slot="trigger"&gt;
-    Flight details
-  &lt;/div&gt;
-&lt;/auro-dropdown&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Tokens
-
-<p>Restyle the component by overriding the following CSS custom properties (design tokens).</p>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
-<!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
-<pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
-@use "@aurodesignsystem/design-tokens/dist/legacy/auro-classic/SCSSVariables" as vac;
-&#10;:host(:not([ondark])),
-:host(:not([appearance="inverse"])) {
-  --ds-auro-dropdown-label-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
-  --ds-auro-dropdown-trigger-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
-  --ds-auro-dropdown-trigger-hover-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
-  --ds-auro-dropdown-trigger-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
-  --ds-auro-dropdown-trigger-border-color: var(--ds-basic-color-border-bold, #{v.$ds-basic-color-border-bold});
-  --ds-auro-dropdown-trigger-outline-color: transparent;
-  --ds-auro-dropdown-trigger-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
-  --ds-auro-dropdownbib-boxshadow-color: var(--ds-elevation-200, #{vac.$ds-elevation-200});
-  --ds-auro-dropdownbib-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
-  --ds-auro-dropdownbib-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
-  --ds-auro-dropdownbib-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
-}
-&#10;:host([ondark]),
-:host([appearance="inverse"]) {
-  --ds-auro-dropdown-label-text-color: var(--ds-basic-color-texticon-inverse-muted, #{v.$ds-basic-color-texticon-inverse-muted});
-  --ds-auro-dropdown-trigger-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
-  --ds-auro-dropdown-trigger-hover-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
-  --ds-auro-dropdown-trigger-container-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
-  --ds-auro-dropdown-trigger-border-color: var(--ds-basic-color-border-inverse, #{v.$ds-basic-color-border-inverse});
-  --ds-auro-dropdown-trigger-outline-color: transparent;
-  --ds-auro-dropdown-trigger-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
-  --ds-auro-dropdownbib-boxshadow-color: var(--ds-elevation-200, #{vac.$ds-elevation-200});
-  --ds-auro-dropdownbib-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
-  --ds-auro-dropdownbib-container-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
-  --ds-auro-dropdownbib-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
-<!-- The below content is automatically added from ./../apiExamples/custom-tokens.html -->
-<style>
-    #customTokensDropdown {
-      --ds-auro-dropdown-label-text-color: #5b1a6e;
-      --ds-auro-dropdown-trigger-background-color: #e8d5f5;
-      --ds-auro-dropdown-trigger-hover-background-color: #d4b8e8;
-      --ds-auro-dropdown-trigger-container-color: #f3eaf8;
-      --ds-auro-dropdown-trigger-border-color: #7b2d8e;
-      --ds-auro-dropdown-trigger-outline-color: #c9a4db;
-      --ds-auro-dropdown-trigger-text-color: #7b2d8e;
-      --ds-auro-dropdownbib-boxshadow-color: rgba(123, 45, 142, 0.3);
-      --ds-auro-dropdownbib-background-color: #f3eaf8;
-      --ds-auro-dropdownbib-container-color: #f3eaf8;
-      --ds-auro-dropdownbib-text-color: #5b1a6e;
-    }
-</style>
-<auro-dropdown id="customTokensDropdown" layout="classic" shape="classic" size="lg" chevron>
-<div style="padding: var(--ds-size-150);">
-      Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-</div>
-<span slot="helpText">Times are local to each airport</span>
-<div slot="trigger">
-      Flight details
-</div>
-</auro-dropdown>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/custom-tokens.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/custom-tokens.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
-  #customTokensDropdown {
-    --ds-auro-dropdown-label-text-color: #5b1a6e;
-    --ds-auro-dropdown-trigger-background-color: #e8d5f5;
-    --ds-auro-dropdown-trigger-hover-background-color: #d4b8e8;
-    --ds-auro-dropdown-trigger-container-color: #f3eaf8;
-    --ds-auro-dropdown-trigger-border-color: #7b2d8e;
-    --ds-auro-dropdown-trigger-outline-color: #c9a4db;
-    --ds-auro-dropdown-trigger-text-color: #7b2d8e;
-    --ds-auro-dropdownbib-boxshadow-color: rgba(123, 45, 142, 0.3);
-    --ds-auro-dropdownbib-background-color: #f3eaf8;
-    --ds-auro-dropdownbib-container-color: #f3eaf8;
-    --ds-auro-dropdownbib-text-color: #5b1a6e;
-  }
-&lt;/style&gt;
-&lt;auro-dropdown id="customTokensDropdown" layout="classic" shape="classic" size="lg" chevron&gt;
-  &lt;div style="padding: var(--ds-size-150);"&gt;
-    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-  &lt;/div&gt;
-  &lt;span slot="helpText"&gt;Times are local to each airport&lt;/span&gt;
-  &lt;div slot="trigger"&gt;
-    Flight details
-  &lt;/div&gt;
-&lt;/auro-dropdown&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### CSS shadow parts
-
-<p>The following CSS shadow parts are available for styling:</p>
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>chevron</code></td>
-<td>The container for the icon that shows whether the bib is open. Exists only when <code>chevron</code> is set.</td>
-</tr>
-<tr>
-<td><code>helpText</code></td>
-<td>The help text container. Not currently rendered, so styles set on it have no effect; style the content in the <code>helpText</code> slot instead.</td>
-</tr>
-<tr>
-<td><code>size</code></td>
-<td>A hidden sizing element whose <code>width</code>, <code>height</code>, <code>max-width</code>, and <code>max-height</code> are copied to the bib. Applies only when <code>matchWidth</code> is set.</td>
-</tr>
-<tr>
-<td><code>trigger</code></td>
-<td>The trigger content container. Not currently rendered, so styles set on it have no effect; use <code>wrapper</code> instead.</td>
-</tr>
-<tr>
-<td><code>wrapper</code></td>
-<td>The trigger wrapper element surrounding the trigger content and chevron.</td>
-</tr>
-</tbody>
-</table>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
-<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
-<style>
-    #cssPartsDropdown::part(wrapper) {
-      border: 2px dashed #7b2d8e;
-      border-radius: 8px;
-      padding: var(--ds-size-100);
-    }
-    #cssPartsDropdown::part(chevron) {
-      color: #7b2d8e;
-    }
-    #cssPartsDropdown::part(size) {
-      max-height: 200px;
-    }
-</style>
-<auro-dropdown id="cssPartsDropdown" layout="classic" shape="classic" size="lg" chevron matchWidth>
-<div style="padding: var(--ds-size-150);">
-      Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-</div>
-<span slot="helpText">Times are local to each airport</span>
-<div slot="trigger">
-      Flight details
-</div>
-</auro-dropdown>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
-  #cssPartsDropdown::part(wrapper) {
-    border: 2px dashed #7b2d8e;
-    border-radius: 8px;
-    padding: var(--ds-size-100);
-  }
-  #cssPartsDropdown::part(chevron) {
-    color: #7b2d8e;
-  }
-  #cssPartsDropdown::part(size) {
-    max-height: 200px;
-  }
-&lt;/style&gt;
-&lt;auro-dropdown id="cssPartsDropdown" layout="classic" shape="classic" size="lg" chevron matchWidth&gt;
-  &lt;div style="padding: var(--ds-size-150);"&gt;
-    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
-  &lt;/div&gt;
-  &lt;span slot="helpText"&gt;Times are local to each airport&lt;/span&gt;
   &lt;div slot="trigger"&gt;
     Flight details
   &lt;/div&gt;
@@ -739,8 +349,6 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## Behavior
-
 ### Chevron
 
 <p>Use the <code>chevron</code> attribute to show a chevron on the trigger that points up while the bib is open and down while it's closed.</p>
@@ -957,8 +565,6 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## Design
-
 ### Shape, size, and layout support
 
 #### Classic layout
@@ -1118,6 +724,368 @@
   &lt;span slot="helpText"&gt;
     Include everyone on the trip, including children
   &lt;/span&gt;
+&lt;/auro-dropdown&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Method examples
+
+### show()
+
+<p>Use the <code>show()</code> method to programmatically open the dropdown.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/programmatically-show.html) -->
+<!-- The below content is automatically added from ./../apiExamples/programmatically-show.html -->
+<auro-input id="showExampleTriggerInput" required>
+<span slot="label">Enter a value to show the dropdown</span>
+</auro-input>
+<br />
+<auro-dropdown id="showMethodExample" layout="classic" shape="classic" size="lg">
+<p>
+      Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+</p>
+<span slot="trigger">Flight details</span>
+</auro-dropdown>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatically-show.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/programmatically-show.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-input id="showExampleTriggerInput" required&gt;
+  &lt;span slot="label"&gt;Enter a value to show the dropdown&lt;/span&gt;
+&lt;/auro-input&gt;
+&lt;br /&gt;
+&lt;auro-dropdown id="showMethodExample" layout="classic" shape="classic" size="lg"&gt;
+  &lt;p&gt;
+    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+  &lt;/p&gt;
+  &lt;span slot="trigger"&gt;Flight details&lt;/span&gt;
+&lt;/auro-dropdown&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatically-show.js) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/programmatically-show.js -->
+
+<pre class="language-js"><code class="language-js">export function showExample() {
+  const triggerInput = document.querySelector('#showExampleTriggerInput');
+  const dropdownElem = document.querySelector('#showMethodExample');
+&#10;  triggerInput.addEventListener('keydown', () =&gt; {
+    dropdownElem.show();
+  });
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### hide()
+
+<p>Use the <code>hide()</code> method to programmatically close the dropdown.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/programmatically-hide.html) -->
+<!-- The below content is automatically added from ./../apiExamples/programmatically-hide.html -->
+<auro-dropdown id="hideExample" layout="classic" shape="classic" size="lg">
+<p>
+      Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+</p>
+<div style="padding: var(--ds-size-150);">
+<auro-button id="hideExampleBtn">
+        Hide dropdown
+</auro-button>
+</div>
+<span slot="trigger">
+      Flight details
+</span>
+</auro-dropdown>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatically-hide.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/programmatically-hide.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-dropdown id="hideExample" layout="classic" shape="classic" size="lg"&gt;
+  &lt;p&gt;
+    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+  &lt;/p&gt;
+  &lt;div style="padding: var(--ds-size-150);"&gt;
+    &lt;auro-button id="hideExampleBtn"&gt;
+      Hide dropdown
+    &lt;/auro-button&gt;
+  &lt;/div&gt;
+  &lt;span slot="trigger"&gt;
+    Flight details
+  &lt;/span&gt;
+&lt;/auro-dropdown&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/programmatically-hide.js) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/programmatically-hide.js -->
+
+<pre class="language-js"><code class="language-js">export function hideExample() {
+  const btn = document.querySelector('#hideExampleBtn');
+  const dropdown = document.querySelector('#hideExample');
+&#10;  btn.addEventListener('click', () =&gt; {
+    dropdown.hide();
+  });
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Slot examples
+
+### Help text
+
+<p>Content in the <code>helpText</code> slot appears below the trigger, aligned to the left, or centered in the <code>snowflake</code> layout.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/help-text.html) -->
+<!-- The below content is automatically added from ./../apiExamples/help-text.html -->
+<auro-dropdown>
+    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+<span slot="helpText">
+      Times are local to each airport
+</span>
+<div slot="trigger">
+      Flight details
+</div>
+</auro-dropdown>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/help-text.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/help-text.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-dropdown&gt;
+  Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+  &lt;span slot="helpText"&gt;
+    Times are local to each airport
+  &lt;/span&gt;
+  &lt;div slot="trigger"&gt;
+    Flight details
+  &lt;/div&gt;
+&lt;/auro-dropdown&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## CSS shadow part examples
+
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
+<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
+<style>
+    #cssPartsDropdown::part(wrapper) {
+      border: 2px dashed #7b2d8e;
+      border-radius: 8px;
+      padding: var(--ds-size-100);
+    }
+    #cssPartsDropdown::part(chevron) {
+      color: #7b2d8e;
+    }
+    #cssPartsDropdown::part(size) {
+      max-height: 200px;
+    }
+</style>
+<auro-dropdown id="cssPartsDropdown" layout="classic" shape="classic" size="lg" chevron matchWidth>
+<div style="padding: var(--ds-size-150);">
+      Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+</div>
+<span slot="helpText">Times are local to each airport</span>
+<div slot="trigger">
+      Flight details
+</div>
+</auro-dropdown>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
+
+<pre class="language-html"><code class="language-html">&lt;style&gt;
+  #cssPartsDropdown::part(wrapper) {
+    border: 2px dashed #7b2d8e;
+    border-radius: 8px;
+    padding: var(--ds-size-100);
+  }
+  #cssPartsDropdown::part(chevron) {
+    color: #7b2d8e;
+  }
+  #cssPartsDropdown::part(size) {
+    max-height: 200px;
+  }
+&lt;/style&gt;
+&lt;auro-dropdown id="cssPartsDropdown" layout="classic" shape="classic" size="lg" chevron matchWidth&gt;
+  &lt;div style="padding: var(--ds-size-150);"&gt;
+    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+  &lt;/div&gt;
+  &lt;span slot="helpText"&gt;Times are local to each airport&lt;/span&gt;
+  &lt;div slot="trigger"&gt;
+    Flight details
+  &lt;/div&gt;
+&lt;/auro-dropdown&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Common usage patterns
+
+### Icon trigger
+
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic-icon.html) -->
+<!-- The below content is automatically added from ./../apiExamples/basic-icon.html -->
+<auro-dropdown>
+    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+<div slot="trigger">
+<auro-icon
+        category="interface"
+        name="arrow-down">Show flight details</auro-icon>
+</div>
+</auro-dropdown>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic-icon.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/basic-icon.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-dropdown&gt;
+  Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+  &lt;div slot="trigger"&gt;
+    &lt;auro-icon
+      category="interface"
+      name="arrow-down"&gt;Show flight details&lt;/auro-icon&gt;
+  &lt;/div&gt;
+&lt;/auro-dropdown&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Button trigger
+
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic-button.html) -->
+<!-- The below content is automatically added from ./../apiExamples/basic-button.html -->
+<auro-dropdown>
+    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+<div slot="trigger">
+<auro-button>
+        Flight details
+</auro-button>
+</div>
+</auro-dropdown>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic-button.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/basic-button.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-dropdown&gt;
+  Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+  &lt;div slot="trigger"&gt;
+    &lt;auro-button&gt;
+      Flight details
+    &lt;/auro-button&gt;
+  &lt;/div&gt;
+&lt;/auro-dropdown&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Restyle with CSS custom properties
+
+Restyle the component by changing the values of the following tokens.
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
+<!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
+
+<pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
+@use "@aurodesignsystem/design-tokens/dist/legacy/auro-classic/SCSSVariables" as vac;
+&#10;:host(:not([ondark])),
+:host(:not([appearance="inverse"])) {
+  --ds-auro-dropdown-label-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-dropdown-trigger-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdown-trigger-hover-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdown-trigger-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdown-trigger-border-color: var(--ds-basic-color-border-bold, #{v.$ds-basic-color-border-bold});
+  --ds-auro-dropdown-trigger-outline-color: transparent;
+  --ds-auro-dropdown-trigger-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-dropdownbib-boxshadow-color: var(--ds-elevation-200, #{vac.$ds-elevation-200});
+  --ds-auro-dropdownbib-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdownbib-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdownbib-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+}
+&#10;:host([ondark]),
+:host([appearance="inverse"]) {
+  --ds-auro-dropdown-label-text-color: var(--ds-basic-color-texticon-inverse-muted, #{v.$ds-basic-color-texticon-inverse-muted});
+  --ds-auro-dropdown-trigger-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdown-trigger-hover-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdown-trigger-container-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdown-trigger-border-color: var(--ds-basic-color-border-inverse, #{v.$ds-basic-color-border-inverse});
+  --ds-auro-dropdown-trigger-outline-color: transparent;
+  --ds-auro-dropdown-trigger-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
+  --ds-auro-dropdownbib-boxshadow-color: var(--ds-elevation-200, #{vac.$ds-elevation-200});
+  --ds-auro-dropdownbib-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdownbib-container-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdownbib-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<p>The following example overrides some of these tokens.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/custom-tokens.html) -->
+<!-- The below content is automatically added from ./../apiExamples/custom-tokens.html -->
+<style>
+    #customTokensDropdown {
+      --ds-auro-dropdown-label-text-color: #5b1a6e;
+      --ds-auro-dropdown-trigger-background-color: #e8d5f5;
+      --ds-auro-dropdown-trigger-hover-background-color: #d4b8e8;
+      --ds-auro-dropdown-trigger-container-color: #f3eaf8;
+      --ds-auro-dropdown-trigger-border-color: #7b2d8e;
+      --ds-auro-dropdown-trigger-outline-color: #c9a4db;
+      --ds-auro-dropdown-trigger-text-color: #7b2d8e;
+      --ds-auro-dropdownbib-boxshadow-color: rgba(123, 45, 142, 0.3);
+      --ds-auro-dropdownbib-background-color: #f3eaf8;
+      --ds-auro-dropdownbib-container-color: #f3eaf8;
+      --ds-auro-dropdownbib-text-color: #5b1a6e;
+    }
+</style>
+<auro-dropdown id="customTokensDropdown" layout="classic" shape="classic" size="lg" chevron>
+<div style="padding: var(--ds-size-150);">
+      Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+</div>
+<span slot="helpText">Times are local to each airport</span>
+<div slot="trigger">
+      Flight details
+</div>
+</auro-dropdown>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/custom-tokens.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/custom-tokens.html -->
+
+<pre class="language-html"><code class="language-html">&lt;style&gt;
+  #customTokensDropdown {
+    --ds-auro-dropdown-label-text-color: #5b1a6e;
+    --ds-auro-dropdown-trigger-background-color: #e8d5f5;
+    --ds-auro-dropdown-trigger-hover-background-color: #d4b8e8;
+    --ds-auro-dropdown-trigger-container-color: #f3eaf8;
+    --ds-auro-dropdown-trigger-border-color: #7b2d8e;
+    --ds-auro-dropdown-trigger-outline-color: #c9a4db;
+    --ds-auro-dropdown-trigger-text-color: #7b2d8e;
+    --ds-auro-dropdownbib-boxshadow-color: rgba(123, 45, 142, 0.3);
+    --ds-auro-dropdownbib-background-color: #f3eaf8;
+    --ds-auro-dropdownbib-container-color: #f3eaf8;
+    --ds-auro-dropdownbib-text-color: #5b1a6e;
+  }
+&lt;/style&gt;
+&lt;auro-dropdown id="customTokensDropdown" layout="classic" shape="classic" size="lg" chevron&gt;
+  &lt;div style="padding: var(--ds-size-150);"&gt;
+    Seattle (SEA) to Anchorage (ANC), departs 8:15 AM
+  &lt;/div&gt;
+  &lt;span slot="helpText"&gt;Times are local to each airport&lt;/span&gt;
+  &lt;div slot="trigger"&gt;
+    Flight details
+  &lt;/div&gt;
 &lt;/auro-dropdown&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>

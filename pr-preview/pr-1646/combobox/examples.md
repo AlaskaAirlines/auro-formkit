@@ -4,6 +4,19 @@
 
 ## Basic
 
+<p><code>&lt;auro-combobox&gt;</code> combines a text input with a filterable dropdown menu, letting users either type a value or pick one from a list. As the user types, the menu narrows to show only matching options.</p>
+<p>The component supports two modes:</p>
+<ul>
+<li><strong>Suggestion (default)</strong>: The user may type any value. The menu provides suggestions but doesn't restrict input.</li>
+<li><strong>Filter</strong>: Typing filters the available options and sets the component's <code>value</code> to the typed text, but the input isn't valid until the user selects a menu option. Validation reports <code>valueMissing</code> until the typed value matches a chosen option.</li>
+</ul>
+<p>Common use cases:</p>
+<ul>
+<li><strong>Airport or city search</strong>: Type a city name or airport code to filter a long list of destinations.</li>
+<li><strong>Country or region selection</strong>: Quickly find and select from a large set of geographic options.</li>
+<li><strong>Autocomplete fields</strong>: Provide type-ahead suggestions for form fields where the set of valid values is known.</li>
+<li><strong>Search with suggestions</strong>: Offer recommended results while still allowing freeform input.</li>
+</ul>
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
 <!-- The below content is automatically added from ./../apiExamples/basic.html -->
@@ -45,211 +58,7 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## User stories
-
-### Swap values between two comboboxes
-
-<p>Two combobox instances can have their values swapped programmatically. This is a common pattern in travel search forms where the user needs to reverse origin and destination.</p>
-<ol>
-<li>Select a value in one or both comboboxes.</li>
-<li>Click the swap button between them.
-<p>The values of the two comboboxes are exchanged. Each combobox updates its input and selected option to reflect the other's previous value.</p>
-</li>
-</ol>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/swap-value.html) -->
-<!-- The below content is automatically added from ./../apiExamples/swap-value.html -->
-<div id="swapExample">
-<auro-combobox id="swapExampleLeft">
-<span slot="bib.fullscreen.headline">Left combobox header</span>
-<span slot="label">Name</span>
-<span slot="ariaLabel.input.clear">Clear name</span>
-<span slot="ariaLabel.bib.close">Close combobox</span>
-<auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
-<auro-menuoption static nomatch>No matching option</auro-menuoption>
-</auro-menu>
-</auro-combobox>
-<auro-button id="swapExampleBtn" shape="circle">
-<span slot="ariaLabel">Swap values</span>
-<auro-icon
-        customColor
-        category="terminal" 
-        name="round-trip-arrows">
-</auro-icon>
-</auro-button>
-<auro-combobox id="swapExampleRight">
-<span slot="bib.fullscreen.headline">Right combobox header</span>
-<span slot="label">Name</span>
-<span slot="ariaLabel.input.clear">Clear name</span>
-<span slot="ariaLabel.bib.close">Close combobox</span>
-<auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
-<auro-menuoption static nomatch>No matching option</auro-menuoption>
-</auro-menu>
-</auro-combobox>
-</div>
-<style>
-    #swapExample {
-      display: flex;
-      flex-direction: row;
-      align-items: center;
-    }
-    #swapExampleLeft,
-    #swapExampleRight {
-      flex: 1;
-    }
-    #swapExampleBtn {
-      margin: 0 5px;
-    }
-</style>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/swap-value.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/swap-value.html -->
-
-<pre class="language-html"><code class="language-html">&lt;div id="swapExample"&gt;
-  &lt;auro-combobox id="swapExampleLeft"&gt;
-    &lt;span slot="bib.fullscreen.headline"&gt;Left combobox header&lt;/span&gt;
-    &lt;span slot="label"&gt;Name&lt;/span&gt;
-    &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
-    &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
-    &lt;auro-menu&gt;
-      &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
-    &lt;/auro-menu&gt;
-  &lt;/auro-combobox&gt;
-  &lt;auro-button id="swapExampleBtn" shape="circle"&gt;
-    &lt;span slot="ariaLabel"&gt;Swap values&lt;/span&gt;
-    &lt;auro-icon
-      customColor
-      category="terminal" 
-      name="round-trip-arrows"&gt;
-    &lt;/auro-icon&gt;
-  &lt;/auro-button&gt;
-  &lt;auro-combobox id="swapExampleRight"&gt;
-    &lt;span slot="bib.fullscreen.headline"&gt;Right combobox header&lt;/span&gt;
-    &lt;span slot="label"&gt;Name&lt;/span&gt;
-    &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
-    &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
-    &lt;auro-menu&gt;
-      &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
-    &lt;/auro-menu&gt;
-  &lt;/auro-combobox&gt;
-&lt;/div&gt;
-&lt;style&gt;
-  #swapExample {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-  }
-  #swapExampleLeft,
-  #swapExampleRight {
-    flex: 1;
-  }
-  #swapExampleBtn {
-    margin: 0 5px;
-  }
-&lt;/style&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/swap-value.js) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/swap-value.js -->
-
-<pre class="language-js"><code class="language-js">export function swapValueExample() {
-  const btn = document.querySelector('#swapExampleBtn');
-  const comboboxOne = document.querySelector('#swapExampleLeft');
-  const comboboxTwo = document.querySelector('#swapExampleRight');
-&#10;  btn.addEventListener('click', () =&gt; {
-    console.warn('swap value example button clicked');
-    const valueOne = comboboxOne.value;
-    const valueTwo = comboboxTwo.value;
-&#10;    comboboxOne.value = valueTwo;
-    comboboxTwo.value = valueOne;
-  });
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Functions
-
-### reset()
-
-<p>Resets the component to its initial state, clearing the value, input text, and validation state.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
-<!-- The below content is automatically added from ./../apiExamples/reset-state.html -->
-<auro-button id="resetStateBtn">Reset</auro-button>
-<br /><br />
-<auro-combobox id="resetStateExample" required>
-<span slot="bib.fullscreen.headline">Bib header</span>
-<span slot="label">Name</span>
-<span slot="ariaLabel.input.clear">Clear name</span>
-<span slot="ariaLabel.bib.close">Close combobox</span>
-<auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
-<auro-menuoption static nomatch>No matching option</auro-menuoption>
-</auro-menu>
-</auro-combobox>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-button id="resetStateBtn"&gt;Reset&lt;/auro-button&gt;
-&lt;br /&gt;&lt;br /&gt;
-&#10;&lt;auro-combobox id="resetStateExample" required&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Bib header&lt;/span&gt;
-  &lt;span slot="label"&gt;Name&lt;/span&gt;
-  &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-combobox&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.js -->
-
-<pre class="language-js"><code class="language-js">export function resetStateExample() {
-  const elem = document.querySelector('#resetStateExample');
-&#10;  document.querySelector('#resetStateBtn').addEventListener('click', () =&gt; {
-    elem.reset();
-  });
-}</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Appearance
+## Property and attribute examples
 
 ### Light vs. dark background
 
@@ -743,79 +552,6 @@
 &lt;/auro-combobox&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
-
-### CSS shadow parts
-
-<p>CSS shadow parts let you style elements inside a web component's shadow DOM using the <code>::part()</code> pseudo-element. <code>&lt;auro-combobox&gt;</code> exposes the following parts.</p>
-<table class="auro_table">
-<thead>
-<tr>
-<th>Part</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><code>dropdownTrigger</code></td><td>Doesn't currently style anything, because the dropdown inside the combobox doesn't render a <code>trigger</code> part.</td></tr>
-<tr><td><code>dropdownChevron</code></td><td>Doesn't currently style anything, because the combobox doesn't show a chevron.</td></tr>
-<tr><td><code>dropdownSize</code></td><td>The element that sets the bib's size. Only <code>height</code>, <code>width</code>, <code>max-height</code>, and <code>max-width</code> apply.</td></tr>
-<tr><td><code>dropdownBibTemplate</code></td><td>The container inside the bib that holds the options and, in the fullscreen bib, the headline, close button, and input.</td></tr>
-<tr><td><code>helpText</code></td><td>The help text and error message below the combobox.</td></tr>
-</tbody>
-</table>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
-<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
-<style>
-    auro-combobox.css-parts-demo::part(helpText) {
-      color: green;
-    }
-    auro-combobox.css-parts-demo::part(dropdownSize) {
-      max-height: 200px;
-    }
-</style>
-<auro-combobox class="css-parts-demo">
-<span slot="bib.fullscreen.headline">Bib header</span>
-<span slot="label">CSS parts example</span>
-<span slot="ariaLabel.input.clear">Clear selection</span>
-<span slot="ariaLabel.bib.close">Close combobox</span>
-<span slot="helpText">This combobox has custom styles applied with CSS shadow parts.</span>
-<auro-menu>
-<auro-menuoption value="one">Option one</auro-menuoption>
-<auro-menuoption value="two">Option two</auro-menuoption>
-<auro-menuoption value="three">Option three</auro-menuoption>
-</auro-menu>
-</auro-combobox>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
-
-<pre class="language-html"><code class="language-html">&lt;style&gt;
-  auro-combobox.css-parts-demo::part(helpText) {
-    color: green;
-  }
-  auro-combobox.css-parts-demo::part(dropdownSize) {
-    max-height: 200px;
-  }
-&lt;/style&gt;
-&lt;auro-combobox class="css-parts-demo"&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Bib header&lt;/span&gt;
-  &lt;span slot="label"&gt;CSS parts example&lt;/span&gt;
-  &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
-  &lt;span slot="helpText"&gt;This combobox has custom styles applied with CSS shadow parts.&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="one"&gt;Option one&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="two"&gt;Option two&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="three"&gt;Option three&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-combobox&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Behavior
 
 ### Suggestion vs. filter
 
@@ -1430,107 +1166,6 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-### Dynamic menu
-
-<p>The combobox supports dynamically generated menu options. Use them when you fetch the menu options from an external API based on user input, such as a city search.</p>
-<p>Use the <code>noFilter</code> and <code>persistInput</code> attributes together when implementing a dynamic menu. The <code>noFilter</code> attribute prevents the combobox from filtering the options internally (since the API handles filtering), and <code>persistInput</code> keeps the typed value visible while the user browses results.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/dynamic-menu.html) -->
-<!-- The below content is automatically added from ./../apiExamples/dynamic-menu.html -->
-<!-- HTML example file -->
-<!-- ----------------- -->
-<auro-combobox
-    id="dynamicMenuExample"
-    value="TAN"
-    noFilter
-    setCustomValidityValueMissing="Please select an option from the list."
-    required>
-<span slot="bib.fullscreen.headline">Dynamic combobox header</span>
-<span slot="label">First</span>
-<span slot="ariaLabel.input.clear">Clear selection</span>
-<span slot="ariaLabel.bib.close">Close combobox</span>
-<!--
-      The auro-combobox element requires an empty auro-menu element
-      due to the requirements of auro-dropdown and auro-input
-    -->
-<auro-menu id="initMenu"></auro-menu>
-</auro-combobox>
-<br>
-<auro-combobox
-    id="dynamicMenuExampleTwo"
-    value="GER"
-    noFilter
-    setCustomValidityValueMissing="Please select an option from the list."
-    required>
-<span slot="bib.fullscreen.headline">Dynamic combobox header</span>
-<span slot="label">Second</span>
-<span slot="ariaLabel.input.clear">Clear selection</span>
-<span slot="ariaLabel.bib.close">Close combobox</span>
-<!--
-      The auro-combobox element requires an empty auro-menu element
-      due to the requirements of auro-dropdown and auro-input
-    -->
-<auro-menu id="initMenuTwo"></auro-menu>
-</auro-combobox>
-<br>
-<auro-button id="dynamicMenuSwapButton">
-    Swap values
-</auro-button>
-<auro-button id="dynamicMenuPersistButton">
-    Toggle persist input
-</auro-button>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/dynamic-menu.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/dynamic-menu.html -->
-
-<pre class="language-html"><code class="language-html">&lt;!-- HTML example file --&gt;
-&lt;!-- ----------------- --&gt;
-&lt;auro-combobox
-  id="dynamicMenuExample"
-  value="TAN"
-  noFilter
-  setCustomValidityValueMissing="Please select an option from the list."
-  required&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Dynamic combobox header&lt;/span&gt;
-  &lt;span slot="label"&gt;First&lt;/span&gt;
-  &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
-  &lt;!--
-    The auro-combobox element requires an empty auro-menu element
-    due to the requirements of auro-dropdown and auro-input
-  --&gt;
-  &lt;auro-menu id="initMenu"&gt;&lt;/auro-menu&gt;
-&lt;/auro-combobox&gt;
-&lt;br&gt;
-&lt;auro-combobox
-  id="dynamicMenuExampleTwo"
-  value="GER"
-  noFilter
-  setCustomValidityValueMissing="Please select an option from the list."
-  required&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Dynamic combobox header&lt;/span&gt;
-  &lt;span slot="label"&gt;Second&lt;/span&gt;
-  &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
-  &lt;!--
-    The auro-combobox element requires an empty auro-menu element
-    due to the requirements of auro-dropdown and auro-input
-  --&gt;
-  &lt;auro-menu id="initMenuTwo"&gt;&lt;/auro-menu&gt;
-&lt;/auro-combobox&gt;
-&lt;br&gt;
-&lt;auro-button id="dynamicMenuSwapButton"&gt;
-  Swap values
-&lt;/auro-button&gt;
-&#10;&lt;auro-button id="dynamicMenuPersistButton"&gt;
-  Toggle persist input
-&lt;/auro-button&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
 ### Loading
 
 <p>Use the <code>loading</code> attribute on <code>auro-menu</code> to display a loading state while menu options are being fetched. Define the <code>loadingIcon</code> and <code>loadingText</code> slots inside the menu to provide visual feedback during the loading state.</p>
@@ -1565,50 +1200,6 @@
 &lt;/auro-combobox&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
-
-### Non-unique option values
-
-<p>Two or more <code>auro-menuoption</code> elements may share the same <code>value</code>. This is common when the <code>value</code> represents a coarser grouping than the option label, such as several airports that all serve the same city. When the user filters the list and selects one of several options that share a <code>value</code>, the combobox resolves to the exact option chosen, so the correct label is displayed even though the underlying <code>value</code> is duplicated.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/duplicate-values.html) -->
-<!-- The below content is automatically added from ./../apiExamples/duplicate-values.html -->
-<auro-combobox>
-<span slot="ariaLabel.bib.close">Close combobox</span>
-<span slot="ariaLabel.input.clear">Clear departure airport</span>
-<span slot="bib.fullscreen.headline">Choose an airport</span>
-<span slot="label">Departure airport</span>
-<auro-menu>
-<auro-menuoption value="seattle" suggest="seattle sea seatac tacoma">Seattle&ndash;Tacoma International (SEA)</auro-menuoption>
-<auro-menuoption value="seattle" suggest="seattle pae paine field everett">Seattle Paine Field (PAE)</auro-menuoption>
-<auro-menuoption value="portland" suggest="portland pdx oregon">Portland International (PDX)</auro-menuoption>
-<auro-menuoption value="spokane" suggest="spokane geg washington">Spokane International (GEG)</auro-menuoption>
-<auro-menuoption static nomatch>No matching airport</auro-menuoption>
-</auro-menu>
-</auro-combobox>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/duplicate-values.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/duplicate-values.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-combobox&gt;
-  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
-  &lt;span slot="ariaLabel.input.clear"&gt;Clear departure airport&lt;/span&gt;
-  &lt;span slot="bib.fullscreen.headline"&gt;Choose an airport&lt;/span&gt;
-  &lt;span slot="label"&gt;Departure airport&lt;/span&gt;
-  &lt;auro-menu&gt;
-    &lt;auro-menuoption value="seattle" suggest="seattle sea seatac tacoma"&gt;Seattle&amp;ndash;Tacoma International (SEA)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="seattle" suggest="seattle pae paine field everett"&gt;Seattle Paine Field (PAE)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="portland" suggest="portland pdx oregon"&gt;Portland International (PDX)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="spokane" suggest="spokane geg washington"&gt;Spokane International (GEG)&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption static nomatch&gt;No matching airport&lt;/auro-menuoption&gt;
-  &lt;/auro-menu&gt;
-&lt;/auro-combobox&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Design
 
 ### Shape, size, and layout support
 
@@ -1782,3 +1373,445 @@
 &lt;/auro-combobox&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
+
+## Method examples
+
+### reset()
+
+<p>Resets the component to its initial state, clearing the value, input text, and validation state.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/reset-state.html) -->
+<!-- The below content is automatically added from ./../apiExamples/reset-state.html -->
+<auro-button id="resetStateBtn">Reset</auro-button>
+<br /><br />
+<auro-combobox id="resetStateExample" required>
+<span slot="bib.fullscreen.headline">Bib header</span>
+<span slot="label">Name</span>
+<span slot="ariaLabel.input.clear">Clear name</span>
+<span slot="ariaLabel.bib.close">Close combobox</span>
+<auro-menu>
+<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption static nomatch>No matching option</auro-menuoption>
+</auro-menu>
+</auro-combobox>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-button id="resetStateBtn"&gt;Reset&lt;/auro-button&gt;
+&lt;br /&gt;&lt;br /&gt;
+&#10;&lt;auro-combobox id="resetStateExample" required&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Bib header&lt;/span&gt;
+  &lt;span slot="label"&gt;Name&lt;/span&gt;
+  &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-combobox&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/reset-state.js) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/reset-state.js -->
+
+<pre class="language-js"><code class="language-js">export function resetStateExample() {
+  const elem = document.querySelector('#resetStateExample');
+&#10;  document.querySelector('#resetStateBtn').addEventListener('click', () =&gt; {
+    elem.reset();
+  });
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## CSS shadow part examples
+
+<p>Use the <code>::part()</code> pseudo-element to style elements inside the component's shadow DOM, as in this example.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/css-parts.html) -->
+<!-- The below content is automatically added from ./../apiExamples/css-parts.html -->
+<style>
+    auro-combobox.css-parts-demo::part(helpText) {
+      color: green;
+    }
+    auro-combobox.css-parts-demo::part(dropdownSize) {
+      max-height: 200px;
+    }
+</style>
+<auro-combobox class="css-parts-demo">
+<span slot="bib.fullscreen.headline">Bib header</span>
+<span slot="label">CSS parts example</span>
+<span slot="ariaLabel.input.clear">Clear selection</span>
+<span slot="ariaLabel.bib.close">Close combobox</span>
+<span slot="helpText">This combobox has custom styles applied with CSS shadow parts.</span>
+<auro-menu>
+<auro-menuoption value="one">Option one</auro-menuoption>
+<auro-menuoption value="two">Option two</auro-menuoption>
+<auro-menuoption value="three">Option three</auro-menuoption>
+</auro-menu>
+</auro-combobox>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/css-parts.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/css-parts.html -->
+
+<pre class="language-html"><code class="language-html">&lt;style&gt;
+  auro-combobox.css-parts-demo::part(helpText) {
+    color: green;
+  }
+  auro-combobox.css-parts-demo::part(dropdownSize) {
+    max-height: 200px;
+  }
+&lt;/style&gt;
+&lt;auro-combobox class="css-parts-demo"&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Bib header&lt;/span&gt;
+  &lt;span slot="label"&gt;CSS parts example&lt;/span&gt;
+  &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
+  &lt;span slot="helpText"&gt;This combobox has custom styles applied with CSS shadow parts.&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="one"&gt;Option one&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="two"&gt;Option two&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="three"&gt;Option three&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-combobox&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Common usage patterns
+
+### Swap values between two comboboxes
+
+<p>Two combobox instances can have their values swapped programmatically. This is a common pattern in travel search forms where the user needs to reverse origin and destination.</p>
+<ol>
+<li>Select a value in one or both comboboxes.</li>
+<li>Click the swap button between them.
+<p>The values of the two comboboxes are exchanged. Each combobox updates its input and selected option to reflect the other's previous value.</p>
+</li>
+</ol>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/swap-value.html) -->
+<!-- The below content is automatically added from ./../apiExamples/swap-value.html -->
+<div id="swapExample">
+<auro-combobox id="swapExampleLeft">
+<span slot="bib.fullscreen.headline">Left combobox header</span>
+<span slot="label">Name</span>
+<span slot="ariaLabel.input.clear">Clear name</span>
+<span slot="ariaLabel.bib.close">Close combobox</span>
+<auro-menu>
+<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption static nomatch>No matching option</auro-menuoption>
+</auro-menu>
+</auro-combobox>
+<auro-button id="swapExampleBtn" shape="circle">
+<span slot="ariaLabel">Swap values</span>
+<auro-icon
+        customColor
+        category="terminal" 
+        name="round-trip-arrows">
+</auro-icon>
+</auro-button>
+<auro-combobox id="swapExampleRight">
+<span slot="bib.fullscreen.headline">Right combobox header</span>
+<span slot="label">Name</span>
+<span slot="ariaLabel.input.clear">Clear name</span>
+<span slot="ariaLabel.bib.close">Close combobox</span>
+<auro-menu>
+<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption static nomatch>No matching option</auro-menuoption>
+</auro-menu>
+</auro-combobox>
+</div>
+<style>
+    #swapExample {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+    }
+    #swapExampleLeft,
+    #swapExampleRight {
+      flex: 1;
+    }
+    #swapExampleBtn {
+      margin: 0 5px;
+    }
+</style>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/swap-value.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/swap-value.html -->
+
+<pre class="language-html"><code class="language-html">&lt;div id="swapExample"&gt;
+  &lt;auro-combobox id="swapExampleLeft"&gt;
+    &lt;span slot="bib.fullscreen.headline"&gt;Left combobox header&lt;/span&gt;
+    &lt;span slot="label"&gt;Name&lt;/span&gt;
+    &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
+    &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
+    &lt;auro-menu&gt;
+      &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
+    &lt;/auro-menu&gt;
+  &lt;/auro-combobox&gt;
+  &lt;auro-button id="swapExampleBtn" shape="circle"&gt;
+    &lt;span slot="ariaLabel"&gt;Swap values&lt;/span&gt;
+    &lt;auro-icon
+      customColor
+      category="terminal" 
+      name="round-trip-arrows"&gt;
+    &lt;/auro-icon&gt;
+  &lt;/auro-button&gt;
+  &lt;auro-combobox id="swapExampleRight"&gt;
+    &lt;span slot="bib.fullscreen.headline"&gt;Right combobox header&lt;/span&gt;
+    &lt;span slot="label"&gt;Name&lt;/span&gt;
+    &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
+    &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
+    &lt;auro-menu&gt;
+      &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
+    &lt;/auro-menu&gt;
+  &lt;/auro-combobox&gt;
+&lt;/div&gt;
+&lt;style&gt;
+  #swapExample {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  #swapExampleLeft,
+  #swapExampleRight {
+    flex: 1;
+  }
+  #swapExampleBtn {
+    margin: 0 5px;
+  }
+&lt;/style&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/swap-value.js) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/swap-value.js -->
+
+<pre class="language-js"><code class="language-js">export function swapValueExample() {
+  const btn = document.querySelector('#swapExampleBtn');
+  const comboboxOne = document.querySelector('#swapExampleLeft');
+  const comboboxTwo = document.querySelector('#swapExampleRight');
+&#10;  btn.addEventListener('click', () =&gt; {
+    console.warn('swap value example button clicked');
+    const valueOne = comboboxOne.value;
+    const valueTwo = comboboxTwo.value;
+&#10;    comboboxOne.value = valueTwo;
+    comboboxTwo.value = valueOne;
+  });
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Dynamic menu
+
+<p>The combobox supports dynamically generated menu options. Use them when you fetch the menu options from an external API based on user input, such as a city search.</p>
+<p>Use the <code>noFilter</code> and <code>persistInput</code> attributes together when implementing a dynamic menu. The <code>noFilter</code> attribute prevents the combobox from filtering the options internally (since the API handles filtering), and <code>persistInput</code> keeps the typed value visible while the user browses results.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/dynamic-menu.html) -->
+<!-- The below content is automatically added from ./../apiExamples/dynamic-menu.html -->
+<!-- HTML example file -->
+<!-- ----------------- -->
+<auro-combobox
+    id="dynamicMenuExample"
+    value="TAN"
+    noFilter
+    setCustomValidityValueMissing="Please select an option from the list."
+    required>
+<span slot="bib.fullscreen.headline">Dynamic combobox header</span>
+<span slot="label">First</span>
+<span slot="ariaLabel.input.clear">Clear selection</span>
+<span slot="ariaLabel.bib.close">Close combobox</span>
+<!--
+      The auro-combobox element requires an empty auro-menu element
+      due to the requirements of auro-dropdown and auro-input
+    -->
+<auro-menu id="initMenu"></auro-menu>
+</auro-combobox>
+<br>
+<auro-combobox
+    id="dynamicMenuExampleTwo"
+    value="GER"
+    noFilter
+    setCustomValidityValueMissing="Please select an option from the list."
+    required>
+<span slot="bib.fullscreen.headline">Dynamic combobox header</span>
+<span slot="label">Second</span>
+<span slot="ariaLabel.input.clear">Clear selection</span>
+<span slot="ariaLabel.bib.close">Close combobox</span>
+<!--
+      The auro-combobox element requires an empty auro-menu element
+      due to the requirements of auro-dropdown and auro-input
+    -->
+<auro-menu id="initMenuTwo"></auro-menu>
+</auro-combobox>
+<br>
+<auro-button id="dynamicMenuSwapButton">
+    Swap values
+</auro-button>
+<auro-button id="dynamicMenuPersistButton">
+    Toggle persist input
+</auro-button>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/dynamic-menu.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/dynamic-menu.html -->
+
+<pre class="language-html"><code class="language-html">&lt;!-- HTML example file --&gt;
+&lt;!-- ----------------- --&gt;
+&lt;auro-combobox
+  id="dynamicMenuExample"
+  value="TAN"
+  noFilter
+  setCustomValidityValueMissing="Please select an option from the list."
+  required&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Dynamic combobox header&lt;/span&gt;
+  &lt;span slot="label"&gt;First&lt;/span&gt;
+  &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
+  &lt;!--
+    The auro-combobox element requires an empty auro-menu element
+    due to the requirements of auro-dropdown and auro-input
+  --&gt;
+  &lt;auro-menu id="initMenu"&gt;&lt;/auro-menu&gt;
+&lt;/auro-combobox&gt;
+&lt;br&gt;
+&lt;auro-combobox
+  id="dynamicMenuExampleTwo"
+  value="GER"
+  noFilter
+  setCustomValidityValueMissing="Please select an option from the list."
+  required&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Dynamic combobox header&lt;/span&gt;
+  &lt;span slot="label"&gt;Second&lt;/span&gt;
+  &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
+  &lt;!--
+    The auro-combobox element requires an empty auro-menu element
+    due to the requirements of auro-dropdown and auro-input
+  --&gt;
+  &lt;auro-menu id="initMenuTwo"&gt;&lt;/auro-menu&gt;
+&lt;/auro-combobox&gt;
+&lt;br&gt;
+&lt;auro-button id="dynamicMenuSwapButton"&gt;
+  Swap values
+&lt;/auro-button&gt;
+&#10;&lt;auro-button id="dynamicMenuPersistButton"&gt;
+  Toggle persist input
+&lt;/auro-button&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Non-unique option values
+
+<p>Two or more <code>auro-menuoption</code> elements may share the same <code>value</code>. This is common when the <code>value</code> represents a coarser grouping than the option label, such as several airports that all serve the same city. When the user filters the list and selects one of several options that share a <code>value</code>, the combobox resolves to the exact option chosen, so the correct label is displayed even though the underlying <code>value</code> is duplicated.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/duplicate-values.html) -->
+<!-- The below content is automatically added from ./../apiExamples/duplicate-values.html -->
+<auro-combobox>
+<span slot="ariaLabel.bib.close">Close combobox</span>
+<span slot="ariaLabel.input.clear">Clear departure airport</span>
+<span slot="bib.fullscreen.headline">Choose an airport</span>
+<span slot="label">Departure airport</span>
+<auro-menu>
+<auro-menuoption value="seattle" suggest="seattle sea seatac tacoma">Seattle&ndash;Tacoma International (SEA)</auro-menuoption>
+<auro-menuoption value="seattle" suggest="seattle pae paine field everett">Seattle Paine Field (PAE)</auro-menuoption>
+<auro-menuoption value="portland" suggest="portland pdx oregon">Portland International (PDX)</auro-menuoption>
+<auro-menuoption value="spokane" suggest="spokane geg washington">Spokane International (GEG)</auro-menuoption>
+<auro-menuoption static nomatch>No matching airport</auro-menuoption>
+</auro-menu>
+</auro-combobox>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/duplicate-values.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/duplicate-values.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-combobox&gt;
+  &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
+  &lt;span slot="ariaLabel.input.clear"&gt;Clear departure airport&lt;/span&gt;
+  &lt;span slot="bib.fullscreen.headline"&gt;Choose an airport&lt;/span&gt;
+  &lt;span slot="label"&gt;Departure airport&lt;/span&gt;
+  &lt;auro-menu&gt;
+    &lt;auro-menuoption value="seattle" suggest="seattle sea seatac tacoma"&gt;Seattle&amp;ndash;Tacoma International (SEA)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="seattle" suggest="seattle pae paine field everett"&gt;Seattle Paine Field (PAE)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="portland" suggest="portland pdx oregon"&gt;Portland International (PDX)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="spokane" suggest="spokane geg washington"&gt;Spokane International (GEG)&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption static nomatch&gt;No matching airport&lt;/auro-menuoption&gt;
+  &lt;/auro-menu&gt;
+&lt;/auro-combobox&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Restyle with CSS custom properties
+
+Restyle the component by changing the values of the following tokens.
+
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../../dropdown/src/styles/tokens.scss) -->
+<!-- The below code snippet is automatically added from ./../../dropdown/src/styles/tokens.scss -->
+
+<pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
+@use "@aurodesignsystem/design-tokens/dist/legacy/auro-classic/SCSSVariables" as vac;
+&#10;:host(:not([ondark])),
+:host(:not([appearance="inverse"])) {
+  --ds-auro-dropdown-label-text-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
+  --ds-auro-dropdown-trigger-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdown-trigger-hover-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdown-trigger-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdown-trigger-border-color: var(--ds-basic-color-border-bold, #{v.$ds-basic-color-border-bold});
+  --ds-auro-dropdown-trigger-outline-color: transparent;
+  --ds-auro-dropdown-trigger-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+  --ds-auro-dropdownbib-boxshadow-color: var(--ds-elevation-200, #{vac.$ds-elevation-200});
+  --ds-auro-dropdownbib-background-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdownbib-container-color: var(--ds-basic-color-surface-default, #{v.$ds-basic-color-surface-default});
+  --ds-auro-dropdownbib-text-color: var(--ds-basic-color-texticon-default, #{v.$ds-basic-color-texticon-default});
+}
+&#10;:host([ondark]),
+:host([appearance="inverse"]) {
+  --ds-auro-dropdown-label-text-color: var(--ds-basic-color-texticon-inverse-muted, #{v.$ds-basic-color-texticon-inverse-muted});
+  --ds-auro-dropdown-trigger-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdown-trigger-hover-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdown-trigger-container-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdown-trigger-border-color: var(--ds-basic-color-border-inverse, #{v.$ds-basic-color-border-inverse});
+  --ds-auro-dropdown-trigger-outline-color: transparent;
+  --ds-auro-dropdown-trigger-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
+  --ds-auro-dropdownbib-boxshadow-color: var(--ds-elevation-200, #{vac.$ds-elevation-200});
+  --ds-auro-dropdownbib-background-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdownbib-container-color: var(--ds-advanced-color-shared-background-inverse, #{v.$ds-advanced-color-shared-background-inverse});
+  --ds-auro-dropdownbib-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
+}</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->

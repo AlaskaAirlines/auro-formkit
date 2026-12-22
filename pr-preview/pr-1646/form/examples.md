@@ -2,7 +2,7 @@
      examples are also shown, with more context, on the Overview, Getting started,
      Customize and Design pages. Add a new example here and to the page it belongs on. -->
 
-## Basic form example
+## Basic
 
 <p>The smallest working form needs one named <code>auro-input</code>. Add an <code>auro-button</code> with <code>type="submit"</code> so users can submit it.</p>
 <p><code>auro-form</code> runs <code>submit()</code> when someone clicks a <code>button</code> or <code>auro-button</code> with <code>type="submit"</code> inside it.</p>
@@ -33,7 +33,155 @@
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## Slots
+## Property and attribute examples
+
+### Disabled fields
+
+<p>When a child form element has the <code>disabled</code> attribute:</p>
+<ul>
+<li>The form leaves its <code>name</code> out of <code>form.value</code> and the <code>submit</code> event's <code>detail.value</code>, even if the element has a value.</li>
+<li>It doesn't contribute to <code>validity</code>, so a disabled <code>required</code> field doesn't block submission.</li>
+<li>A disabled field that still holds its starting value, the value it had when the form first found it, doesn't set <code>isInitialState</code> to <code>false</code>. A field the user edited before it became disabled still sets it to <code>false</code>, because disabling a field doesn't clear its edits, as with the HTML dirty value flag.</li>
+</ul>
+<p>In the example below, the Mileage Plan number is preset and disabled. Fill in the remaining required fields and submit the form. The output region below the form shows the contents of the <code>submit</code> event's <code>detail.value</code>. Only <code>firstName</code> and <code>lastName</code> appear, and the form leaves out <code>loyaltyNumber</code> even though the field has a value. See the <auro-hyperlink href="#behaviorChangesV6">Behavior changes in v6</auro-hyperlink> section below for the full set of migration notes, including how to send a value that the user can't edit.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/disabled.html) -->
+<!-- The below content is automatically added from ./../apiExamples/disabled.html -->
+<auro-form id="disabledExampleForm">
+<auro-input id="first-name" name="firstName" required>
+<span slot="label">First name</span>
+</auro-input>
+<br />
+<auro-input id="last-name" name="lastName" required>
+<span slot="label">Last name</span>
+</auro-input>
+<br />
+<auro-input id="loyalty-number" name="loyaltyNumber" value="AS-123456" disabled>
+<span slot="label">Mileage Plan number</span>
+<span slot="helpText">You can't edit this number, and the form doesn't submit it.</span>
+</auro-input>
+<br />
+<auro-button type="submit">Submit</auro-button>
+</auro-form>
+<output id="disabledExampleOutput" aria-live="polite">Fill in the required fields, then submit the form to see the values in the <code>submit</code> event.</output>
+<style>
+    #disabledExampleOutput {
+      display: block;
+      margin-top: 2rem;
+      padding: 1rem 1.25rem;
+      border-left: 4px solid #2a2a2a;
+      border-radius: 0.25rem;
+      background: #f5f5f5;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.875rem;
+      white-space: pre-wrap;
+    }
+</style>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/disabled.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/disabled.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-form id="disabledExampleForm"&gt;
+  &lt;auro-input id="first-name" name="firstName" required&gt;
+    &lt;span slot="label"&gt;First name&lt;/span&gt;
+  &lt;/auro-input&gt;
+&#10;  &lt;br /&gt;
+&#10;  &lt;auro-input id="last-name" name="lastName" required&gt;
+    &lt;span slot="label"&gt;Last name&lt;/span&gt;
+  &lt;/auro-input&gt;
+&#10;  &lt;br /&gt;
+&#10;  &lt;auro-input id="loyalty-number" name="loyaltyNumber" value="AS-123456" disabled&gt;
+    &lt;span slot="label"&gt;Mileage Plan number&lt;/span&gt;
+    &lt;span slot="helpText"&gt;You can't edit this number, and the form doesn't submit it.&lt;/span&gt;
+  &lt;/auro-input&gt;
+&#10;  &lt;br /&gt;
+&#10;  &lt;auro-button type="submit"&gt;Submit&lt;/auro-button&gt;
+&lt;/auro-form&gt;
+&#10;&lt;output id="disabledExampleOutput" aria-live="polite"&gt;Fill in the required fields, then submit the form to see the values in the &lt;code&gt;submit&lt;/code&gt; event.&lt;/output&gt;
+&#10;&lt;style&gt;
+  #disabledExampleOutput {
+    display: block;
+    margin-top: 2rem;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid #2a2a2a;
+    border-radius: 0.25rem;
+    background: #f5f5f5;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.875rem;
+    white-space: pre-wrap;
+  }
+&lt;/style&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+### Disabling a field after user edits
+
+<p>When a field becomes disabled <em>after</em> the user edits it, the form still leaves its value out of <code>form.value</code>, validation, and the <code>submit</code> event, but <code>isInitialState</code> stays <code>false</code> and the reset button stays on. Type in the field below, then click "Disable field" to see this. Submit to see the form's current <code>value</code> and <code>isInitialState</code>.</p>
+<div class="exampleWrapper">
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/disabled-after-edit.html) -->
+<!-- The below content is automatically added from ./../apiExamples/disabled-after-edit.html -->
+<auro-form id="disableAfterEditForm">
+<auro-input id="dae-field" name="comment">
+<span slot="label">Comment</span>
+</auro-input>
+<br />
+<auro-button id="dae-toggle" type="button">Disable field</auro-button>
+<auro-button type="submit">Submit</auro-button>
+<auro-button type="reset">Reset</auro-button>
+</auro-form>
+<output id="disableAfterEditOutput" aria-live="polite">Type something, then click "Disable field". <code>isInitialState</code> stays <code>false</code>, the reset button stays on, and the form leaves the field out of the <code>submit</code> event.</output>
+<style>
+    #disableAfterEditOutput {
+      display: block;
+      margin-top: 2rem;
+      padding: 1rem 1.25rem;
+      border-left: 4px solid #2a2a2a;
+      border-radius: 0.25rem;
+      background: #f5f5f5;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.875rem;
+      white-space: pre-wrap;
+    }
+</style>
+<!-- AURO-GENERATED-CONTENT:END -->
+</div>
+<auro-accordion alignRight>
+<span slot="trigger">See code</span>
+<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/disabled-after-edit.html) -->
+<!-- The below code snippet is automatically added from ./../apiExamples/disabled-after-edit.html -->
+
+<pre class="language-html"><code class="language-html">&lt;auro-form id="disableAfterEditForm"&gt;
+  &lt;auro-input id="dae-field" name="comment"&gt;
+    &lt;span slot="label"&gt;Comment&lt;/span&gt;
+  &lt;/auro-input&gt;
+&#10;  &lt;br /&gt;
+&#10;  &lt;auro-button id="dae-toggle" type="button"&gt;Disable field&lt;/auro-button&gt;
+  &lt;auro-button type="submit"&gt;Submit&lt;/auro-button&gt;
+  &lt;auro-button type="reset"&gt;Reset&lt;/auro-button&gt;
+&lt;/auro-form&gt;
+&#10;&lt;output id="disableAfterEditOutput" aria-live="polite"&gt;Type something, then click "Disable field". &lt;code&gt;isInitialState&lt;/code&gt; stays &lt;code&gt;false&lt;/code&gt;, the reset button stays on, and the form leaves the field out of the &lt;code&gt;submit&lt;/code&gt; event.&lt;/output&gt;
+&#10;&lt;style&gt;
+  #disableAfterEditOutput {
+    display: block;
+    margin-top: 2rem;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid #2a2a2a;
+    border-radius: 0.25rem;
+    background: #f5f5f5;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.875rem;
+    white-space: pre-wrap;
+  }
+&lt;/style&gt;</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
+</auro-accordion>
+
+## Slot examples
+
+### Default slot
 
 <p>The <code>default</code> slot accepts Auro form elements, such as <code>auro-input</code>, <code>auro-select</code>, <code>auro-datepicker</code>, and <code>auro-counter-group</code>, as well as any HTML elements for layout and structure.</p>
 <div class="exampleWrapper">
@@ -413,7 +561,7 @@ export async function complexExample() {
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
 
-## Layout
+## Common usage patterns
 
 ### Column layout
 
@@ -510,151 +658,5 @@ export async function complexExample() {
     &lt;auro-button type="submit"&gt;Submit&lt;/auro-button&gt;
   &lt;/div&gt;
 &lt;/auro-form&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-## Field state
-
-### Disabled fields
-
-<p>When a child form element has the <code>disabled</code> attribute:</p>
-<ul>
-<li>The form leaves its <code>name</code> out of <code>form.value</code> and the <code>submit</code> event's <code>detail.value</code>, even if the element has a value.</li>
-<li>It doesn't contribute to <code>validity</code>, so a disabled <code>required</code> field doesn't block submission.</li>
-<li>A disabled field that still holds its starting value, the value it had when the form first found it, doesn't set <code>isInitialState</code> to <code>false</code>. A field the user edited before it became disabled still sets it to <code>false</code>, because disabling a field doesn't clear its edits, as with the HTML dirty value flag.</li>
-</ul>
-<p>In the example below, the Mileage Plan number is preset and disabled. Fill in the remaining required fields and submit the form. The output region below the form shows the contents of the <code>submit</code> event's <code>detail.value</code>. Only <code>firstName</code> and <code>lastName</code> appear, and the form leaves out <code>loyaltyNumber</code> even though the field has a value. See the <auro-hyperlink href="#behaviorChangesV6">Behavior changes in v6</auro-hyperlink> section below for the full set of migration notes, including how to send a value that the user can't edit.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/disabled.html) -->
-<!-- The below content is automatically added from ./../apiExamples/disabled.html -->
-<auro-form id="disabledExampleForm">
-<auro-input id="first-name" name="firstName" required>
-<span slot="label">First name</span>
-</auro-input>
-<br />
-<auro-input id="last-name" name="lastName" required>
-<span slot="label">Last name</span>
-</auro-input>
-<br />
-<auro-input id="loyalty-number" name="loyaltyNumber" value="AS-123456" disabled>
-<span slot="label">Mileage Plan number</span>
-<span slot="helpText">You can't edit this number, and the form doesn't submit it.</span>
-</auro-input>
-<br />
-<auro-button type="submit">Submit</auro-button>
-</auro-form>
-<output id="disabledExampleOutput" aria-live="polite">Fill in the required fields, then submit the form to see the values in the <code>submit</code> event.</output>
-<style>
-    #disabledExampleOutput {
-      display: block;
-      margin-top: 2rem;
-      padding: 1rem 1.25rem;
-      border-left: 4px solid #2a2a2a;
-      border-radius: 0.25rem;
-      background: #f5f5f5;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.875rem;
-      white-space: pre-wrap;
-    }
-</style>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/disabled.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/disabled.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-form id="disabledExampleForm"&gt;
-  &lt;auro-input id="first-name" name="firstName" required&gt;
-    &lt;span slot="label"&gt;First name&lt;/span&gt;
-  &lt;/auro-input&gt;
-&#10;  &lt;br /&gt;
-&#10;  &lt;auro-input id="last-name" name="lastName" required&gt;
-    &lt;span slot="label"&gt;Last name&lt;/span&gt;
-  &lt;/auro-input&gt;
-&#10;  &lt;br /&gt;
-&#10;  &lt;auro-input id="loyalty-number" name="loyaltyNumber" value="AS-123456" disabled&gt;
-    &lt;span slot="label"&gt;Mileage Plan number&lt;/span&gt;
-    &lt;span slot="helpText"&gt;You can't edit this number, and the form doesn't submit it.&lt;/span&gt;
-  &lt;/auro-input&gt;
-&#10;  &lt;br /&gt;
-&#10;  &lt;auro-button type="submit"&gt;Submit&lt;/auro-button&gt;
-&lt;/auro-form&gt;
-&#10;&lt;output id="disabledExampleOutput" aria-live="polite"&gt;Fill in the required fields, then submit the form to see the values in the &lt;code&gt;submit&lt;/code&gt; event.&lt;/output&gt;
-&#10;&lt;style&gt;
-  #disabledExampleOutput {
-    display: block;
-    margin-top: 2rem;
-    padding: 1rem 1.25rem;
-    border-left: 4px solid #2a2a2a;
-    border-radius: 0.25rem;
-    background: #f5f5f5;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    font-size: 0.875rem;
-    white-space: pre-wrap;
-  }
-&lt;/style&gt;</code></pre>
-<!-- AURO-GENERATED-CONTENT:END -->
-</auro-accordion>
-
-### Disabling a field after user edits
-
-<p>When a field becomes disabled <em>after</em> the user edits it, the form still leaves its value out of <code>form.value</code>, validation, and the <code>submit</code> event, but <code>isInitialState</code> stays <code>false</code> and the reset button stays on. Type in the field below, then click "Disable field" to see this. Submit to see the form's current <code>value</code> and <code>isInitialState</code>.</p>
-<div class="exampleWrapper">
-<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/disabled-after-edit.html) -->
-<!-- The below content is automatically added from ./../apiExamples/disabled-after-edit.html -->
-<auro-form id="disableAfterEditForm">
-<auro-input id="dae-field" name="comment">
-<span slot="label">Comment</span>
-</auro-input>
-<br />
-<auro-button id="dae-toggle" type="button">Disable field</auro-button>
-<auro-button type="submit">Submit</auro-button>
-<auro-button type="reset">Reset</auro-button>
-</auro-form>
-<output id="disableAfterEditOutput" aria-live="polite">Type something, then click "Disable field". <code>isInitialState</code> stays <code>false</code>, the reset button stays on, and the form leaves the field out of the <code>submit</code> event.</output>
-<style>
-    #disableAfterEditOutput {
-      display: block;
-      margin-top: 2rem;
-      padding: 1rem 1.25rem;
-      border-left: 4px solid #2a2a2a;
-      border-radius: 0.25rem;
-      background: #f5f5f5;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.875rem;
-      white-space: pre-wrap;
-    }
-</style>
-<!-- AURO-GENERATED-CONTENT:END -->
-</div>
-<auro-accordion alignRight>
-<span slot="trigger">See code</span>
-<!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/disabled-after-edit.html) -->
-<!-- The below code snippet is automatically added from ./../apiExamples/disabled-after-edit.html -->
-
-<pre class="language-html"><code class="language-html">&lt;auro-form id="disableAfterEditForm"&gt;
-  &lt;auro-input id="dae-field" name="comment"&gt;
-    &lt;span slot="label"&gt;Comment&lt;/span&gt;
-  &lt;/auro-input&gt;
-&#10;  &lt;br /&gt;
-&#10;  &lt;auro-button id="dae-toggle" type="button"&gt;Disable field&lt;/auro-button&gt;
-  &lt;auro-button type="submit"&gt;Submit&lt;/auro-button&gt;
-  &lt;auro-button type="reset"&gt;Reset&lt;/auro-button&gt;
-&lt;/auro-form&gt;
-&#10;&lt;output id="disableAfterEditOutput" aria-live="polite"&gt;Type something, then click "Disable field". &lt;code&gt;isInitialState&lt;/code&gt; stays &lt;code&gt;false&lt;/code&gt;, the reset button stays on, and the form leaves the field out of the &lt;code&gt;submit&lt;/code&gt; event.&lt;/output&gt;
-&#10;&lt;style&gt;
-  #disableAfterEditOutput {
-    display: block;
-    margin-top: 2rem;
-    padding: 1rem 1.25rem;
-    border-left: 4px solid #2a2a2a;
-    border-radius: 0.25rem;
-    background: #f5f5f5;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    font-size: 0.875rem;
-    white-space: pre-wrap;
-  }
-&lt;/style&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
