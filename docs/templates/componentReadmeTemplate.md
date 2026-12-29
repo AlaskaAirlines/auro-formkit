@@ -13,7 +13,7 @@ The following sections are editable by making changes to the following files:
 |------------------------|---------------------------------------------------|--------------------------------------------|
 | Description            | Description of the component                      | `./docs/partials/description.md`           |
 | Use Cases              | Examples for when to use this component           | `./docs/partials/useCases.md`              |
-| Getting Started        | Getting started link for this component           | `./docs/partials/readmeGettingStarted.md`  |
+| Getting Started        | Install, registration and framework setup steps   | `./docs/partials/readmeGettingStarted.md`  |
 -->
 
 # {{ capitalize name }}
