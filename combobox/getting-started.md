@@ -403,11 +403,11 @@ Ensure your `tsconfig.json` uses `"moduleResolution": "bundler"` so TypeScript c
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="reset-state-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="reset-state-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="reset-state-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="reset-state-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="reset-state-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -425,11 +425,11 @@ Ensure your `tsconfig.json` uses `"moduleResolution": "bundler"` so TypeScript c
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="reset-state-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="reset-state-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="reset-state-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="reset-state-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="reset-state-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>

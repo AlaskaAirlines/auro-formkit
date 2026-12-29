@@ -50,11 +50,11 @@
 <span slot="ariaLabel.input.clear">Clear selection</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="appearance-default-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="appearance-default-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="appearance-default-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="appearance-default-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="appearance-default-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -70,11 +70,11 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="appearance-default-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="appearance-default-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="appearance-default-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="appearance-default-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="appearance-default-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -89,11 +89,11 @@
 <span slot="ariaLabel.input.clear">Clear selection</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="appearance-inverse-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="appearance-inverse-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="appearance-inverse-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="appearance-inverse-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="appearance-inverse-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -109,11 +109,11 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="appearance-inverse-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="appearance-inverse-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="appearance-inverse-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="appearance-inverse-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="appearance-inverse-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -130,23 +130,23 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">
+<auro-menuoption value="Apples" id="display-value-option-0">
                 Apples
 <span slot="displayValue">🍎</span>
 </auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">
+<auro-menuoption value="Oranges" id="display-value-option-1">
                 Oranges
 <span slot="displayValue">🍊</span>
 </auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">
+<auro-menuoption value="Peaches" id="display-value-option-2">
                 Peaches
 <span slot="displayValue">🍑</span>
 </auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">
+<auro-menuoption value="Grapes" id="display-value-option-3">
                 Grapes
 <span slot="displayValue">🍇</span>
 </auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">
+<auro-menuoption value="Cherries" id="display-value-option-4">
                 Cherries
 <span slot="displayValue">🍒</span>
 </auro-menuoption>
@@ -165,23 +165,23 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;
+    &lt;auro-menuoption value="Apples" id="display-value-option-0"&gt;
       Apples
       &lt;span slot="displayValue"&gt;🍎&lt;/span&gt;
     &lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;
+    &lt;auro-menuoption value="Oranges" id="display-value-option-1"&gt;
       Oranges
       &lt;span slot="displayValue"&gt;🍊&lt;/span&gt;
     &lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;
+    &lt;auro-menuoption value="Peaches" id="display-value-option-2"&gt;
       Peaches
       &lt;span slot="displayValue"&gt;🍑&lt;/span&gt;
     &lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;
+    &lt;auro-menuoption value="Grapes" id="display-value-option-3"&gt;
       Grapes
       &lt;span slot="displayValue"&gt;🍇&lt;/span&gt;
     &lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;
+    &lt;auro-menuoption value="Cherries" id="display-value-option-4"&gt;
       Cherries
       &lt;span slot="displayValue"&gt;🍒&lt;/span&gt;
     &lt;/auro-menuoption&gt;
@@ -201,11 +201,11 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="checkmark-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="checkmark-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="checkmark-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="checkmark-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="checkmark-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -221,11 +221,11 @@
     &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
     &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
     &lt;auro-menu&gt;
-        &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-        &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-        &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-        &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-        &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="Apples" id="checkmark-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="Oranges" id="checkmark-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="Peaches" id="checkmark-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="Grapes" id="checkmark-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+        &lt;auro-menuoption value="Cherries" id="checkmark-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
         &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
     &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -250,11 +250,11 @@
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <span slot="helpText">Bib placed below the trigger at its end edge, 20px away, and doesn't flip</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="floater-config-1-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="floater-config-1-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="floater-config-1-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="floater-config-1-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="floater-config-1-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -265,11 +265,11 @@
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <span slot="helpText">Bib placed below the trigger at its end edge, 20px away, and flips when there isn't room</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="floater-config-2-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="floater-config-2-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="floater-config-2-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="floater-config-2-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="floater-config-2-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -280,11 +280,11 @@
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <span slot="helpText">Bib placed to the right of the trigger, 20px away, and doesn't flip</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="floater-config-3-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="floater-config-3-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="floater-config-3-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="floater-config-3-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="floater-config-3-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -295,11 +295,11 @@
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <span slot="helpText">Bib placed below the trigger at its start edge, 20px away, shifts to stay in view, and doesn't flip</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="floater-config-4-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="floater-config-4-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="floater-config-4-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="floater-config-4-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="floater-config-4-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -318,11 +318,11 @@
     &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
     &lt;span slot="helpText"&gt;Bib placed below the trigger at its end edge, 20px away, and doesn't flip&lt;/span&gt;
     &lt;auro-menu&gt;
-      &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Apples" id="floater-config-1-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Oranges" id="floater-config-1-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Peaches" id="floater-config-1-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Grapes" id="floater-config-1-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Cherries" id="floater-config-1-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
       &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
     &lt;/auro-menu&gt;
   &lt;/auro-combobox&gt;
@@ -333,11 +333,11 @@
     &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
     &lt;span slot="helpText"&gt;Bib placed below the trigger at its end edge, 20px away, and flips when there isn't room&lt;/span&gt;
     &lt;auro-menu&gt;
-      &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Apples" id="floater-config-2-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Oranges" id="floater-config-2-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Peaches" id="floater-config-2-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Grapes" id="floater-config-2-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Cherries" id="floater-config-2-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
       &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
     &lt;/auro-menu&gt;
   &lt;/auro-combobox&gt;
@@ -348,11 +348,11 @@
     &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
     &lt;span slot="helpText"&gt;Bib placed to the right of the trigger, 20px away, and doesn't flip&lt;/span&gt;
     &lt;auro-menu&gt;
-      &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Apples" id="floater-config-3-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Oranges" id="floater-config-3-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Peaches" id="floater-config-3-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Grapes" id="floater-config-3-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Cherries" id="floater-config-3-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
       &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
     &lt;/auro-menu&gt;
   &lt;/auro-combobox&gt;
@@ -363,11 +363,11 @@
     &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
     &lt;span slot="helpText"&gt;Bib placed below the trigger at its start edge, 20px away, shifts to stay in view, and doesn't flip&lt;/span&gt;
     &lt;auro-menu&gt;
-      &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-      &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Apples" id="floater-config-4-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Oranges" id="floater-config-4-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Peaches" id="floater-config-4-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Grapes" id="floater-config-4-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+      &lt;auro-menuoption value="Cherries" id="floater-config-4-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
       &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
     &lt;/auro-menu&gt;
   &lt;/auro-combobox&gt;
@@ -386,11 +386,11 @@
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <span slot="helpText">The bib stays below the trigger, even without room</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="noflip-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="noflip-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="noflip-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="noflip-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="noflip-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -407,11 +407,11 @@
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;span slot="helpText"&gt;The bib stays below the trigger, even without room&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="noflip-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="noflip-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="noflip-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="noflip-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="noflip-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -480,11 +480,11 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="fullscreen-breakpoint-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="fullscreen-breakpoint-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="fullscreen-breakpoint-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="fullscreen-breakpoint-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="fullscreen-breakpoint-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -500,11 +500,11 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="fullscreen-breakpoint-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="fullscreen-breakpoint-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="fullscreen-breakpoint-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="fullscreen-breakpoint-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="fullscreen-breakpoint-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -679,11 +679,11 @@
 <span slot="bib.fullscreen.headline">Bib header</span>
 <span slot="label">Name (suggestion behavior)</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="suggestion-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="suggestion-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="suggestion-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="suggestion-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="suggestion-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -699,11 +699,11 @@
   &lt;span slot="bib.fullscreen.headline"&gt;Bib header&lt;/span&gt;
   &lt;span slot="label"&gt;Name (suggestion behavior)&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="suggestion-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="suggestion-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="suggestion-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="suggestion-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="suggestion-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -718,11 +718,11 @@
 <span slot="bib.fullscreen.headline">Bib header</span>
 <span slot="label">Name (filter behavior)</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="filter-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="filter-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="filter-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="filter-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="filter-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -738,11 +738,11 @@
   &lt;span slot="bib.fullscreen.headline"&gt;Bib header&lt;/span&gt;
   &lt;span slot="label"&gt;Name (filter behavior)&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="filter-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="filter-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="filter-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="filter-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="filter-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -830,11 +830,11 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="1" id="option-0">1</auro-menuoption>
-<auro-menuoption value="2" id="option-1">2</auro-menuoption>
-<auro-menuoption value="3" id="option-2">3</auro-menuoption>
-<auro-menuoption value="4" id="option-3">4</auro-menuoption>
-<auro-menuoption value="5" id="option-4">5</auro-menuoption>
+<auro-menuoption value="1" id="inputmode-option-0">1</auro-menuoption>
+<auro-menuoption value="2" id="inputmode-option-1">2</auro-menuoption>
+<auro-menuoption value="3" id="inputmode-option-2">3</auro-menuoption>
+<auro-menuoption value="4" id="inputmode-option-3">4</auro-menuoption>
+<auro-menuoption value="5" id="inputmode-option-4">5</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -850,11 +850,11 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="1" id="option-0"&gt;1&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="2" id="option-1"&gt;2&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="3" id="option-2"&gt;3&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="4" id="option-3"&gt;4&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="5" id="option-4"&gt;5&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="1" id="inputmode-option-0"&gt;1&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="2" id="inputmode-option-1"&gt;2&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="3" id="inputmode-option-2"&gt;3&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="4" id="inputmode-option-3"&gt;4&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="5" id="inputmode-option-4"&gt;5&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -871,11 +871,11 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="no-filter-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="no-filter-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="no-filter-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="no-filter-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="no-filter-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -891,11 +891,11 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="no-filter-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="no-filter-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="no-filter-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="no-filter-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="no-filter-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -916,23 +916,23 @@
 <span slot="ariaLabel.input.clear">Clear selection</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">
+<auro-menuoption value="Apples" id="persist-input-option-0">
                 Apples
 <div slot="displayValue">Apples</div>
 </auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">
+<auro-menuoption value="Oranges" id="persist-input-option-1">
                 Oranges
 <div slot="displayValue">Oranges</div>
 </auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">
+<auro-menuoption value="Peaches" id="persist-input-option-2">
                 Peaches
 <div slot="displayValue">Peaches</div>
 </auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">
+<auro-menuoption value="Grapes" id="persist-input-option-3">
                 Grapes
 <div slot="displayValue">Grapes</div>
 </auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">
+<auro-menuoption value="Cherries" id="persist-input-option-4">
                 Cherries
 <div slot="displayValue">Cherries</div>
 </auro-menuoption>
@@ -954,23 +954,23 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear selection&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;
+    &lt;auro-menuoption value="Apples" id="persist-input-option-0"&gt;
       Apples
       &lt;div slot="displayValue"&gt;Apples&lt;/div&gt;
     &lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;
+    &lt;auro-menuoption value="Oranges" id="persist-input-option-1"&gt;
       Oranges
       &lt;div slot="displayValue"&gt;Oranges&lt;/div&gt;
     &lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;
+    &lt;auro-menuoption value="Peaches" id="persist-input-option-2"&gt;
       Peaches
       &lt;div slot="displayValue"&gt;Peaches&lt;/div&gt;
     &lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;
+    &lt;auro-menuoption value="Grapes" id="persist-input-option-3"&gt;
       Grapes
       &lt;div slot="displayValue"&gt;Grapes&lt;/div&gt;
     &lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;
+    &lt;auro-menuoption value="Cherries" id="persist-input-option-4"&gt;
       Cherries
       &lt;div slot="displayValue"&gt;Cherries&lt;/div&gt;
     &lt;/auro-menuoption&gt;
@@ -989,11 +989,11 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="disabled-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="disabled-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="disabled-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="disabled-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="disabled-option-4">Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -1009,11 +1009,11 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="disabled-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="disabled-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="disabled-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="disabled-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="disabled-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -1037,11 +1037,11 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1" disabled>Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4" disabled>Cherries</auro-menuoption>
+<auro-menuoption value="Apples" id="disabled-option-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="disabled-option-option-1" disabled>Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="disabled-option-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="disabled-option-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="disabled-option-option-4" disabled>Cherries</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -1057,11 +1057,11 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1" disabled&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4" disabled&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="disabled-option-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="disabled-option-option-1" disabled&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="disabled-option-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="disabled-option-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="disabled-option-option-4" disabled&gt;Cherries&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -1078,12 +1078,12 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
-<auro-menuoption value="Prefer Alaska" id="option-5">Prefer Alaska</auro-menuoption>
+<auro-menuoption value="Apples" id="required-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="required-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="required-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="required-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="required-option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Prefer Alaska" id="required-option-5">Prefer Alaska</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -1099,12 +1099,12 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Prefer Alaska" id="option-5"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="required-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="required-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="required-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="required-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="required-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Prefer Alaska" id="required-option-5"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -1121,12 +1121,12 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
-<auro-menuoption value="Prefer Alaska" id="option-5">Prefer Alaska</auro-menuoption>
+<auro-menuoption value="Apples" id="error-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="error-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="error-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="error-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="error-option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Prefer Alaska" id="error-option-5">Prefer Alaska</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -1142,12 +1142,12 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Prefer Alaska" id="option-5"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="error-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="error-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="error-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="error-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="error-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Prefer Alaska" id="error-option-5"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -1170,12 +1170,12 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
-<auro-menuoption value="Prefer Alaska" id="option-5">Prefer Alaska</auro-menuoption>
+<auro-menuoption value="Apples" id="custom-validity-message-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="custom-validity-message-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="custom-validity-message-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="custom-validity-message-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="custom-validity-message-option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Prefer Alaska" id="custom-validity-message-option-5">Prefer Alaska</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -1191,12 +1191,12 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Prefer Alaska" id="option-5"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="custom-validity-message-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="custom-validity-message-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="custom-validity-message-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="custom-validity-message-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="custom-validity-message-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Prefer Alaska" id="custom-validity-message-option-5"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>
@@ -1213,12 +1213,12 @@
 <span slot="ariaLabel.input.clear">Clear name</span>
 <span slot="ariaLabel.bib.close">Close combobox</span>
 <auro-menu>
-<auro-menuoption value="Apples" id="option-0">Apples</auro-menuoption>
-<auro-menuoption value="Oranges" id="option-1">Oranges</auro-menuoption>
-<auro-menuoption value="Peaches" id="option-2">Peaches</auro-menuoption>
-<auro-menuoption value="Grapes" id="option-3">Grapes</auro-menuoption>
-<auro-menuoption value="Cherries" id="option-4">Cherries</auro-menuoption>
-<auro-menuoption value="Prefer Alaska" id="option-5">Prefer Alaska</auro-menuoption>
+<auro-menuoption value="Apples" id="no-validate-option-0">Apples</auro-menuoption>
+<auro-menuoption value="Oranges" id="no-validate-option-1">Oranges</auro-menuoption>
+<auro-menuoption value="Peaches" id="no-validate-option-2">Peaches</auro-menuoption>
+<auro-menuoption value="Grapes" id="no-validate-option-3">Grapes</auro-menuoption>
+<auro-menuoption value="Cherries" id="no-validate-option-4">Cherries</auro-menuoption>
+<auro-menuoption value="Prefer Alaska" id="no-validate-option-5">Prefer Alaska</auro-menuoption>
 <auro-menuoption static nomatch>No matching option</auro-menuoption>
 </auro-menu>
 </auro-combobox>
@@ -1234,12 +1234,12 @@
   &lt;span slot="ariaLabel.input.clear"&gt;Clear name&lt;/span&gt;
   &lt;span slot="ariaLabel.bib.close"&gt;Close combobox&lt;/span&gt;
   &lt;auro-menu&gt;
-    &lt;auro-menuoption value="Apples" id="option-0"&gt;Apples&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Oranges" id="option-1"&gt;Oranges&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Peaches" id="option-2"&gt;Peaches&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Grapes" id="option-3"&gt;Grapes&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Cherries" id="option-4"&gt;Cherries&lt;/auro-menuoption&gt;
-    &lt;auro-menuoption value="Prefer Alaska" id="option-5"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Apples" id="no-validate-option-0"&gt;Apples&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Oranges" id="no-validate-option-1"&gt;Oranges&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Peaches" id="no-validate-option-2"&gt;Peaches&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Grapes" id="no-validate-option-3"&gt;Grapes&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Cherries" id="no-validate-option-4"&gt;Cherries&lt;/auro-menuoption&gt;
+    &lt;auro-menuoption value="Prefer Alaska" id="no-validate-option-5"&gt;Prefer Alaska&lt;/auro-menuoption&gt;
     &lt;auro-menuoption static nomatch&gt;No matching option&lt;/auro-menuoption&gt;
   &lt;/auro-menu&gt;
 &lt;/auro-combobox&gt;</code></pre>

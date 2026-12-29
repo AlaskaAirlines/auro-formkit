@@ -51,9 +51,9 @@
 <!-- The below content is automatically added from ./../apiExamples/appearance-inverse-group.html -->
 <auro-radio-group appearance="inverse">
 <span slot="legend">Form label goes here</span>
-<auro-radio id="basicGroupRadio1" label="Yes" name="radioDemo" value="yes"></auro-radio>
-<auro-radio id="basicGroupRadio2" label="No" name="radioDemo" value="no"></auro-radio>
-<auro-radio id="basicGroupRadio3" label="Maybe" name="radioDemo" value="maybe"></auro-radio>
+<auro-radio id="inverseGroupRadio1" label="Yes" name="radioDemo" value="yes"></auro-radio>
+<auro-radio id="inverseGroupRadio2" label="No" name="radioDemo" value="no"></auro-radio>
+<auro-radio id="inverseGroupRadio3" label="Maybe" name="radioDemo" value="maybe"></auro-radio>
 </auro-radio-group>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -63,9 +63,9 @@
 <!-- The below code snippet is automatically added from ./../apiExamples/appearance-inverse-group.html -->
 <pre class="language-html"><code class="language-html">&lt;auro-radio-group appearance="inverse"&gt;
   &lt;span slot="legend"&gt;Form label goes here&lt;/span&gt;
-  &lt;auro-radio id="basicGroupRadio1" label="Yes" name="radioDemo" value="yes"&gt;&lt;/auro-radio&gt;
-  &lt;auro-radio id="basicGroupRadio2" label="No" name="radioDemo" value="no"&gt;&lt;/auro-radio&gt;
-  &lt;auro-radio id="basicGroupRadio3" label="Maybe" name="radioDemo" value="maybe"&gt;&lt;/auro-radio&gt;
+  &lt;auro-radio id="inverseGroupRadio1" label="Yes" name="radioDemo" value="yes"&gt;&lt;/auro-radio&gt;
+  &lt;auro-radio id="inverseGroupRadio2" label="No" name="radioDemo" value="no"&gt;&lt;/auro-radio&gt;
+  &lt;auro-radio id="inverseGroupRadio3" label="Maybe" name="radioDemo" value="maybe"&gt;&lt;/auro-radio&gt;
 &lt;/auro-radio-group&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>

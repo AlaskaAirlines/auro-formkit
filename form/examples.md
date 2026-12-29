@@ -48,11 +48,11 @@
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/disabled.html) -->
 <!-- The below content is automatically added from ./../apiExamples/disabled.html -->
 <auro-form id="disabledExampleForm">
-<auro-input id="first-name" name="firstName" required>
+<auro-input id="disabled-first-name" name="firstName" required>
 <span slot="label">First name</span>
 </auro-input>
 <br />
-<auro-input id="last-name" name="lastName" required>
+<auro-input id="disabled-last-name" name="lastName" required>
 <span slot="label">Last name</span>
 </auro-input>
 <br />
@@ -85,11 +85,11 @@
 <!-- The below code snippet is automatically added from ./../apiExamples/disabled.html -->
 
 <pre class="language-html"><code class="language-html">&lt;auro-form id="disabledExampleForm"&gt;
-  &lt;auro-input id="first-name" name="firstName" required&gt;
+  &lt;auro-input id="disabled-first-name" name="firstName" required&gt;
     &lt;span slot="label"&gt;First name&lt;/span&gt;
   &lt;/auro-input&gt;
 &#10;  &lt;br /&gt;
-&#10;  &lt;auro-input id="last-name" name="lastName" required&gt;
+&#10;  &lt;auro-input id="disabled-last-name" name="lastName" required&gt;
     &lt;span slot="label"&gt;Last name&lt;/span&gt;
   &lt;/auro-input&gt;
 &#10;  &lt;br /&gt;

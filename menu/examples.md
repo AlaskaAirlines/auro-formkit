@@ -867,19 +867,19 @@
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/scroll.html) -->
 <!-- The below content is automatically added from ./../apiExamples/scroll.html -->
-<auro-menu id="alpha" style="max-height: 200px">
+<auro-menu id="scroll-alpha" style="max-height: 200px">
 <auro-menuoption value="stops">Stops</auro-menuoption>
 <auro-menuoption value="price">Price</auro-menuoption>
 <auro-menuoption value="duration">Duration</auro-menuoption>
 <hr>
-<auro-menu id="beta">
+<auro-menu id="scroll-beta">
 <auro-menuoption value="apples">Apples</auro-menuoption>
 <auro-menuoption value="oranges">Oranges</auro-menuoption>
 <auro-menuoption value="pears">Pears</auro-menuoption>
 <auro-menuoption value="grapes">Grapes</auro-menuoption>
 <auro-menuoption value="kiwi">Kiwi</auro-menuoption>
 <hr>
-<auro-menu id="charlie">
+<auro-menu id="scroll-charlie">
 <auro-menuoption value="person">Person</auro-menuoption>
 <auro-menuoption value="woman">Woman</auro-menuoption>
 <auro-menuoption value="man">Man</auro-menuoption>
@@ -891,7 +891,7 @@
 <auro-menuoption value="departure">Departure</auro-menuoption>
 <auro-menuoption value="arrival">Arrival</auro-menuoption>
 <hr>
-<auro-menu id="delta">
+<auro-menu id="scroll-delta">
 <auro-menuoption value="cars">Cars</auro-menuoption>
 <auro-menuoption value="trucks">Trucks</auro-menuoption>
 <auro-menuoption value="boats">Boats</auro-menuoption>
@@ -906,19 +906,19 @@
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/scroll.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/scroll.html -->
 
-<pre class="language-html"><code class="language-html">&lt;auro-menu id="alpha" style="max-height: 200px"&gt;
+<pre class="language-html"><code class="language-html">&lt;auro-menu id="scroll-alpha" style="max-height: 200px"&gt;
   &lt;auro-menuoption value="stops"&gt;Stops&lt;/auro-menuoption&gt;
   &lt;auro-menuoption value="price"&gt;Price&lt;/auro-menuoption&gt;
   &lt;auro-menuoption value="duration"&gt;Duration&lt;/auro-menuoption&gt;
   &lt;hr&gt;
-  &lt;auro-menu id="beta"&gt;
+  &lt;auro-menu id="scroll-beta"&gt;
     &lt;auro-menuoption value="apples"&gt;Apples&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="oranges"&gt;Oranges&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="pears"&gt;Pears&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="grapes"&gt;Grapes&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="kiwi"&gt;Kiwi&lt;/auro-menuoption&gt;
     &lt;hr&gt;
-    &lt;auro-menu id="charlie"&gt;
+    &lt;auro-menu id="scroll-charlie"&gt;
       &lt;auro-menuoption value="person"&gt;Person&lt;/auro-menuoption&gt;
       &lt;auro-menuoption value="woman"&gt;Woman&lt;/auro-menuoption&gt;
       &lt;auro-menuoption value="man"&gt;Man&lt;/auro-menuoption&gt;
@@ -930,7 +930,7 @@
   &lt;auro-menuoption value="departure"&gt;Departure&lt;/auro-menuoption&gt;
   &lt;auro-menuoption value="arrival"&gt;Arrival&lt;/auro-menuoption&gt;
   &lt;hr&gt;
-  &lt;auro-menu id="delta"&gt;
+  &lt;auro-menu id="scroll-delta"&gt;
     &lt;auro-menuoption value="cars"&gt;Cars&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="trucks"&gt;Trucks&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="boats"&gt;Boats&lt;/auro-menuoption&gt;
@@ -991,19 +991,19 @@
 <div class="exampleWrapper">
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/nested-menu.html) -->
 <!-- The below content is automatically added from ./../apiExamples/nested-menu.html -->
-<auro-menu id="alpha">
+<auro-menu id="nested-alpha">
 <auro-menuoption value="stops">Stops</auro-menuoption>
 <auro-menuoption value="price">Price</auro-menuoption>
 <auro-menuoption value="duration">Duration</auro-menuoption>
 <hr>
-<auro-menu id="beta">
+<auro-menu id="nested-beta">
 <auro-menuoption value="apples">Apples</auro-menuoption>
 <auro-menuoption value="oranges">Oranges</auro-menuoption>
 <auro-menuoption value="pears">Pears</auro-menuoption>
 <auro-menuoption value="grapes">Grapes</auro-menuoption>
 <auro-menuoption value="kiwi">Kiwi</auro-menuoption>
 <hr>
-<auro-menu id="charlie">
+<auro-menu id="nested-charlie">
 <auro-menuoption value="person">Person</auro-menuoption>
 <auro-menuoption value="woman">Woman</auro-menuoption>
 <auro-menuoption value="man">Man</auro-menuoption>
@@ -1015,7 +1015,7 @@
 <auro-menuoption value="departure">Departure</auro-menuoption>
 <auro-menuoption value="arrival">Arrival</auro-menuoption>
 <hr>
-<auro-menu id="delta">
+<auro-menu id="nested-delta">
 <auro-menuoption value="cars">Cars</auro-menuoption>
 <auro-menuoption value="trucks">Trucks</auro-menuoption>
 <auro-menuoption value="boats">Boats</auro-menuoption>
@@ -1030,19 +1030,19 @@
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/nested-menu.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/nested-menu.html -->
 
-<pre class="language-html"><code class="language-html">&lt;auro-menu id="alpha"&gt;
+<pre class="language-html"><code class="language-html">&lt;auro-menu id="nested-alpha"&gt;
   &lt;auro-menuoption value="stops"&gt;Stops&lt;/auro-menuoption&gt;
   &lt;auro-menuoption value="price"&gt;Price&lt;/auro-menuoption&gt;
   &lt;auro-menuoption value="duration"&gt;Duration&lt;/auro-menuoption&gt;
   &lt;hr&gt;
-  &lt;auro-menu id="beta"&gt;
+  &lt;auro-menu id="nested-beta"&gt;
     &lt;auro-menuoption value="apples"&gt;Apples&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="oranges"&gt;Oranges&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="pears"&gt;Pears&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="grapes"&gt;Grapes&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="kiwi"&gt;Kiwi&lt;/auro-menuoption&gt;
     &lt;hr&gt;
-    &lt;auro-menu id="charlie"&gt;
+    &lt;auro-menu id="nested-charlie"&gt;
       &lt;auro-menuoption value="person"&gt;Person&lt;/auro-menuoption&gt;
       &lt;auro-menuoption value="woman"&gt;Woman&lt;/auro-menuoption&gt;
       &lt;auro-menuoption value="man"&gt;Man&lt;/auro-menuoption&gt;
@@ -1054,7 +1054,7 @@
   &lt;auro-menuoption value="departure"&gt;Departure&lt;/auro-menuoption&gt;
   &lt;auro-menuoption value="arrival"&gt;Arrival&lt;/auro-menuoption&gt;
   &lt;hr&gt;
-  &lt;auro-menu id="delta"&gt;
+  &lt;auro-menu id="nested-delta"&gt;
     &lt;auro-menuoption value="cars"&gt;Cars&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="trucks"&gt;Trucks&lt;/auro-menuoption&gt;
     &lt;auro-menuoption value="boats"&gt;Boats&lt;/auro-menuoption&gt;
