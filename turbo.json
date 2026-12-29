@@ -3,7 +3,7 @@
   "globalDependencies": ["**/.env.*local"],
   "tasks": {
     "build": {
-      "dependsOn": ["^build", "^build:version", "@aurodesignsystem/build-tools#build:formkit-version"],
+      "dependsOn": ["^build", "build:version", "@aurodesignsystem/build-tools#build:formkit-version"],
       "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/custom-elements.json", "$TURBO_ROOT$/docs/templates/**"],
       "outputs": [
         "dist/**",
@@ -17,6 +17,11 @@
       ]
     },
     "build:version": {
+      "inputs": [
+        "scripts/version.mjs",
+        "$TURBO_ROOT$/packages/build-tools/src/formVersionWriter.mjs",
+        "$TURBO_ROOT$/package-lock.json"
+      ],
       "outputs": ["src/*Version.js"]
     },
     "build:watch": {
@@ -61,12 +66,14 @@
     },
     "@aurodesignsystem/auro-checkbox#build": {
       "dependsOn": [
+        "build:version",
         "@aurodesignsystem/auro-layout-element#build",
         "@aurodesignsystem/auro-helptext#build"
       ]
     },
     "@aurodesignsystem/auro-form#build": {
       "dependsOn": [
+        "build:version",
         "^build",
         "@aurodesignsystem/auro-input#build",
         "@aurodesignsystem/auro-datepicker#build",
@@ -94,6 +101,7 @@
     },
     "@aurodesignsystem/auro-combobox#build": {
       "dependsOn": [
+        "build:version",
         "@aurodesignsystem/auro-bibtemplate#build",
         "@aurodesignsystem/auro-input#build",
         "@aurodesignsystem/auro-dropdown#build"
@@ -101,6 +109,7 @@
     },
     "@aurodesignsystem/auro-counter#build": {
       "dependsOn": [
+        "build:version",
         "@aurodesignsystem/auro-bibtemplate#build",
         "@aurodesignsystem/auro-dropdown#build",
         "@aurodesignsystem/auro-helptext#build"
@@ -108,6 +117,7 @@
     },
     "@aurodesignsystem/auro-datepicker#build": {
       "dependsOn": [
+        "build:version",
         "@aurodesignsystem/auro-bibtemplate#build",
         "@aurodesignsystem/auro-input#build",
         "@aurodesignsystem/auro-dropdown#build"
@@ -115,32 +125,29 @@
     },
     "@aurodesignsystem/auro-dropdown#build": {
       "dependsOn": [
+        "build:version",
         "@aurodesignsystem/auro-helptext#build"
       ]
     },
     "@aurodesignsystem/auro-input#build": {
       "dependsOn": [
+        "build:version",
         "@aurodesignsystem/auro-layout-element#build",
         "@aurodesignsystem/auro-helptext#build"
       ]
     },
     "@aurodesignsystem/auro-radio#build": {
       "dependsOn": [
+        "build:version",
         "@aurodesignsystem/auro-helptext#build"
       ]
     },
     "@aurodesignsystem/auro-select#build": {
       "dependsOn": [
+        "build:version",
         "@aurodesignsystem/auro-bibtemplate#build",
         "@aurodesignsystem/auro-dropdown#build",
         "@aurodesignsystem/auro-menu#build"
-      ]
-    },
-    "@aurodesignsystem/auro-counter#build": {
-      "dependsOn": [
-        "@aurodesignsystem/auro-bibtemplate#build",
-        "@aurodesignsystem/auro-dropdown#build",
-        "@aurodesignsystem/auro-helptext#build"
       ]
     },
     "test:framework": {
